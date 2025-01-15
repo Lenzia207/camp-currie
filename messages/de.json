@@ -17,6 +17,7 @@
     "phone": "Telefon",
     "socialMedia": "Soziale Medien",
     "location": "Standort",
-    "address": "Adresse"
+    "address": "Adresse",
+    "description": "Wegbeschreibung"
   }
 }

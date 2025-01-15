@@ -18,6 +18,7 @@
     "phone": "Phone",
     "socialMedia": "Social Media",
     "location": "Location",
-    "address": "Address"
+    "address": "Address",
+    "description": "Directions"
   }
 }

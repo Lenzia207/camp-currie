@@ -1,0 +1,26 @@
+import React from 'react';
+import { Link } from '@/i18n/routing';
+import { navItemContainer, navItemLinkClass, navItemsDivClass } from '../MainNavigationUI';
+
+interface NavItemsProps {
+  isMenuOpen: boolean;
+  navItems: { href: string; label: string }[];
+}
+
+const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {
+  return (
+    <ul
+      className={`${navItemsDivClass} ${isMenuOpen ? "translate-x-0" : "translate-x-full"}`}
+    >
+      {navItems.map((item) => (
+        <li key={item.href} className={navItemContainer}>
+          <Link href={item.href} className={navItemLinkClass}>
+            {item.label}
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+};
+
+export default NavItems;

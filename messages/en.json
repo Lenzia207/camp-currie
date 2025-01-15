@@ -1,0 +1,14 @@
+{
+    "HomePage": {
+        "title": "Testsite",
+        "content": "This is a test site."
+    },
+
+    "NavLinks": {
+    "farm": "Our Farm",
+    "shop": "Shop",
+    "member": "Become Member",
+    "news": "News",
+    "contact": "Contact"
+  }
+}

@@ -1,0 +1,40 @@
+import {defineRouting} from 'next-intl/routing';
+import {createNavigation} from 'next-intl/navigation';
+ 
+export const routing = defineRouting({
+  // A list of all locales that are supported
+  locales: ['en', 'de'],
+ 
+  // Used when no locale matches
+  defaultLocale: 'de',
+
+  pathnames: {
+    "/haus-und-hof": {
+      en: "/house-and-farm",
+      de: "/haus-und-hof",
+    },
+    "/kontakt": {
+      en: "/contact",
+      de: "/kontakt",
+    },
+    "/news": {
+      en: "/news",
+      de: "/news",
+    },
+    "/mitglied": {
+      en: "/member",
+      de: "/mitglied",
+    },
+    "/shop": {
+      en: "/shop",
+      de: "/shop",
+    },
+  },
+});
+
+export type Locale = (typeof routing.locales)[number];
+ 
+// Lightweight wrappers around Next.js' navigation APIs
+// that will consider the routing configuration
+export const {Link, redirect, usePathname, useRouter, getPathname} =
+  createNavigation(routing);

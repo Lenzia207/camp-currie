@@ -5,5 +5,16 @@ export const theme =  {
         primary: "#0070f3",
         black: "#000000",
         white: "#ffffff",
+    },
+
+    font: {
+        titleLarge: {
+            fontSize: "2.5rem",
+            fontWeight: "bold",
+        },
+        titleSmall: {
+            fontSize: "1rem",
+            fontWeight: "bold",
+        }
     }
 }

@@ -1,14 +1,23 @@
 {
-    "HomePage": {
-        "title": "Testsite",
-        "content": "This is a test site."
-    },
-
-    "NavLinks": {
+  "NavLinks": {
     "farm": "Our Farm",
     "shop": "Shop",
     "member": "Become Member",
     "news": "News",
     "contact": "Contact"
+  },
+
+  "HomePage": {
+    "title": "Testsite",
+    "content": "This is a test site."
+  },
+
+  "KontaktPage": {
+    "title": "Contact",
+    "email": "E-mail",
+    "phone": "Phone",
+    "socialMedia": "Social Media",
+    "location": "Location",
+    "address": "Address"
   }
 }

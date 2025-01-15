@@ -8,10 +8,11 @@ interface PageWrapperProps {
 export default function PageWrapper({ pageContent }: PageWrapperProps) {
   return (
     <div className="bg-background">
-      {/* Main navigation */}
       <MainNavigation />
-      {pageContent}
-      {/* Footer */}
+
+      <div className="pt-10 pl-20 pr-20">{pageContent}</div>
+
+      {/* Footer Incoming */}
     </div>
   );
 }

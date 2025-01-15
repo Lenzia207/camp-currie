@@ -1,15 +1,6 @@
 import PageWrapper from "@/components/PageWrapper";
-import { getTranslations } from "next-intl/server";
+import KontaktScreen from "./components/KontaktScreen";
 
-export default async function Home() {
-
-  return (
-    <PageWrapper
-      pageContent={
-        <div>
-          <h1>Kontakt</h1>
-        </div>
-      }
-    />
-  );
+export default async function KontaktPage() {
+  return <PageWrapper pageContent={<KontaktScreen />} />;
 }

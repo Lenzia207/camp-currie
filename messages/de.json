@@ -1,14 +1,22 @@
 {
-  "HomePage": {
-    "title": "Testseite",
-    "content": "Dies ist eine Testseite."
-  },
-
   "NavLinks": {
     "farm": "Unser Haus & Hof",
     "shop": "Shop",
     "member": "Werde Mitglied",
     "news": "Aktuelle News",
     "contact": "Kontakt"
+  },
+  "HomePage": {
+    "title": "Testseite",
+    "content": "Dies ist eine Testseite."
+  },
+
+  "KontaktPage": {
+    "title": "Kontakt",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "socialMedia": "Soziale Medien",
+    "location": "Standort",
+    "address": "Adresse"
   }
 }

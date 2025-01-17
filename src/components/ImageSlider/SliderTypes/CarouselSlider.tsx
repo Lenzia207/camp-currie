@@ -13,19 +13,16 @@ export default function CarouselSlider({ images }: CarouselSliderProps) {
   return (
     <section>
       <Swiper
-        pagination={{ type: "bullets" }}
         modules={[Navigation, Pagination, Autoplay]}
-        autoplay={{ delay: 3000 }}
+        autoplay={{ delay: 3500 }}
       >
         {images.map((image) => (
           <SwiperSlide key={image.src}>
-            <div>
-              <img
-                src={image.src}
-                alt={image.alt}
-                className="block h-[60vh] w-full object-cover"
-              />
-            </div>
+            <img
+              src={image.src}
+              alt={image.alt}
+              className="block h-[60vh] w-full object-cover"
+            />
           </SwiperSlide>
         ))}
       </Swiper>

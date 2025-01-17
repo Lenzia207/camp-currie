@@ -8,6 +8,7 @@
   },
 
   "HomePage": {
+    "headerText": "Welcome to Camp Currie",
     "title": "Testsite",
     "content": "This is a test site."
   },

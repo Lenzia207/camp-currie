@@ -1,7 +1,8 @@
 import CarouselSlider from "./SliderTypes/CarouselSlider";
 
+// TODO add gallery slider
 interface ImageSliderProps {
- readonly type: "carousel" | "gallery";
+ readonly type: "carousel" | "gallery"; 
  readonly sliderImages: { src: string; alt: string }[];
 }
 

@@ -2,7 +2,7 @@ import PageWrapper from "@/components/PageWrapper";
 import HeaderImageSlider from "@/components/ui/HeaderImageSlider/HeaderImageSlider";
 import { getTranslations } from "next-intl/server";
 import { homeImages } from "@/components/ImageSlider/data/Images";
-import CampCurrie from "./CampCurrie";
+// import CampCurrie from "./CampCurrie";
 
 export default async function HomePage() {
   const t = await getTranslations("HomePage");
@@ -17,7 +17,7 @@ export default async function HomePage() {
       }
       pageContent={
         <div>
-          <CampCurrie />
+          {/* <CampCurrie /> */}
         </div>
       }
     />

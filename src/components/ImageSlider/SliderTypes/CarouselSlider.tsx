@@ -1,5 +1,5 @@
 "use client";
-import { Navigation, Pagination } from "swiper/modules";
+import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/navigation";
@@ -14,7 +14,8 @@ export default function CarouselSlider({ images }: CarouselSliderProps) {
     <section>
       <Swiper
         pagination={{ type: "bullets" }}
-        modules={[Navigation, Pagination]}
+        modules={[Navigation, Pagination, Autoplay]}
+        autoplay={{ delay: 3000 }}
       >
         {images.map((image) => (
           <SwiperSlide key={image.src}>

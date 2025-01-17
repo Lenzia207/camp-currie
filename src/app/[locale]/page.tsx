@@ -1,3 +1,6 @@
+
+import { homeImages } from "@/components/ImageSlider/data/Images";
+import ImageSlider from "@/components/ImageSlider/ImageSlider";
 import PageWrapper from "@/components/PageWrapper";
 import { getTranslations } from "next-intl/server";
 
@@ -6,6 +9,10 @@ export default async function HomePage() {
   
   return (
     <PageWrapper
+    headerContent={
+      <ImageSlider sliderImages={homeImages} />
+
+    }
       pageContent={
         <div>
           <h1>{t("title")}</h1>

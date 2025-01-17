@@ -10,10 +10,10 @@ interface NavItemsProps {
 const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {
   return (
     <ul
-      className={`${navItemsDivClass} ${isMenuOpen ? "translate-x-0" : "translate-x-full"}`}
+      className={`${navItemsDivClass} ${isMenuOpen ? "translate-x-0" : "translate-x-full hidden"}`}
     >
       {navItems.map((item) => (
-        <li key={item.href} className={navItemContainer}>
+        <li key={item.href.toString()} className={navItemContainer}>
           <Link href={item.href} className={navItemLinkClass}>
             {item.label}
           </Link>

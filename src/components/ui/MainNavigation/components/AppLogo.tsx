@@ -15,7 +15,7 @@ export default function AppLogo({ logoImage }: AppLogoProps) {
           alt="Logo"
           width={imageSizes}
           height={imageSizes}
-          className="h-10 w-auto"
+          className={logoImage}
         />
       </Link>
     </div>

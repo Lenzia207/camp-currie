@@ -10,8 +10,8 @@ import HamburgerMenu from "./components/HamburgerMenu";
 import AppLogo from "./components/AppLogo";
 
 const MainNavigation: React.FC = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const t = useTranslations("NavLinks");
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [navItems, setNavItems] = useState<{ href: string; label: string }[]>(
     []
   );
@@ -33,13 +33,12 @@ const MainNavigation: React.FC = () => {
 
   return (
     <nav className={navigationClass}>
-      {/* Camp Currie Logo */}
-      <AppLogo logoImage="/next.svg"/>
+  
+      <AppLogo logoImage="/logos/camp_currie_logo_big.png"/>
 
       {/* Only visible on mobile */}
       <HamburgerMenu toggleMenuHandler={toggleMenuHandler} />
 
-      {/* Nav Items */}
       <NavItems isMenuOpen={isMenuOpen} navItems={navItems} />
     </nav>
   );

@@ -12,8 +12,8 @@ export default function PageWrapper({
 }: PageWrapperProps) {
   return (
     <div className="bg-background">
-
       <MainNavigation />
+      
       {headerContent}
 
       <div className="pt-10 pl-20 pr-20">{pageContent}</div>

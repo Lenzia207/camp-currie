@@ -1,1 +1,0 @@
-export const homeDescription = "Camp Currie ist ein Gemeinschafts- Hofprojekt in Oberösterreich, welches das Ziel hat, einen Vollerwerbs Bauernhof gemeinsam zu bewirtschaften und hier neue Möglichkeiten zu erschaffen."

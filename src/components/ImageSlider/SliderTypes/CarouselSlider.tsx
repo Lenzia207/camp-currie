@@ -21,7 +21,7 @@ export default function CarouselSlider({ images }: CarouselSliderProps) {
             <img
               src={image.src}
               alt={image.alt}
-              className="block h-[60vh] w-full object-cover"
+              className="block h-screen-minus-mainNavigation w-full object-cover"
             />
           </SwiperSlide>
         ))}

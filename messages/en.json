@@ -8,9 +8,10 @@
   },
 
   "HomePage": {
-    "headerText": "Welcome to Camp Currie",
-    "title": "Testsite",
-    "content": "This is a test site."
+    "headerText": "Camp Currie",
+    "headerSubText": "Together we plow, together we harvest.",
+    "title": "Welcome to Camp Currie",
+    "description": "A community farm for sustainable agriculture in Upper Austria. Camp Currie is more than just an organic farm - it is a place where people come together to create new things. Our goal is to manage a full-time farm communally and to take innovative paths in agriculture."
   },
 
   "KontaktPage": {

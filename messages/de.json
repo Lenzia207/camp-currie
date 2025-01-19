@@ -2,14 +2,15 @@
   "NavLinks": {
     "farm": "Unser Haus & Hof",
     "shop": "Shop",
-    "member": "Werde Mitglied",
+    "member": "Mitglied Werden",
     "news": "Aktuelle News",
     "contact": "Kontakt"
   },
   "HomePage": {
-    "headerText": "Willkommen bei Camp Currie",
-    "title": "Testseite",
-    "content": "Dies ist eine Testseite."
+    "headerText": "Camp Currie",
+    "headerSubText": "Zusammen ackern, gemeinsam ernten.",
+    "title": "Willkommen auf Camp Currie",
+    "description": "Ein Gemeinschaftshof für nachhaltige Landwirtschaft in Oberösterreich. Camp Currie ist mehr als nur ein Bio-Bauernhof - Es ist ein Ort, an dem Menschen zusammenkommen, um gemeinsam Neues zu schaffen. Unser Ziel ist es, einen Vollerwerbsbauernhof gemeinschaftlich zu bewirtschaften und dabei innovative Wege in der Landwirtschaft zu gehen."
   },
 
   "KontaktPage": {

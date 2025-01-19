@@ -17,6 +17,10 @@ export default {
         black: theme.color.black,
         white: theme.color.white,
       },
+      fontFamily: {
+        italiana: ["var(--font-italiana)"],
+        nunito:  ["var(--font-nunito)"],
+      },
     },
   },
   plugins: [],

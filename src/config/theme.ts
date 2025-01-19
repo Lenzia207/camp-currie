@@ -15,6 +15,13 @@ export const theme =  {
         titleSmall: {
             fontSize: "1rem",
             fontWeight: "bold",
+        },
+        paragraph: {
+            fontFamily: "Nunito",
+            fontSize: "1.25rem",
+            lineHeight: "1.75rem",
+            fontWeight: "light",
+            FontColor: "#000000",
         }
     }
 }

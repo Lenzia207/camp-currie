@@ -1,5 +1,4 @@
 import React from "react";
-import WelcomeDescription from "./components/WelcomeDescription";
 
 interface CampCurrieProps {
     t: (key: string) => string;
@@ -7,9 +6,7 @@ interface CampCurrieProps {
   
   export default function CampCurrie({ t }: CampCurrieProps) {
   return (
-    <div className="">
-      <WelcomeDescription title={t("title")} description={t("description")} />
-
+    <div>
       <section className="mb-16">
         <h2 className="text-3xl font-bold text-gray-800 mb-6 border-b-4 border-green-500 inline-block">
           Unser Hof

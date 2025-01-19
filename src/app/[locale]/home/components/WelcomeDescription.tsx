@@ -1,3 +1,5 @@
+import { theme } from "@/config/theme";
+
 interface WelcomeDescriptionProps {
   title: string;
   description: string;
@@ -12,9 +14,8 @@ export default function WelcomeDescription({
       <h1 className="font-italiana text-7xl">
         {title} 
       </h1>
-      <p className="font-nunito text-2xl text-gray-800 mt-4">
+      <p className="mt-4" style={theme.font.paragraph}>
         {description}
-       
       </p>
     </header>
   );

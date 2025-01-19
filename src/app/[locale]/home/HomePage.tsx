@@ -3,6 +3,7 @@ import HeaderImageSlider from "@/components/ui/HeaderImageSlider/HeaderImageSlid
 import { getTranslations } from "next-intl/server";
 import { homeImages } from "@/components/ImageSlider/data/Images";
 import WelcomeDescription from "./components/WelcomeDescription";
+import InfoRow from "@/components/ui/InfoSection/InfoSection";
 
 export default async function HomePage() {
   const t = await getTranslations("HomePage");
@@ -19,6 +20,8 @@ export default async function HomePage() {
       pageContent={
         <div className="pt-12">
          <WelcomeDescription title={t("title")} description={t("description")} />
+
+         <InfoRow title={t("titleHof")} description={t("descriptionHof")} />
         </div>
       }
     />

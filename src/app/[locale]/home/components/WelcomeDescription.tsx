@@ -10,7 +10,7 @@ export default function WelcomeDescription({
   description,
 }: WelcomeDescriptionProps) {
   return (
-    <header className="text-center mb-12 space-y-8">
+    <header className="text-center mb-12 space-y-16">
       <h1 className="font-italiana text-7xl">
         {title} 
       </h1>

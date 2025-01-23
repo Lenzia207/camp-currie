@@ -4,7 +4,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import Image from 'next/image';
+import Image from "next/image";
 
 interface CarouselSliderProps {
   readonly images: { src: string; alt: string }[];
@@ -14,6 +14,7 @@ export default function CarouselSlider({ images }: CarouselSliderProps) {
   return (
     <section>
       <Swiper
+        loop
         modules={[Navigation, Pagination, Autoplay]}
         autoplay={{ delay: 3500 }}
       >

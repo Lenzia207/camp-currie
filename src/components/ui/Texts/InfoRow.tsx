@@ -16,7 +16,7 @@ export default function InfoRow({ title, description, reverse }: InfoRowProps) {
       }`}
       style={theme.font.paragraph}
     >
-      {/* Left side - Title */}
+      {/* Title */}
       <div className="flex-grow basis-1/3 flex items-center justify-center">
         <h2
           className="text-4xl font-bold text-gray-900"
@@ -26,7 +26,7 @@ export default function InfoRow({ title, description, reverse }: InfoRowProps) {
         </h2>
       </div>
 
-      {/* Right side - Description */}
+      {/* Description */}
       <div className="flex-grow-2 basis-2/3 bg-gray-200 p-6 rounded-lg min-h-[18rem] flex items-center text-justify">
         <p className="text-gray-800 leading-relaxed">{description}</p>
       </div>

@@ -15,8 +15,11 @@
     "titleHof": "Our Farm",
     "descriptionHof": "With 26 hectares of beautifully rounded land - including 6 hectares of forest, 14 hectares of meadows and 6 hectares of arable land - our farm offers an impressive variety. Two ponds, a swamp area, forest, meadows and fields invite you to discover the small and large wonders of nature. Our buildings include a cozy, habitable farmhouse and a larger three-sided courtyard with farm buildings such as hayloft, stables and machine hall. We have lovingly renovated the stables and the residential building - the perfect place for new ideas and shared life.",
     "titleAnimal": "Animals & Agriculture",
-    "descriptionAnimal": "On our farm live sheep, cows, chickens, ducks, turkeys, geese, two ponies and boarding horses. And who knows? Maybe more animals will be added soon. We grow cereals, potatoes and a variety of vegetables and herbs in our house garden - of course organically."
-   },
+    "descriptionAnimal": "On our farm live sheep, cows, chickens, ducks, turkeys, geese, two ponies and boarding horses. And who knows? Maybe more animals will be added soon. We grow cereals, potatoes and a variety of vegetables and herbs in our house garden - of course organically.",
+    "titleCommunity": "Living and Shaping Together",
+    "buttonCommunity": "Learn more about the community",
+    "descriptionCommunity": "Our community project consists of a diverse group of 4-6 people who live in the farmhouse and shape it together. The community rooms - kitchen, bathroom, living room and dining room - are used by all of us. Camp Currie is a place with plenty of space and full of opportunities where ideas can grow and be realized. What connects us is the joy of organic farming, healthy eating and the joint design of a sustainable lifestyle."
+  },
 
   "KontaktPage": {
     "title": "Contact",

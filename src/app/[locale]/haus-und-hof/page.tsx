@@ -1,15 +1,16 @@
 import PageWrapper from "@/components/PageWrapper";
-import { getTranslations } from "next-intl/server";
 
 export default async function Home() {
-
   return (
     <PageWrapper
-      pageContent={
+      translationString={""}
+      pageContent={(
+        // t
+      ) => (
         <div>
           <h1>Haus Und Hof</h1>
         </div>
-      }
+      )}
     />
   );
 }

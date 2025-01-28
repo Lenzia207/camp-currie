@@ -1,10 +1,12 @@
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
 import { contactEmail, contactPhone, facebookWebLink } from "@/config/webLinks";
-import { getTranslations } from "next-intl/server";
 
-export default async function KontaktScreen() {
-  const t = await getTranslations("KontaktPage");
+interface KontaktScreenProps {
+  t: (key: string) => string;
+}
+
+export default async function KontaktScreen({ t }: KontaktScreenProps) {
   return (
     <div>
       {/* Title Style */}

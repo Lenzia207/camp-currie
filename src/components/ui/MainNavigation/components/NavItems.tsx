@@ -1,10 +1,10 @@
 import React from 'react';
-import { Link } from '@/i18n/routing';
+import { Link, routing } from '@/i18n/routing';
 import { navItemContainer, navItemLinkClass, navItemsDivClass } from '../MainNavigationUI';
 
 interface NavItemsProps {
   isMenuOpen: boolean;
-  navItems: { href: string; label: string }[];
+  navItems: {  href: keyof typeof routing.pathnames; label: string }[];
 }
 
 const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {

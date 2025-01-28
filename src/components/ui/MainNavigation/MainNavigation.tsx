@@ -2,19 +2,19 @@
 import React, { useEffect, useState } from "react";
 import { getNavItems } from "@/config/navigationLinks";
 import { useTranslations } from "next-intl";
-import {
-  navigationClass,
-} from "./MainNavigationUI";
+import { navigationClass } from "./MainNavigationUI";
 import NavItems from "./components/NavItems";
 import HamburgerMenu from "./components/HamburgerMenu";
 import AppLogo from "./components/AppLogo";
+import { routing } from '@/i18n/routing';
+
 
 const MainNavigation: React.FC = () => {
   const t = useTranslations("NavLinks");
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [navItems, setNavItems] = useState<{ href: string; label: string }[]>(
-    []
-  );
+  const [navItems, setNavItems] = useState<
+    { href: keyof typeof routing.pathnames; label: string }[]
+  >([]);
 
   useEffect(() => {
     // Fetch navigation items for the current page-language
@@ -33,8 +33,7 @@ const MainNavigation: React.FC = () => {
 
   return (
     <nav className={navigationClass}>
-  
-      <AppLogo logoImage="/logos/camp_currie_logo_big.png"/>
+      <AppLogo logoImage="/logos/camp_currie_logo_big.png" />
 
       {/* Only visible on mobile */}
       <HamburgerMenu toggleMenuHandler={toggleMenuHandler} />

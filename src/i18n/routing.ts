@@ -9,6 +9,10 @@ export const routing = defineRouting({
   defaultLocale: 'de',
 
   pathnames: {
+    "/": {
+      en: "/",
+      de: "/",
+    },
     "/haus-und-hof": {
       en: "/house-and-farm",
       de: "/haus-und-hof",

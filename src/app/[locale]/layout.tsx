@@ -1,8 +1,8 @@
-import {NextIntlClientProvider} from 'next-intl';
-import {getMessages} from 'next-intl/server';
-import {notFound} from 'next/navigation';
-import {Locale, routing} from '@/i18n/routing';
-import { Italiana, Nunito } from 'next/font/google'
+import { NextIntlClientProvider } from 'next-intl';
+import { getMessages } from 'next-intl/server';
+import { notFound } from 'next/navigation';
+import { Locale, routing } from '@/i18n/routing';
+import { Italiana, Nunito } from 'next/font/google';
 import '../globals.css';
 
 const italiana = Italiana({
@@ -22,20 +22,21 @@ const nunito = Nunito({
 export default async function LocaleLayout({
   children,
   params,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-  params: {locale: Locale };
-}>) {
+  params: { locale: Locale };
+}) {
   const { locale } = await params;
   if (!routing.locales.includes(locale)) {
     notFound();
   }
 
-  const messages = await getMessages();
+  const messages = await getMessages(locale);
 
   return (
-    <html lang={locale}
-    className={`${italiana.variable} ${nunito.variable} font-sans`}
+    <html
+      lang={locale}
+      className={`${italiana.variable} ${nunito.variable} font-sans`}
     >
       <body>
         <NextIntlClientProvider messages={messages}>

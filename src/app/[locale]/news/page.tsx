@@ -1,13 +1,13 @@
 import PageWrapper from "@/components/PageWrapper";
-// import { getTranslations } from "next-intl/server";
 
 export default async function NewsPage() {
+  const translationString = "";
+  const translationKeys = [""];
   return (
     <PageWrapper
-      translationString={""}
-      pageContent={(
-        // t
-      ) => (
+      translationString={translationString}
+      translationKeys={translationKeys}
+      pageContent={(translations) => (
         <div>
           <h1>Aktuelle News</h1>
         </div>

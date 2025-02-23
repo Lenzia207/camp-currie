@@ -1,8 +1,36 @@
-import HomePage from "./home/HomePage";
+import PageWrapper from "@/components/PageWrapper";
+import HomeScreen from "./home/HomePage";
+import HeaderImageSlider from "@/components/ui/HeaderImageSlider/HeaderImageSlider";
+import { homeImages } from "@/components/ImageSlider/data/Images";
 
 export default async function Home() {
+  const translationString = "HomePage";
+  const translationKeys = [
+    "headerText",
+    "headerSubText",
+    "title",
+    "description",
+    "titleHof",
+    "descriptionHof",
+    "titleAnimal",
+    "descriptionAnimal",
+    "titleCommunity",
+    "descriptionCommunity",
+    "buttonCommunity",
+  ];
 
   return (
-    <HomePage />
+    <PageWrapper
+      translationString={translationString}
+      translationKeys={translationKeys}
+      headerContent={(translations) => (
+        <HeaderImageSlider
+          sliderImages={homeImages}
+          headerText={translations.headerText}
+          headerSubText={translations.headerSubText}
+        />
+      )}
+      pageContent={(translations) => <HomeScreen translations={translations} />}
+    />
   );
 }

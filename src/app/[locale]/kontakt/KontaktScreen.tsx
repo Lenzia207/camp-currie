@@ -1,30 +1,32 @@
+"use client";
+
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
 import { contactEmail, contactPhone, facebookWebLink } from "@/config/webLinks";
+import StreetMap from "./components/StreetMap";
 
 interface KontaktScreenProps {
-  t: (key: string) => string;
+ readonly translations: Record<string, string>;
 }
 
-export default async function KontaktScreen({ t }: KontaktScreenProps) {
+export default function KontaktScreen({ translations }: KontaktScreenProps) {
   return (
     <div>
-      {/* Title Style */}
-      <TitleHeader title={t("title")} />
+      <TitleHeader title={translations.title} />
 
       <ul className="flex flex-row space-x-4 justify-between">
         <li className="flex flex-col items-start">
-          <span style={theme.font.titleSmall}>{t("email")}</span>
+          <span style={theme.font.titleSmall}>{translations.email}</span>
           <span>{contactEmail}</span>
         </li>
 
         <li className="flex flex-col items-start">
-          <span style={theme.font.titleSmall}>{t("phone")}</span>
+          <span style={theme.font.titleSmall}>{translations.phone}</span>
           <span>{contactPhone}</span>
         </li>
 
         <li className="flex flex-col items-start">
-          <span style={theme.font.titleSmall}>{t("socialMedia")}</span>
+          <span style={theme.font.titleSmall}>{translations.socialMedia}</span>
           <span>
             <a href={facebookWebLink} target="_blank" rel="noopener noreferrer">
               Facebook
@@ -34,19 +36,19 @@ export default async function KontaktScreen({ t }: KontaktScreenProps) {
       </ul>
 
       <div className="pt-8">
-        <TitleHeader title={t("location")} />
+        <TitleHeader title={translations.location} />
       </div>
 
       <ul className="space-y-4">
         <li className="flex flex-col items-start">
-          <span style={theme.font.titleSmall}>{t("address")}</span>
+          <span style={theme.font.titleSmall}>{translations.address}</span>
           <span>
             Ottenschlag 16, <br /> 4372 Sankt Georgen am Walde
           </span>
         </li>
 
         <li className="flex flex-col items-start">
-          <span style={theme.font.titleSmall}>{t("description")}</span>
+          <span style={theme.font.titleSmall}>{translations.description}</span>
           <span>
             Die Anreise mit dem Bus ist möglich. Nutzen Sie hierfür die
             ÖBB-Haltestellen „Königswiesen Kirche“ oder „Königswiesen
@@ -54,6 +56,9 @@ export default async function KontaktScreen({ t }: KontaktScreenProps) {
           </span>
         </li>
       </ul>
+
+      {/* Client-Komponente */}
+      <StreetMap />
     </div>
   );
 }

@@ -1,3 +1,4 @@
+"use client"
 import { homeImages } from "@/components/ImageSlider/data/Images";
 import WelcomeDescription from "./components/WelcomeDescription";
 import InfoRow from "@/components/ui/Texts/InfoRow";
@@ -14,7 +15,7 @@ interface HomeScreenProps {
   readonly translations: Record<string, string>;
  }
 
-export default async function HomeScreen({ translations }: HomeScreenProps) {
+export default function HomeScreen({ translations }: HomeScreenProps) {
   return (
     <div>
 
@@ -52,7 +53,7 @@ export default async function HomeScreen({ translations }: HomeScreenProps) {
           </div>
 
           <div className="md:pl-20 md:pr-20 md:pt-0 pt-10">
-            <AppButton   // onClick={() => console.log("Clicked")}
+            <AppButton    onClick={() => console.log("Clicked")}
             >
               {translations.buttonCommunity}
             </AppButton>

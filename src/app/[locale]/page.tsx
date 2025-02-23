@@ -1,5 +1,5 @@
 import PageWrapper from "@/components/PageWrapper";
-import HomeScreen from "./home/HomePage";
+import HomeScreen from "./home/HomeScreen";
 import HeaderImageSlider from "@/components/ui/HeaderImageSlider/HeaderImageSlider";
 import { homeImages } from "@/components/ImageSlider/data/Images";
 

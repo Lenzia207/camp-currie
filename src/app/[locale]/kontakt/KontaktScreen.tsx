@@ -3,7 +3,7 @@
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
 import { contactEmail, contactPhone, facebookWebLink } from "@/config/webLinks";
-import StreetMap from "./components/StreetMap";
+import StreetMap from "./components/StreetMap/StreetMap";
 
 interface KontaktScreenProps {
  readonly translations: Record<string, string>;

@@ -3,7 +3,13 @@
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
 import { contactEmail, contactPhone, facebookWebLink } from "@/config/webLinks";
-import StreetMap from "./components/StreetMap/StreetMap";
+import dynamic from "next/dynamic";
+
+// Avoid hydration error by using dynamic import
+const StreetMapNoSSR = dynamic(
+  () => import("./components/StreetMap/StreetMap"),
+  { ssr: false }
+);
 
 interface KontaktScreenProps {
  readonly translations: Record<string, string>;
@@ -38,6 +44,7 @@ export default function KontaktScreen({ translations }: KontaktScreenProps) {
       <div className="pt-8">
         <TitleHeader title={translations.location} />
       </div>
+<div className="flex flex-row">
 
       <ul className="space-y-4">
         <li className="flex flex-col items-start">
@@ -57,8 +64,8 @@ export default function KontaktScreen({ translations }: KontaktScreenProps) {
         </li>
       </ul>
 
-      {/* Client-Komponente */}
-      <StreetMap />
+      <StreetMapNoSSR />
+</div>
     </div>
   );
 }

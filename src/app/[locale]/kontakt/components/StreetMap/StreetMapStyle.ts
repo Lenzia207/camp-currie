@@ -1,24 +1,18 @@
+export const googleStyle =
+  "https://api.maptiler.com/maps/streets/style.json?key=eTLfMiUdMOhDTLyhOz62";
+
+export const apiLink = "022614d013634dcfab5f3ad32bef22b3";
+export const geoapifyStyle = `https://maps.geoapify.com/v1/styles/osm-carto/style.json?apiKey=${apiLink}`;
 export const style = {
-  version: 8,
-  id: 'point',
-  type: 'circle',
-  name: "Custom Style",
-  sources: {
-    esri: {
-      type: "raster",
-      tiles: [
-        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-      ],
-      tileSize: 256,
-    },
+  id: "route",
+  type: "line",
+  source: "route",
+  layout: {
+    "line-join": "round",
+    "line-cap": "round",
   },
-  layers: [
-    {
-      id: "esri-satellite",
-      type: "raster",
-      source: "esri",
-      minzoom: 0,
-      maxzoom: 20,
-    },
-  ],
+  paint: {
+    "line-color": "#33ADFFFF",
+    "line-width": 4,
+  },
 };

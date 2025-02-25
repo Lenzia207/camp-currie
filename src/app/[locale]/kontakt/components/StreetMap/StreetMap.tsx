@@ -7,6 +7,7 @@ import maplibregl from "maplibre-gl";
 import { apiLink, geoapifyStyle, style } from "./StreetMapStyle";
 import {
   addMarker,
+  createBoundsFromCoordinates,
   createMarkerGeoJson,
   extractAndSanitizeCoordinates,
   handleSearch,
@@ -51,13 +52,7 @@ export default function StreetMap() {
       const sanitizedCoordinates = extractAndSanitizeCoordinates(geometry);
 
       // Erstelle die Bounds, damit die gesamte Route sichtbar ist
-      let bounds = new maplibregl.LngLatBounds(
-        sanitizedCoordinates[0],
-        sanitizedCoordinates[0]
-      );
-      sanitizedCoordinates.forEach((coord: [number, number]) => {
-        bounds.extend(coord);
-      });
+      const bounds = createBoundsFromCoordinates(sanitizedCoordinates, maplibregl);
       mapInstance.fitBounds(bounds, { padding: 20 });
 
       // Route als GeoJSON-Feature hinzufügen
@@ -99,7 +94,17 @@ export default function StreetMap() {
   useEffect(() => {
     if (mapInstance && userStartLocation) {
       fetchRouteAndAddLayer(mapInstance);
-    }
+      return;
+    } 
+
+    if (mapInstance && !userStartLocation) {
+      const destinationMarkerGeoJson = createMarkerGeoJson(
+        destinationCampCurrie.longitude,
+        destinationCampCurrie.latitude
+      );
+      addMarker(mapInstance, "destinationMarker", destinationMarkerGeoJson, "#E94B4BFF", 5);
+    } 
+
   }, [userStartLocation, mapInstance]);
 
   // Use destinationCampCurrie as fallback, if userStartLocation is not defined

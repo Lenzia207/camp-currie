@@ -44,9 +44,8 @@ export default function KontaktScreen({ translations }: KontaktScreenProps) {
       <div className="pt-8">
         <TitleHeader title={translations.location} />
       </div>
-<div className="flex flex-row">
 
-      <ul className="space-y-4">
+      <ul className="space-y-4 pb-10">
         <li className="flex flex-col items-start">
           <span style={theme.font.titleSmall}>{translations.address}</span>
           <span>
@@ -65,7 +64,6 @@ export default function KontaktScreen({ translations }: KontaktScreenProps) {
       </ul>
 
       <StreetMapNoSSR />
-</div>
     </div>
   );
 }

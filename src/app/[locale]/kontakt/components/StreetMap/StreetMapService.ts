@@ -2,24 +2,35 @@ export const addMarker = (
   mapInstance: any,
   id: string,
   data: any,
-  color: string
+  color: string,
+  radius?: number 
 ) => {
-  if (!mapInstance.getSource(id)) {
-    mapInstance.addSource(id, {
-      type: "geojson",
-      data: data,
-    });
-    mapInstance.addLayer({
-      id: id,
-      type: "circle",
-      source: id,
-      paint: {
-        "circle-radius": 6,
-        "circle-color": color,
-      },
-    });
+  const addMarkerInternal = () => {
+    if (!mapInstance.getSource(id)) {
+      mapInstance.addSource(id, {
+        type: "geojson",
+        data: data,
+      });
+      mapInstance.addLayer({
+        id: id,
+        type: "circle",
+        source: id,
+        paint: {
+          "circle-radius": radius ?? 6,
+          "circle-color": color,
+        },
+      });
+    }
+  };
+
+  if (mapInstance.isStyleLoaded && mapInstance.isStyleLoaded()) {
+    addMarkerInternal();
+  } else {
+    // Warte auf das "load"-Event, um sicherzustellen, dass der Stil fertig geladen ist
+    mapInstance.once("load", addMarkerInternal);
   }
 };
+
 
 export const createMarkerGeoJson = (longitude: number, latitude: number) => {
   return {
@@ -40,7 +51,23 @@ export const extractAndSanitizeCoordinates = (geometry: any) => {
   return coords.map((coord: any) => [Number(coord[0]), Number(coord[1])]);
 };
 
-// Beim Suchen wird die Geoapify-Geocoding-API genutzt, um den Startpunkt zu ermitteln.
+export const createBoundsFromCoordinates = (
+  coordinates: [number, number][],
+  maplibregl: any
+): maplibregl.LngLatBounds => {
+  let bounds = new maplibregl.LngLatBounds(
+    coordinates[0],
+    coordinates[0]
+  );
+  
+  coordinates.forEach((coord: [number, number]) => {
+    bounds.extend(coord);
+  });
+
+  return bounds;
+};
+
+// get the route from the user's start location to the destination
 export const handleSearch = async (
   searchQuery: string,
   apiKey: string,
@@ -52,10 +79,11 @@ export const handleSearch = async (
   if (searchQuery.trim() === "") return;
 
   try {
-    // Nutze den autocomplete-Endpunkt, um präzisere Adressvorschläge zu erhalten
+    // Use the autocomplete API to get the coordinates of the search query
     const geocodeUrl = `https://api.geoapify.com/v1/geocode/autocomplete?text=${encodeURIComponent(
       searchQuery
     )}&limit=5&apiKey=${apiKey}`;
+
     const res = await fetch(geocodeUrl);
     const data = await res.json();
     if (data.features && data.features.length > 0) {

@@ -16,6 +16,7 @@ export default {
         primary: theme.color.primary,
         black: theme.color.black,
         white: theme.color.white,
+        yellow: theme.color.yellow,
       },
       fontFamily: {
         anton: ["var(--font-anton)"],

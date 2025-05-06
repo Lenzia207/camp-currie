@@ -11,7 +11,7 @@ export default function WelcomeDescription({
 }: WelcomeDescriptionProps) {
   return (
     <header className="text-center mb-12 space-y-16">
-      <h1 className="font-italiana text-7xl">
+      <h1 className="font-anton text-7xl">
         {title} 
       </h1>
       <p className="mt-4" style={theme.font.paragraph}>

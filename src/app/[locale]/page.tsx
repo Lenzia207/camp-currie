@@ -23,13 +23,14 @@ export default async function Home() {
     <PageWrapper
       translationString={translationString}
       translationKeys={translationKeys}
-      headerContent={(translations) => (
-        <HeaderImageSlider
-          sliderImages={homeImages}
-          headerText={translations.headerText}
-          headerSubText={translations.headerSubText}
-        />
-      )}
+      // headerContent={(translations) => (
+        // <HeaderImageSlider
+        //   sliderImages={homeImages}
+        //   headerText={translations.headerText}
+        //   headerSubText={translations.headerSubText}
+        // />
+      // )
+    // }
       pageContent={(translations) => <HomeScreen translations={translations} />}
     />
   );

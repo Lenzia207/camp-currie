@@ -18,8 +18,9 @@ export default {
         white: theme.color.white,
       },
       fontFamily: {
-        italiana: ["var(--font-italiana)"],
-        nunito:  ["var(--font-nunito)"],
+        anton: ["var(--font-anton)"],
+        annie: ["var(--font-annie)"],
+        roboto: ["var(--font-roboto)"],
       },
     },
   },

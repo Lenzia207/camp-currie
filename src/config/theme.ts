@@ -1,11 +1,16 @@
-export const theme =  {
-    color: {
-        background: "#E6E6E6FF",
-        foreground: "",
-        primary: "#0070f3",
-        black: "#000000",
-        white: "#ffffff",
-    },
+import { Color } from "maplibre-gl";
+
+const color = {
+    background: "#F8F7F3",
+    primary: "#5D735F",
+    black: "#3A3A3A",
+    white: "#ffffff",
+    yellow: "#E5A130",
+    foreground: "",
+};
+
+export const theme = {
+    color,
 
     font: {
         titleLarge: {
@@ -17,11 +22,10 @@ export const theme =  {
             fontWeight: "bold",
         },
         paragraph: {
-            fontFamily: "Nunito",
+            fontFamily: "Roboto Flex",
             fontSize: "1.25rem",
             lineHeight: "1.75rem",
             fontWeight: "light",
-            FontColor: "#000000",
         }
     }
 }

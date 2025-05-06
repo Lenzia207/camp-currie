@@ -2,13 +2,15 @@
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
 @import 'tailwindcss/utilities';
-@import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Anton&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wdth,wght@0,87.5,100..900;1,87.5,100..900&display=swap');
+
 
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primary: #5D735F;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -21,7 +23,7 @@
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: 'Nunito', 'Italiana', Arial, Helvetica, sans-serif;
+  font-family: 'Anton', 'Roboto Flex', 'Annie Use Your Telescope', 'cursive', Arial, Helvetica, sans-serif;
 
 }
 

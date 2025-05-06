@@ -1,5 +1,6 @@
 "use client";
 
+import CookieGate from "@/components/Cookies/CookieGate";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
 import { contactEmail, contactPhone, facebookWebLink } from "@/config/webLinks";
@@ -12,7 +13,7 @@ const StreetMapNoSSR = dynamic(
 );
 
 interface KontaktScreenProps {
- readonly translations: Record<string, string>;
+  readonly translations: Record<string, string>;
 }
 
 export default function KontaktScreen({ translations }: KontaktScreenProps) {
@@ -63,7 +64,9 @@ export default function KontaktScreen({ translations }: KontaktScreenProps) {
         </li>
       </ul>
 
-      <StreetMapNoSSR />
+      <CookieGate>
+        <StreetMapNoSSR />
+      </CookieGate>
     </div>
   );
 }

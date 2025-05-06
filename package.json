@@ -17,6 +17,7 @@
     "next-intl": "^3.26.3",
     "postcss": "^8.0.0",
     "react": "latest",
+    "react-cookie-consent": "^9.0.0",
     "react-dom": "latest",
     "sass": "^1.83.4",
     "swiper": "^11.2.1",

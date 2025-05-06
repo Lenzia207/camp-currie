@@ -44,7 +44,7 @@ export default function HomeScreen({ translations }: HomeScreenProps) {
 
           <Divider />
 
-          <TitleHeader
+          {/* <TitleHeader
             title={<TextBreak text={translations.titleCommunity} />}
             centre
           />
@@ -57,7 +57,7 @@ export default function HomeScreen({ translations }: HomeScreenProps) {
             >
               {translations.buttonCommunity}
             </AppButton>
-          </div>
+          </div> */}
         </div>
       
       </div>

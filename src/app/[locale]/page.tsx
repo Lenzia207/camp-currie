@@ -1,15 +1,15 @@
 import PageWrapper from "@/components/PageWrapper";
 import HomeScreen from "./home/HomeScreen";
-import HeaderImageSlider from "@/components/ui/HeaderImageSlider/HeaderImageSlider";
-import { homeImages } from "@/components/ImageSlider/data/Images";
+import LandingSection from "./home/components/LandingSection";
+import { mockHomeData } from "./home/data/home-data";
 
 export default async function Home() {
   const translationString = "HomePage";
   const translationKeys = [
     "headerText",
     "headerSubText",
-    "title",
-    "description",
+    "aboutUsTitle",
+    "aboutUsDescription",
     "titleHof",
     "descriptionHof",
     "titleAnimal",
@@ -19,19 +19,26 @@ export default async function Home() {
     "buttonCommunity",
   ];
 
+
   return (
     <PageWrapper
       translationString={translationString}
       translationKeys={translationKeys}
+      landingSection={(translations) => (
+        <LandingSection
+          title={translations.headerText}
+          subTitle={translations.headerSubText}
+        />
+      )}
       // headerContent={(translations) => (
-        // <HeaderImageSlider
-        //   sliderImages={homeImages}
-        //   headerText={translations.headerText}
-        //   headerSubText={translations.headerSubText}
-        // />
+      // <HeaderImageSlider
+      //   sliderImages={homeImages}
+      //   headerText={translations.headerText}
+      //   headerSubText={translations.headerSubText}
+      // />
       // )
-    // }
-      pageContent={(translations) => <HomeScreen translations={translations} />}
+      // }
+      pageContent={(translations) => <HomeScreen translations={translations} data={mockHomeData} />}
     />
   );
 }

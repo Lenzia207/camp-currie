@@ -3,8 +3,10 @@ import MainNavigation from "./ui/MainNavigation/MainNavigation";
 import { getTranslations } from "next-intl/server";
 import CookieBanner from "./Cookies/CookieBanner";
 import { CookieConsentProvider } from "./Cookies/CookieConsentContext";
+import LandingSection from "@/app/[locale]/home/components/LandingSection";
 
 interface PageWrapperProps {
+  readonly landingSection?: (translations: Record<string, string>) => ReactNode;
   readonly headerContent?: (translations: Record<string, string>) => ReactNode;
   readonly pageContent: (translations: Record<string, string>) => ReactNode;
   readonly translationString: string;
@@ -12,6 +14,7 @@ interface PageWrapperProps {
 }
 
 export default async function PageWrapper({
+  landingSection,
   headerContent,
   pageContent,
   translationString,
@@ -26,12 +29,14 @@ export default async function PageWrapper({
   return (
     <CookieConsentProvider>
       <div className="bg-background">
+        {landingSection?.(translations)}
         <MainNavigation />
-
         {headerContent?.(translations)}
         <CookieBanner />
 
-        <div className="md:pt-10 md:pl-32 md:pr-32 p-10">
+        <div
+        // className="md:pt-10 md:pl-32 md:pr-32"
+        >
           {pageContent(translations)}
         </div>
 

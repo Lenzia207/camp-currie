@@ -2,10 +2,7 @@
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
 @import 'tailwindcss/utilities';
-@import url('https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Anton&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Anton&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wdth,wght@0,87.5,100..900;1,87.5,100..900&display=swap');
-
-
+@import url('https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Anton&family=Anton+SC&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wdth,wght@0,87.5,100..900;1,87.5,100..900&display=swap');
 
 :root {
   --background: #ffffff;
@@ -20,13 +17,42 @@
   }
 }
 
+html{
+  scroll-behavior:smooth;
+  scroll-margin-top: 0rem;
+}
+
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: 'Anton', 'Roboto Flex', 'Annie Use Your Telescope', 'cursive', Arial, Helvetica, sans-serif;
-
+  font-family: 'Anton', 'Roboto Flex', 'Annie Use Your Telescope', 'cursive', Arial, Helvetica, sans-serif
 }
 
 .h-screen-minus-mainNavigation {
   height: calc(100vh - 95px);
+}
+
+.drop-shadow{
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.center-x {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0) translateX(-50%);
+  }
+  80% {
+    transform: translateY(-20px) translateX(-50%);
+  }
+  10% {
+    transform: translateY(0) translateX(-50%);
+  }
+}
+
+.bounce {
+  animation: bounce 1.5s ease-out infinite;
 }

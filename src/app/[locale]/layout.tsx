@@ -2,7 +2,7 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { Locale, routing } from '@/i18n/routing';
-import { Annie_Use_Your_Telescope, Anton, Roboto_Flex } from 'next/font/google';
+import { Annie_Use_Your_Telescope, Anton, Anton_SC, Roboto_Flex } from 'next/font/google';
 import '../globals.css';
 
 const anton = Anton({
@@ -10,6 +10,13 @@ const anton = Anton({
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-anton',
+});
+
+const antonSC = Anton_SC({
+  weight: '400',
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-anton-sc',
 });
 
 const annie = Annie_Use_Your_Telescope({
@@ -43,7 +50,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
-      className={`${anton.variable} ${annie.variable} ${roboto.variable} font-sans`}
+      className={`${anton.variable} ${antonSC.variable} ${annie.variable} ${roboto.variable} font-sans`}
     >
       <body>
         <NextIntlClientProvider messages={messages}>

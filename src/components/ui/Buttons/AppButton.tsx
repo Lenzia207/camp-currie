@@ -1,24 +1,30 @@
 "use client";
-import { ReactNode } from 'react';
+import { ReactNode } from "react";
 
 interface AppButtonProps {
-  children: ReactNode;
-  onClick?: () => void;
-  disabled?: boolean;
-  type?: "button" | "submit" | "reset";
   [key: string]: unknown;
+  type?: "button" | "submit" | "reset";
+  onClick?: () => void;
+  text: ReactNode;
+  disabled?: boolean;
 }
 
-export default function AppButton({ children, onClick, disabled, type, ...props }: AppButtonProps) {
-    return (
-      <button
-        onClick={onClick}
-        className={`w-full flex-grow bg-green-600 text-white rounded-full py-4`}
-        disabled={disabled}
-        type={type}
-        {...props}
-      >
-        {children}
-      </button>     
-    );
+export default function AppButton({
+  onClick,
+  type = "button",
+  text,
+  disabled,
+  ...props
+}: AppButtonProps) {
+  return (
+    <button
+      onClick={onClick}
+      className="bg-primary hover:bg-black mt-auto text-white font-semibold py-3 w-full rounded-full"
+      disabled={disabled}
+      type={type}
+      {...props}
+    >
+      {text}
+    </button>
+  );
 }

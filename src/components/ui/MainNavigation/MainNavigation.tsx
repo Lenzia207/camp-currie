@@ -32,7 +32,7 @@ const MainNavigation: React.FC = () => {
   };
 
   return (
-    <nav className={navigationClass}>
+    <nav className={navigationClass} id="content">
       <AppLogo logoImage="/logos/camp_currie_logo_big.png" />
 
       {/* Only visible on mobile */}

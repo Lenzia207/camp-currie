@@ -3,7 +3,6 @@ import MainNavigation from "./ui/MainNavigation/MainNavigation";
 import { getTranslations } from "next-intl/server";
 import CookieBanner from "./Cookies/CookieBanner";
 import { CookieConsentProvider } from "./Cookies/CookieConsentContext";
-import LandingSection from "@/app/[locale]/home/components/LandingSection";
 
 interface PageWrapperProps {
   readonly landingSection?: (translations: Record<string, string>) => ReactNode;

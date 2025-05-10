@@ -1,3 +1,9 @@
+export interface AboutSectionData{
+    title: string;
+    description: string;
+    cards: AboutCard[];
+  }  
+
 export interface AboutCard {
     id: string;
     title: string;
@@ -8,13 +14,11 @@ export interface AboutCard {
   export interface HofSection {
     title: string;
     description: string;
-    image: string;
+    // image: string;
   }
   
   export interface HomePageData {
-    aboutSection: {
-      cards: AboutCard[];
-    };
+    aboutSection: AboutSectionData;
     hofSection: HofSection;
   }
   

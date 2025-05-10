@@ -1,7 +1,7 @@
 import PageWrapper from "@/components/PageWrapper";
 import HomeScreen from "./home/HomeScreen";
 import LandingSection from "./home/components/LandingSection";
-import { mockHomeData } from "./home/data/home-data";
+import { fetchTranslationHomePageData } from "./home/services/services";
 
 export default async function Home() {
   const translationString = "HomePage";
@@ -19,6 +19,7 @@ export default async function Home() {
     "buttonCommunity",
   ];
 
+  const data = await fetchTranslationHomePageData();
 
   return (
     <PageWrapper
@@ -38,7 +39,9 @@ export default async function Home() {
       // />
       // )
       // }
-      pageContent={(translations) => <HomeScreen translations={translations} data={mockHomeData} />}
+      pageContent={(translations) => (
+        <HomeScreen data={data} />
+      )}
     />
   );
 }

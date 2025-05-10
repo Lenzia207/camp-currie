@@ -1,17 +1,13 @@
 import AppCard from "@/components/ui/Cards/AppCards";
 import { theme } from "@/config/theme";
-import { AboutCard, HomePageData } from "../types/types";
+import { AboutCard, AboutSectionData } from "../types/types";
 
 interface AboutSectionProps {
-  aboutData: AboutCard[];
-  header: string;
-  description: string;
+  aboutData: AboutSectionData;
 }
 
 export default function AboutSection({
   aboutData,
-  header,
-  description,
 }: AboutSectionProps) {
   return (
     <header className="bg-primary text-center p-16 space-y-16">
@@ -19,14 +15,14 @@ export default function AboutSection({
         className="font-anton text-7xl text-white"
         style={theme.font.titleLarge}
       >
-        {header}
+        {aboutData.title}
       </h1>
       <p className="mt-4 px-20 md text-white" style={theme.font.paragraph}>
-        {description}
+        {aboutData.description}
       </p>
 
       <div className="flex flex-row gap-10 justify-center items-stretch flex-wrap">
-        {aboutData.map((card: AboutCard) => (
+        {aboutData.cards.map((card: AboutCard) => (
           <AppCard
             key={card.id}
             variant="icon"

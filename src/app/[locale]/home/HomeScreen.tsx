@@ -6,25 +6,19 @@ import { HomePageData } from "./types/types";
 import { homeImages } from "@/components/ImageSlider/data/Images";
 
 interface HomeScreenProps {
-  readonly translations: Record<string, string>;
   data: HomePageData;
 }
 
-export default function HomeScreen({ translations, data }: HomeScreenProps) {
+export default function HomeScreen({ data }: HomeScreenProps) {
   return (
     <div className="mb-40">
       <AboutSection
-        aboutData={data.aboutSection.cards}
-        header={translations.aboutUsTitle}
-        description={translations.aboutUsDescription}
+        aboutData={data.aboutSection}
       />
 
-      {/*  */}
-
       <InfoMediaSection
-        data={data.hofSection}
-        header={translations.titleHof}
-        description={translations.descriptionHof}
+        hofData={data.hofSection}
+        // image={data.hofSection.video}
       />
 
       <Divider />

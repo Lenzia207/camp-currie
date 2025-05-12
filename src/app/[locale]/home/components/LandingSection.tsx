@@ -7,7 +7,7 @@ interface LandingSectionProps {
 
 export default function LandingSection({ title, subTitle }: LandingSectionProps) {
   return (
-    <div className="relative">
+    <section className="relative">
       <h1
         style={theme.font.landingTitle}
         className="absolute top-10 w-[80vw] text-center center-x text-white drop-shadow"
@@ -37,6 +37,6 @@ export default function LandingSection({ title, subTitle }: LandingSectionProps)
         alt="Logo"
         className="w-screen h-screen object-cover top-0 left-0 -z-10"
       />
-    </div>
+    </section>
   );
 }

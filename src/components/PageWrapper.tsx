@@ -3,6 +3,8 @@ import MainNavigation from "./ui/MainNavigation/MainNavigation";
 import { getTranslations } from "next-intl/server";
 import CookieBanner from "./Cookies/CookieBanner";
 import { CookieConsentProvider } from "./Cookies/CookieConsentContext";
+import FooterUI from "./ui/Footer/FooterUI";
+import Footer from "./ui/Footer/Footer";
 
 interface PageWrapperProps {
   readonly landingSection?: (translations: Record<string, string>) => ReactNode;
@@ -39,7 +41,7 @@ export default async function PageWrapper({
           {pageContent(translations)}
         </div>
 
-        {/* Footer Incoming */}
+        <Footer />
       </div>
     </CookieConsentProvider>
   );

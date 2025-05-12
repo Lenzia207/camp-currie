@@ -1,4 +1,3 @@
-// services/homeService.ts
 import { HomePageData } from "../types/types";
 import { getTranslations } from "next-intl/server";
 
@@ -6,27 +5,51 @@ import { getTranslations } from "next-intl/server";
  * Fetches the translation data for the home page.
  */
 export async function fetchTranslationHomePageData(): Promise<HomePageData> {
-  const t = await getTranslations("HomePage");
+  const home = await getTranslations("HomePage");
+  const faq = await getTranslations("FAQ");
 
   // IDs of all cards in the about section
   // This should be replaced with a dynamic fetch from the backend or a config file
   const cardIds = ["1", "2", "3"];
 
+  const faqIds = ["1", "2", "3", "4"];
+
   return {
     aboutSection: {
-        title: t("aboutUsTitle"),
-        description: t("aboutUsDescription"),
+      title: home("aboutUsTitle"),
+      description: home("aboutUsDescription"),
       cards: cardIds.map((id) => ({
         id,
-        title: t(`aboutCards.${id}.title`),
-        description: t(`aboutCards.${id}.description`),
-        icon: t(`aboutCards.${id}.icon`),
+        title: home(`aboutCards.${id}.title`),
+        description: home(`aboutCards.${id}.description`),
+        icon: home(`aboutCards.${id}.icon`),
       })),
     },
     hofSection: {
-      title: t("titleHof"),
-      description: t("descriptionHof"),
-    //   image: "/static/images/hof.jpg",
+      title: home("titleHof"),
+      description: home("descriptionHof"),
+      //   video: "/static/images/hof.jpg",
+    },
+    animalSection: {
+      title: home("titleAnimal"),
+      description: home("descriptionAnimal"),
+      // video: "/static/images/animal.jpg",
+    },
+    communitySection: {
+      title: home("titleCommunity"),
+      subTitle: home("subTitleCommunity"),
+      description: home("descriptionCommunity"),
+      callToActionText: home("callToActionText"),
+      callToActionButton: home("callToActionButton"),
+      // video: "/static/images/communityAnimation.gif",
+    },
+    faqSection: {
+      title: faq("titleFAQ"),
+      questions: faqIds.map((id) => ({
+        id,
+        question: faq(`questions.${id}.question`),
+        answer: faq(`questions.${id}.answer`),
+      })),
     },
   };
 }

@@ -2,21 +2,13 @@ import PageWrapper from "@/components/PageWrapper";
 import HomeScreen from "./home/HomeScreen";
 import LandingSection from "./home/components/LandingSection";
 import { fetchTranslationHomePageData } from "./home/services/services";
+import { appData } from "@/data/data";
 
 export default async function Home() {
   const translationString = "HomePage";
   const translationKeys = [
     "headerText",
     "headerSubText",
-    "aboutUsTitle",
-    "aboutUsDescription",
-    "titleHof",
-    "descriptionHof",
-    "titleAnimal",
-    "descriptionAnimal",
-    "titleCommunity",
-    "descriptionCommunity",
-    "buttonCommunity",
   ];
 
   const data = await fetchTranslationHomePageData();

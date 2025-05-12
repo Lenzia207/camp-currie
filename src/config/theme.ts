@@ -18,24 +18,39 @@ export const theme = {
       fontFamily: "Annie Use Your Telescope",
       fontSize: "2rem",
     },
+    titleLargeAnnie: {
+      fontFamily: "Annie Use Your Telescope",
+      fontSize: "3.5rem",
+    },
     titleLarge: {
       fontFamily: "Anton",
       fontSize: "3.5rem",
       letterSpacing: "0.1rem",
     },
     titleMedium: {
-        fontFamily: "Anton",
-        fontSize: "2rem",
-        letterSpacing: "0.1rem",
-      },
-    titleSmall: {
-      fontSize: "1rem",
-      fontWeight: "bold",
+      fontFamily: "Anton",
+      fontSize: "2rem",
       letterSpacing: "0.1rem",
-
+    },
+    titleSmall: {
+      fontFamily: "Anton",
+      fontSize: "1rem",
+      letterSpacing: "0.05rem",
     },
     paragraph: {
       fontFamily: "Roboto Flex",
+      fontSize: "1.1rem",
+      lineHeight: "1.6rem",
+    },
+    paragraphSemiBold: {
+      fontFamily: "Roboto Flex",
+      fontWeight: "600",
+      fontSize: "1.1rem",
+      lineHeight: "1.6rem",
+    },
+    paragraphLight: {
+      fontFamily: "Roboto Flex",
+      fontWeight: "200",
       fontSize: "1.1rem",
       lineHeight: "1.6rem",
     },

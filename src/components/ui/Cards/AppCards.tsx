@@ -23,7 +23,6 @@ type InfoProps = {
 type AppCardProps = IconProps | ImageProps | InfoProps;
 
 export default function AppCard(props: AppCardProps) {
-
   switch (props.variant) {
     case "icon":
       return <IconCard {...props} />;
@@ -34,7 +33,4 @@ export default function AppCard(props: AppCardProps) {
     default:
       return null;
   }
-
-
-
 }

@@ -27,7 +27,7 @@ const annie = Annie_Use_Your_Telescope({
 });
 
 const roboto = Roboto_Flex({
-  weight: '400',
+  weight: ['200', '400', '600'],
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-roboto',

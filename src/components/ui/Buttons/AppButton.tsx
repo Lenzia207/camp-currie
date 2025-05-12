@@ -1,30 +1,38 @@
-"use client";
 import { ReactNode } from "react";
+import GeneralButton from "./GeneralButton";
+import TagButton from "./TagButton";
 
-interface AppButtonProps {
+type TagButtonProps = {
+  variant: "tag";
+  text: string;
+  className?: string;
+  onClick?: () => void;
+  children: ReactNode;
+};
+
+type GeneralButtonProps = {
+  variant: "general";
   [key: string]: unknown;
   type?: "button" | "submit" | "reset";
   onClick?: () => void;
   text: ReactNode;
   disabled?: boolean;
+};
+
+type AppCardProps = GeneralButtonProps | TagButtonProps;
+
+export default function AppButton(props: AppCardProps) {
+
+  switch (props.variant) {
+    case "general":
+      return <GeneralButton {...props} />;
+    case "tag":
+      return <TagButton {...props} />;
+    default:
+      return null;
+  }
+
+
+
 }
 
-export default function AppButton({
-  onClick,
-  type = "button",
-  text,
-  disabled,
-  ...props
-}: AppButtonProps) {
-  return (
-    <button
-      onClick={onClick}
-      className="bg-primary hover:bg-black mt-auto text-white font-semibold py-3 w-full rounded-full"
-      disabled={disabled}
-      type={type}
-      {...props}
-    >
-      {text}
-    </button>
-  );
-}

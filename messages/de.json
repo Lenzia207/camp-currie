@@ -1,9 +1,10 @@
 {
   "NavLinks": {
-    "farm": "Unser Haus & Hof",
-    "shop": "Shop",
+    "farm": "Unser Hof",
+    "animals": "Unsere Tiere",
     "member": "Mitglied Werden",
     "news": "Aktuelle News",
+    "shop": "Shop",
     "contact": "Kontakt"
   },
   "HomePage": {
@@ -30,21 +31,64 @@
     },
     "titleHof": "Unser Hof",
     "descriptionHof": "Mit 26 Hektar wunderschön arrondierter Fläche – darunter 6 Hektar Wald, 14 Hektar Wiesen und 6 Hektar Ackerland – bietet unser Hof eine beeindruckende Vielfalt. Zwei Teiche, ein Sumpfgebiet, Wald, Wiesen und Felder laden dazu ein, die kleinen und großen Wunder der Natur zu entdecken. Unsere Gebäude umfassen ein gemütliches, bewohnbares Auszugshaus und einen größeren Dreiseithof mit Wirtschaftsgebäuden wie Heulager, Ställen und Maschinenhalle. Aktuell haben wir die Stallungen und das Wohnhaus liebevoll saniert – der perfekte Ort für neue Ideen und gemeinsames Leben.",
-    "titleAnimal": "Tiere & Landwirtschaft",
+
+    "titleAnimal": "Unsere Tiere",
     "descriptionAnimal": "Auf unserem Hof leben Schafe, Kühe, Hühner, Enten, Puten, Gänse, zwei Ponys sowie Einstellpferde. Und wer weiß? Vielleicht kommen bald noch weitere Tiere hinzu. Wir bauen Getreide, Kartoffeln und eine Vielzahl an Gemüse und Kräutern in unserem Hausgarten an – natürlich biologisch.",
-    "titleCommunity": "Gemeinsam [BREAK] Leben und Gestalten",
-    "buttonCommunity": "Mehr über die Gemeinschaft erfahren",
-    "descriptionCommunity": "Unser Gemeinschaftsprojekt besteht auser einer vielseitigen Gruppe von 4–6 Menschen, die das Auszugshaus bewohnen und gemeinsam gestalten. Die Gemeinschaftsräume – Küche, Bad, Wohnzimmer und Esszimmer – werden von uns allen genutzt. Camp Currie ist ein Ort mit viel Platz und voller Möglichkeiten, an dem Ideen wachsen und verwirklicht werden können. Was uns verbindet, ist die Freude an biologischer Landwirtschaft, gesunder Ernährung und der gemeinsamen Gestaltung eines nachhaltigen Lebensstils. [BREAK] Möchtest du Teil unserer Gemeinschaft werden und das Projekt mitgestalten? Wir laden dich herzlich ein, uns kennenzulernen und mit uns gemeinsam die Zukunft von Camp Currie zu formen."
-  
+
+    "titleCommunity": "Gemeinsam",
+    "subTitleCommunity": "Leben & Gestalten",
+    "descriptionCommunity": "Unser Gemeinschaftsprojekt besteht auser einer vielseitigen Gruppe von 4–6 Menschen, die das Auszugshaus bewohnen und gemeinsam gestalten. Die Gemeinschaftsräume – Küche, Bad, Wohnzimmer und Esszimmer – werden von uns allen genutzt. Camp Currie ist ein Ort mit viel Platz und voller Möglichkeiten, an dem Ideen wachsen und verwirklicht werden können. Was uns verbindet, ist die Freude an biologischer Landwirtschaft, gesunder Ernährung und der gemeinsamen Gestaltung eines nachhaltigen Lebensstils.",
+    "callToActionText": "Möchtest du Teil unserer Gemeinschaft werden und das Projekt mitgestalten? Wir laden dich herzlich ein, uns kennenzulernen und mit uns gemeinsam die Zukunft von Camp Currie zu formen.",
+    "callToActionButton": "Mehr über die Gemeinschaft erfahren",
+
+    "titlePictureGallery": "Bildergalerie",
+
+    "titleNews": "Aktuelle News"
+  },
+
+  "FAQ": {
+    "titleFAQ": "Häufige Fragen",
+    "questions": {
+      "1": {
+        "question": "Frage Nummer #1",
+        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
+      },
+      "2": {
+        "question": "Frage Nummer #2",
+        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
+      },
+      "3": {
+        "question": "Frage Nummer #3",
+        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
+      },
+      "4": {
+        "question": "Frage Nummer #4",
+        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
+      }
+    }
   },
 
   "KontaktPage": {
     "title": "Kontakt",
+    "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. ",
     "email": "E-mail",
     "phone": "Telefon",
     "socialMedia": "Soziale Medien",
     "location": "Standort",
     "address": "Adresse",
-    "description": "Wegbeschreibung"
+    "locationDescription": "Wegbeschreibung"
+  },
+
+  "Footer": {
+    "titleAddress": "Adresse",
+    "addressStreet": "Ottenschlag 16",
+    "addressZip": "4372 Sankt Georgen am Walde",
+    "titleContact": "Kontakt",
+    "contactPhone": "Telefon: 0676 621 64 86 ",
+    "contactEmail": "E-Mail: claus.w@gmx.net",
+    "titleRights": "Rechtliches",
+    "imprint": "Impressum",
+    "privacyPolicy": "Datenschutz",
+    "copyRights": "© CampCurrie 2025"
   }
 }

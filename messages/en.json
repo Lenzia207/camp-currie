@@ -31,11 +31,41 @@
     },
     "titleHof": "Our Farm",
     "descriptionHof": "With 26 hectares of beautifully rounded land - including 6 hectares of forest, 14 hectares of meadows and 6 hectares of arable land - our farm offers an impressive variety. Two ponds, a swamp area, forest, meadows and fields invite you to discover the small and large wonders of nature. Our buildings include a cozy, habitable farmhouse and a larger three-sided courtyard with farm buildings such as hayloft, stables and machine hall. We have lovingly renovated the stables and the residential building - the perfect place for new ideas and shared life.",
+
     "titleAnimal": "Animals & Agriculture",
     "descriptionAnimal": "On our farm live sheep, cows, chickens, ducks, turkeys, geese, two ponies and boarding horses. And who knows? Maybe more animals will be added soon. We grow cereals, potatoes and a variety of vegetables and herbs in our house garden - of course organically.",
+
     "titleCommunity": "Living and Shaping Together",
-    "buttonCommunity": "Learn more about the community",
-    "descriptionCommunity": "Our community project consists of a diverse group of 4-6 people who live in the farmhouse and shape it together. The community rooms - kitchen, bathroom, living room and dining room - are used by all of us. Camp Currie is a place with plenty of space and full of opportunities where ideas can grow and be realized. What connects us is the joy of organic farming, healthy eating and the joint design of a sustainable lifestyle."
+    "subTitleCommunity": "Living and Shaping Together",
+    "descriptionCommunity": "Our community project consists of a versatile group of 4-6 people who live in the farmhouse and shape it together. The common rooms - kitchen, bathroom, living room and dining room - are used by all of us. Camp Currie is a place with plenty of space and full of possibilities, where ideas can grow and be realized. What connects us is the joy of organic farming, healthy eating and the joint design of a sustainable lifestyle. [BREAK] Would you like to become part of our community and help shape the project? We cordially invite you to get to know us and to shape the future of Camp Currie together with us.",
+    "callToActionText": "Become a member now",
+    "callToActionButton": "Learn more about the community",
+
+    "titlePictureGallery": "Image Gallery",
+
+    "titleNews": "News"
+  },
+
+  "FAQ": {
+    "titleFAQ": "FAQs",
+    "questions": {
+      "1": {
+        "question": "Question Nummer #1",
+        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
+      },
+      "2": {
+        "question": "Question Nummer #2",
+        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
+      },
+      "3": {
+        "question": "Question Nummer #3",
+        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
+      },
+      "4": {
+        "question": "Question Nummer #4",
+        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
+      }
+    }
   },
 
   "KontaktPage": {
@@ -46,5 +76,19 @@
     "location": "Location",
     "address": "Address",
     "description": "Directions"
+  },
+
+  "Footer": {
+      "titleAddress": "Address",
+      "addressStreet": "Ottenschlag 16",
+      "addressZip": "4372 Sankt Georgen am Walde",
+      "titleContact": "Contact",
+      "contactPhone": "Phone: 0676 621 64 86",
+      "contactEmail": "Email: claus.w@gmx.net",
+      "titleRights": "Legal",
+      "imprint": "Imprint",
+      "privacyPolicy": "Privacy Policy",
+      "copyRights": "© CampCurrie 2025"
+    
   }
 }

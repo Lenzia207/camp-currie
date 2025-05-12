@@ -33,6 +33,14 @@ export const routing = defineRouting({
       en: "/shop",
       de: "/shop",
     },
+    "/imprint": {
+      en: "/imprint",
+      de: "/impressum",
+  },
+    "/privacy": {
+      en: "/privacy",
+      de: "/datenschutz",
+    },
   },
 });
 

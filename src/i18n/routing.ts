@@ -13,6 +13,10 @@ export const routing = defineRouting({
       en: "/",
       de: "/",
     },
+    "/ueber-uns": {
+      en: "/about-us",
+      de: "/ueber-uns",
+    },
     "/haus-und-hof": {
       en: "/house-and-farm",
       de: "/haus-und-hof",

@@ -1,9 +1,11 @@
 {
   "NavLinks": {
+    "about": "About Us",
     "farm": "Our Farm",
-    "shop": "Shop",
-    "member": "Become Member",
+    "animals": "Our Animals",
+    "member": "Become a Member",
     "news": "News",
+    "shop": "Shop",
     "contact": "Contact"
   },
 
@@ -32,7 +34,7 @@
     "titleHof": "Our Farm",
     "descriptionHof": "With 26 hectares of beautifully rounded land - including 6 hectares of forest, 14 hectares of meadows and 6 hectares of arable land - our farm offers an impressive variety. Two ponds, a swamp area, forest, meadows and fields invite you to discover the small and large wonders of nature. Our buildings include a cozy, habitable farmhouse and a larger three-sided courtyard with farm buildings such as hayloft, stables and machine hall. We have lovingly renovated the stables and the residential building - the perfect place for new ideas and shared life.",
 
-    "titleAnimal": "Animals & Agriculture",
+    "titleAnimal": "Our Animals",
     "descriptionAnimal": "On our farm live sheep, cows, chickens, ducks, turkeys, geese, two ponies and boarding horses. And who knows? Maybe more animals will be added soon. We grow cereals, potatoes and a variety of vegetables and herbs in our house garden - of course organically.",
 
     "titleCommunity": "Living and Shaping Together",
@@ -44,6 +46,10 @@
     "titlePictureGallery": "Image Gallery",
 
     "titleNews": "News"
+  },
+
+  "AboutPage": {
+    "title": "About Us"
   },
 
   "FAQ": {
@@ -79,16 +85,15 @@
   },
 
   "Footer": {
-      "titleAddress": "Address",
-      "addressStreet": "Ottenschlag 16",
-      "addressZip": "4372 Sankt Georgen am Walde",
-      "titleContact": "Contact",
-      "contactPhone": "Phone: 0676 621 64 86",
-      "contactEmail": "Email: claus.w@gmx.net",
-      "titleRights": "Legal",
-      "imprint": "Imprint",
-      "privacyPolicy": "Privacy Policy",
-      "copyRights": "© CampCurrie 2025"
-    
+    "titleAddress": "Address",
+    "addressStreet": "Ottenschlag 16",
+    "addressZip": "4372 Sankt Georgen am Walde",
+    "titleContact": "Contact",
+    "contactPhone": "Phone: 0676 621 64 86",
+    "contactEmail": "Email: claus.w@gmx.net",
+    "titleRights": "Legal",
+    "imprint": "Imprint",
+    "privacyPolicy": "Privacy Policy",
+    "copyRights": "© CampCurrie 2025"
   }
 }

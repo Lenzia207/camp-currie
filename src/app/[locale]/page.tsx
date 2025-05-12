@@ -1,7 +1,7 @@
 import PageWrapper from "@/components/PageWrapper";
 import HomeScreen from "./home/HomeScreen";
 import LandingSection from "./home/components/LandingSection";
-import { fetchTranslationHomePageData } from "./home/services/services";
+import { fetchTranslationHomePageData } from "./home/data/home-page-data";
 import { appData } from "@/data/data";
 
 export default async function Home() {

@@ -1,4 +1,5 @@
 import { IconCard } from "./IconCard";
+import { InfoCard } from "./InfoCard";
 
 type IconProps = {
   variant: "icon";
@@ -28,8 +29,8 @@ export default function AppCard(props: AppCardProps) {
       return <IconCard {...props} />;
     // case "image":
     //   return <ImageCard {...props} />;
-    // case "info":
-    //   return <InfoCard {...props} />;
+    case "info":
+      return <InfoCard {...props} />;
     default:
       return null;
   }

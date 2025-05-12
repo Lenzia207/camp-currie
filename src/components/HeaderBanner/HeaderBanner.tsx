@@ -1,0 +1,35 @@
+import { theme } from "@/config/theme";
+import React from "react";
+
+interface HeaderBannerProps {
+  title: string;
+  imageUrl: string;
+  heightClass?: string; // z.B. "h-64", "h-96"
+  overlayOpacity?: number; // 0 bis 1
+  className?: string;
+}
+
+export default function HeaderBanner({
+  title,
+  imageUrl,
+  heightClass = "h-64 md:h-96",
+  overlayOpacity = 0.5,
+  className,
+}: HeaderBannerProps) {
+  return (
+    <header
+      className={`${heightClass} w-full bg-cover bg-center relative flex items-center justify-center`}
+      style={{ backgroundImage: `url(${imageUrl})` }}
+    >
+      {/* Dunkle Overlay-Schicht */}
+      <div
+        className="absolute inset-0"
+        style={{ backgroundColor: `rgba(0, 0, 0, ${overlayOpacity})` }}
+      />
+      {/* Titel */}
+      <h1 className={`relative md:text-6xl text-center ${className}`} style={theme.font.titleLarge}>
+        {title}
+      </h1>
+    </header>
+  );
+};

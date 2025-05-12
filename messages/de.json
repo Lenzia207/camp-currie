@@ -1,5 +1,6 @@
 {
   "NavLinks": {
+    "about": "Über Uns",
     "farm": "Unser Hof",
     "animals": "Unsere Tiere",
     "member": "Mitglied Werden",
@@ -45,7 +46,29 @@
 
     "titleNews": "Aktuelle News"
   },
-
+  "AboutPage": {
+    "title": "Über Uns",
+    "description": "Camp Currie ist ein Bauernhof in Oberösterreich ...",
+    "valueSection": {
+      "title": "Philosophie",
+      "description": "Um dieses Gemeinschaftsprojekt zukunftsträchtig und nachhaltig zu gestalten sind uns einige Aspekte grundlegend wichtig",
+      "icon":"Shell",
+      "cards": {
+        "1": {
+          "title": "Nachhaltigkeit",
+          "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
+        },
+        "2": {
+          "title": "Gemeinschaft",
+          "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
+        },
+        "3": {
+          "title": "Transparenz",
+          "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
+        }
+      }
+    }
+  },
   "FAQ": {
     "titleFAQ": "Häufige Fragen",
     "questions": {
@@ -67,7 +90,6 @@
       }
     }
   },
-
   "KontaktPage": {
     "title": "Kontakt",
     "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. ",
@@ -78,7 +100,6 @@
     "address": "Adresse",
     "locationDescription": "Wegbeschreibung"
   },
-
   "Footer": {
     "titleAddress": "Adresse",
     "addressStreet": "Ottenschlag 16",

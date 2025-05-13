@@ -1,14 +1,4 @@
 {
-  "NavLinks": {
-    "about": "About Us",
-    "farm": "Our Farm",
-    "animals": "Our Animals",
-    "member": "Become a Member",
-    "news": "News",
-    "shop": "Shop",
-    "contact": "Contact"
-  },
-
   "HomePage": {
     "headerText": "Camp Currie",
     "headerSubText": "A community farm for sustainable agriculture in Upper Austria",
@@ -46,54 +36,5 @@
     "titlePictureGallery": "Image Gallery",
 
     "titleNews": "News"
-  },
-
-  "AboutPage": {
-    "title": "About Us"
-  },
-
-  "FAQ": {
-    "titleFAQ": "FAQs",
-    "questions": {
-      "1": {
-        "question": "Question Nummer #1",
-        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
-      },
-      "2": {
-        "question": "Question Nummer #2",
-        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
-      },
-      "3": {
-        "question": "Question Nummer #3",
-        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
-      },
-      "4": {
-        "question": "Question Nummer #4",
-        "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
-      }
-    }
-  },
-
-  "KontaktPage": {
-    "title": "Contact",
-    "email": "E-mail",
-    "phone": "Phone",
-    "socialMedia": "Social Media",
-    "location": "Location",
-    "address": "Address",
-    "description": "Directions"
-  },
-
-  "Footer": {
-    "titleAddress": "Address",
-    "addressStreet": "Ottenschlag 16",
-    "addressZip": "4372 Sankt Georgen am Walde",
-    "titleContact": "Contact",
-    "contactPhone": "Phone: 0676 621 64 86",
-    "contactEmail": "Email: claus.w@gmx.net",
-    "titleRights": "Legal",
-    "imprint": "Imprint",
-    "privacyPolicy": "Privacy Policy",
-    "copyRights": "© CampCurrie 2025"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "KontaktPage": {
+    "title": "Contact",
+    "email": "E-mail",
+    "phone": "Phone",
+    "socialMedia": "Social Media",
+    "location": "Location",
+    "address": "Address",
+    "description": "Directions"
+  }
+}

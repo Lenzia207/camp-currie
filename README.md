@@ -1,6 +1,4 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
-## Getting Started
+# Getting Started
 
 First, run the development server:
 
@@ -34,3 +32,34 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Workflow with Local (Multi-Languages)
+
+This project is multilanguage which is why strings that refelcts the content of the webpage.
+Only store it in the folder messages/[locale]/page-name.json
+
+Thats why its important to never use content inside the project!
+
+### Adding new content to languages
+
+To new strings that are used as content go the ./messages/ and to the corresponding langugae (de / en)
+inside the .json file add the new content
+
+For new pages which will lead to ad a new locale file its important to add the new file to the request.ts
+``
+ messages: {
+      ...(await import(`../../messages/${locale}/common.json`)).default,
+      ...(await import(`../../messages/${locale}/home.json`)).default,
+      ...(await import(`../../messages/${locale}/about.json`)).default,
+      ...(await import(`../../messages/${locale}/faq.json`)).default,
+      ...(await import(`../../messages/${locale}/contact.json`)).default,
+      ...(await import(`../../messages/${locale}/footer.json`)).default,
+      ...(add new directory)
+    }
+``
+
+### Adding new language to the project
+
+- Create new folder with the corresponding language (like "fr") and apply the files to it.
+- Apply changes in routing.ts for navigation
+- Add new langugae in middleware.ts

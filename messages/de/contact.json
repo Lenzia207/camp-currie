@@ -1,0 +1,12 @@
+{
+  "KontaktPage": {
+    "title": "Kontakt",
+    "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. ",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "socialMedia": "Soziale Medien",
+    "location": "Standort",
+    "address": "Adresse",
+    "locationDescription": "Wegbeschreibung"
+  }
+}

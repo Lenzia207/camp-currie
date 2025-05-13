@@ -11,7 +11,7 @@ export async function fetchTranslationAboutPageData(): Promise<AboutPageData> {
 
   // IDs of all cards in the about section
   // This should be replaced with a dynamic fetch from the backend or a config file
-  const cardIds = ["1", "2", "3"];
+  const cardIds = ["1", "2", "3", "4", "5", "6"];
 
   return {
    pageTitle: about("title"),

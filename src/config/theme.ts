@@ -1,5 +1,5 @@
 const color = {
-  background: "#F8F7F3",
+  beige: "#F8F7F3",
   primary: "#5D735F",
   black: "#3A3A3A",
   white: "#ffffff",

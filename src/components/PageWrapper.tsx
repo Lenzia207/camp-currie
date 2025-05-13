@@ -29,7 +29,7 @@ export default async function PageWrapper({
 
   return (
     <CookieConsentProvider>
-      <div className="bg-background">
+      <div className="bg-beige">
         {landingSection?.(translations)}
         <MainNavigation />
         {headerContent?.(translations)}

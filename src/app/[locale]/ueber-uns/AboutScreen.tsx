@@ -24,12 +24,12 @@ export default function AboutScreen({ data }: AboutScreenProps) {
         {data.pageDescription}
       </p>
 
-      <InfoSection title={"Geschichte"} description={""} iconName={"Shell"} />
+      <InfoSection title={"Geschichte"} description={"Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."} iconName={"BookOpenText"} />
       <CurvedPath variant={"curve1"} />
 
-      <InfoSection title={"Vision"} description={""} iconName={"Shell"} reversed />
+      <InfoSection title={"Vision"} description={"Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."} iconName={"Sun"} reversed />
       <CurvedPath variant={"curve2"} />
-      <CardGridSection title={data.valueSection.title} description={data.valueSection.description} iconName={data.valueSection.icon} />
+      <CardGridSection title={data.valueSection.title} description={data.valueSection.description} iconName={data.valueSection.icon} cards={data.valueSection.cards} />
     </div>
   );
 }

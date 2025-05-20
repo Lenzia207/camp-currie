@@ -1,4 +1,4 @@
-import { HomePageData } from "../types/types";
+import { HomePageData } from "../types/home-types";
 import { getTranslations } from "next-intl/server";
 
 /*

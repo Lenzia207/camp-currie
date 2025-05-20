@@ -2,7 +2,7 @@
 import AppButton from "@/components/ui/Buttons/AppButton";
 import { theme } from "@/config/theme";
 import React, { useState } from "react";
-import type { ImageGallerySection } from "../types/types";
+import type { ImageGallerySection } from "../types/home-types";
 
 interface GallerySectionProps {
   data: ImageGallerySection;

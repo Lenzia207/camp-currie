@@ -1,7 +1,7 @@
 import AppButton from "@/components/ui/Buttons/AppButton";
 import { theme } from "@/config/theme";
 import React from "react";
-import { AnimalSection, HofSection } from "../types/types";
+import { AnimalSection, HofSection } from "../types/home-types";
 
 interface InfoMediaSectionProps {
   data: AnimalSection | HofSection;

@@ -1,6 +1,6 @@
 import AppCard from "@/components/ui/Cards/AppCards";
 import { theme } from "@/config/theme";
-import { AboutCard, AboutSectionData } from "../types/types";
+import { AboutCard, AboutSectionData } from "../types/home-types";
 
 interface AboutSectionProps {
   aboutData: AboutSectionData;

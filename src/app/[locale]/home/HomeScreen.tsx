@@ -1,7 +1,7 @@
 import AboutSection from "./components/AboutSection";
 import InfoMediaSection from "./components/InfoMediaSection";
 import Divider from "@/components/ui/Divider/Divider";
-import { HomePageData } from "./types/types";
+import { HomePageData } from "./types/home-types";
 import { homeImages } from "@/components/ImageSlider/data/Images";
 import CommunitySection from "./components/CommunitySection";
 import GallerySection from "./components/GallerySection";

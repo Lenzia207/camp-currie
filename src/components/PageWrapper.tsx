@@ -10,8 +10,8 @@ interface PageWrapperProps {
   readonly landingSection?: (translations: Record<string, string>) => ReactNode;
   readonly headerContent?: (translations: Record<string, string>) => ReactNode;
   readonly pageContent: (translations: Record<string, string>) => ReactNode;
-  readonly translationString: string;
-  readonly translationKeys: string[];
+  readonly translationString?: string;
+  readonly translationKeys?: string[];
 }
 
 export default async function PageWrapper({
@@ -24,7 +24,7 @@ export default async function PageWrapper({
   const t = await getTranslations(translationString);
 
   const translations: Record<string, string> = Object.fromEntries(
-    translationKeys.map((key) => [key, t(key)])
+    (translationKeys ?? []).map((key) => [key, t(key)])
   );
 
   return (

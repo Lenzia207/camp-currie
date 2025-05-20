@@ -1,0 +1,48 @@
+{
+    "FarmPage":{
+        "pageTitle": "Our Farm",
+        "pageDescription": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et",
+        "imageGallerySection": {
+            "farmArea": [
+              {
+                "title": "Wohnhaus",
+                "description": "Unser liebevoll saniertes Wohnhaus aus dem 18. Jahrhundert.",
+                "areaImages": [
+                  {
+                    "image": "/images/wohnhaus/wohnhaus-01.jpg",
+                    "description": "Frontansicht mit alter Kastanie"
+                  },
+                  {
+                    "image": "/images/wohnhaus/wohnhaus-02.jpg",
+                    "description": "Eingangsbereich mit Fachwerk"
+                  }
+                ]
+              },
+              {
+                "title": "Wirtschaftstrakt",
+                "description": "Hier lagert Heu, unsere Werkstätten und Maschinen.",
+                "areaImages": [
+                  {
+                    "image": "/images/wirtschaftstrakt/halle-01.jpg",
+                    "description": "Maschinenhalle innen"
+                  },
+                  {
+                    "image": "/images/wirtschaftstrakt/garage-01.jpg",
+                    "description": "Alte Werkstattgarage"
+                  }
+                ]
+              },
+              {
+                "title": "Stall Schafe",
+                "description": "Unser gemütlicher Stall für die wolligen Vierbeiner.",
+                "areaImages": [
+                  {
+                    "image": "/images/stall-schafe/schafe-aussicht.jpg",
+                    "description": "Schafe auf der Weide"
+                  }
+                ]
+              }
+            ]
+          }
+    }
+}

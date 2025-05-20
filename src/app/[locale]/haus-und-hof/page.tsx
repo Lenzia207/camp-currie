@@ -1,17 +1,8 @@
 import PageWrapper from "@/components/PageWrapper";
+import FarmScreen from "./FarmScreen";
+import { fetchTranslationFarmPageData } from "./data/farm-page-data";
 
 export default async function HausUndHof() {
-  const translationString = "";
-  const translationKeys = [""];
-  return (
-    <PageWrapper
-      translationString={translationString}
-      translationKeys={translationKeys}
-      pageContent={(translations) => (
-        <div>
-          <h1>Haus Und Hof</h1>
-        </div>
-      )}
-    />
-  );
+  const data = await fetchTranslationFarmPageData();
+  return <PageWrapper pageContent={() => <FarmScreen data={data} />} />;
 }

@@ -1,6 +1,6 @@
 import React from "react";
 import { theme } from "@/config/theme";
-import type { FAQItem, FAQSectionData } from "../types/types";
+import type { FAQItem, FAQSectionData } from "../types/home-types";
 import Divider from "@/components/ui/Divider/Divider";
 
 interface FAQSectionProps {

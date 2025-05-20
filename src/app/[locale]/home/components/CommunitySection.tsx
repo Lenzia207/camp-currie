@@ -1,6 +1,6 @@
 import AppCard from "@/components/ui/Cards/AppCards";
 import { theme } from "@/config/theme";
-import { CommunitySectionData } from "../types/types";
+import { CommunitySectionData } from "../types/home-types";
 import AppButton from "@/components/ui/Buttons/AppButton";
 
 interface CommunitySectionProps {

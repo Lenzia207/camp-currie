@@ -14,6 +14,10 @@ export async function fetchTranslationHomePageData(): Promise<HomePageData> {
 
   const faqIds = ["1", "2", "3", "4"];
 
+  const imageGalleryCategory = [
+   "1", "2", "3", "4", "5"
+  ];
+
   return {
     aboutSection: {
       title: home("aboutUsTitle"),
@@ -42,6 +46,14 @@ export async function fetchTranslationHomePageData(): Promise<HomePageData> {
       callToActionText: home("callToActionText"),
       callToActionButton: home("callToActionButton"),
       // video: "/static/images/communityAnimation.gif",
+    },
+    imageGallerySection: {
+      title: home("titleImageGallery"),
+      category: imageGalleryCategory.map((id) => ({ 
+        id,
+        image: home(`imageGalleryCategory.${id}.image`),
+        categoryName: home(`imageGalleryCategory.${id}.categoryName`),
+      })),
     },
     faqSection: {
       title: faq("titleFAQ"),

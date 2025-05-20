@@ -1,10 +1,12 @@
 "use client";
 
 import CookieGate from "@/components/Cookies/CookieGate";
+import AppCard from "@/components/ui/Cards/AppCards";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
 import { contactEmail, contactPhone, facebookWebLink } from "@/config/webLinks";
 import dynamic from "next/dynamic";
+import { ContactCard, ContactPageData } from "./types/types";
 
 // Avoid hydration error by using dynamic import
 const StreetMapNoSSR = dynamic(
@@ -13,16 +15,35 @@ const StreetMapNoSSR = dynamic(
 );
 
 interface KontaktScreenProps {
-  readonly translations: Record<string, string>;
+  data: ContactPageData;
 }
 
-export default function KontaktScreen({ translations }: KontaktScreenProps) {
+export default function KontaktScreen({ data }: KontaktScreenProps) {
   return (
     <div>
-      <TitleHeader title={translations.title} />
+      <div className="flex flex-col items-center">
+        <TitleHeader title={data.pageTitle} />
 
-      <ul className="flex flex-row space-x-4 justify-between">
-        <li className="flex flex-col items-start">
+        <p style={theme.font.paragraph}>{data.pageDescription}</p>
+      </div>
+
+      <div className="flex flex-row gap-10 justify-center items-stretch flex-wrap py-20">
+        {data.contactCards.map((card: ContactCard) => (
+          <AppCard
+            key={card.id}
+            variant="icon"
+            title={card.title}
+            description={card.description}
+            iconName={card.icon}
+            iconColor="text-white"
+            withIconBackground
+            href={card.href }
+          />
+        ))}
+      </div>
+
+      {/* <ul className="flex flex-row space-x-4 justify-between"> */}
+      {/* <li className="flex flex-col items-start">
           <span style={theme.font.titleSmall}>{translations.email}</span>
           <span>{contactEmail}</span>
         </li>
@@ -30,8 +51,8 @@ export default function KontaktScreen({ translations }: KontaktScreenProps) {
         <li className="flex flex-col items-start">
           <span style={theme.font.titleSmall}>{translations.phone}</span>
           <span>{contactPhone}</span>
-        </li>
-
+        </li> */}
+      {/* 
         <li className="flex flex-col items-start">
           <span style={theme.font.titleSmall}>{translations.socialMedia}</span>
           <span>
@@ -40,13 +61,13 @@ export default function KontaktScreen({ translations }: KontaktScreenProps) {
             </a>
           </span>
         </li>
-      </ul>
-
+      </ul> */}
+      {/* 
       <div className="pt-8">
         <TitleHeader title={translations.location} />
-      </div>
+      </div> */}
 
-      <ul className="space-y-4 pb-10">
+      {/* <ul className="space-y-4 pb-10">
         <li className="flex flex-col items-start">
           <span style={theme.font.titleSmall}>{translations.address}</span>
           <span>
@@ -62,7 +83,7 @@ export default function KontaktScreen({ translations }: KontaktScreenProps) {
             Linzerstraße“
           </span>
         </li>
-      </ul>
+      </ul> */}
 
       <CookieGate>
         <StreetMapNoSSR />

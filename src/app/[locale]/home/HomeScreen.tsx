@@ -1,11 +1,10 @@
-"use client";
 import AboutSection from "./components/AboutSection";
 import InfoMediaSection from "./components/InfoMediaSection";
 import Divider from "@/components/ui/Divider/Divider";
 import { HomePageData } from "./types/types";
 import { homeImages } from "@/components/ImageSlider/data/Images";
 import CommunitySection from "./components/CommunitySection";
-import PhotoGallerySection from "./components/ImageGallerySection";
+import GallerySection from "./components/GallerySection";
 import FAQSection from "./components/FaqSection";
 
 interface HomeScreenProps {
@@ -27,7 +26,7 @@ export default async function HomeScreen({ data }: HomeScreenProps) {
       <InfoMediaSection data={data.animalSection} reversed />
 
       <CommunitySection communityData={data.communitySection}/>
-      <PhotoGallerySection />
+      <GallerySection data={data.imageGallerySection}/>
       <FAQSection faqData={data.faqSection} />
 
 

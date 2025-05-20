@@ -6,6 +6,7 @@ export interface HomePageData {
   hofSection: HofSection;
   animalSection: AnimalSection;
   communitySection: CommunitySectionData;
+  imageGallerySection: ImageGallerySection;
   faqSection: FAQSectionData;
 }
 
@@ -40,6 +41,17 @@ export interface CommunitySectionData {
   callToActionText: string;
   callToActionButton: string;
   // video: string;
+}
+
+export interface ImageGalleryCategory {
+  image: string;
+  categoryName: string;
+
+}
+
+export interface ImageGallerySection {
+  title: string;
+  category: ImageGalleryCategory[];
 }
 
 export interface FAQSectionData {

@@ -6,9 +6,7 @@ interface AboutSectionProps {
   aboutData: AboutSectionData;
 }
 
-export default function AboutSection({
-  aboutData,
-}: AboutSectionProps) {
+export default function AboutSection({ aboutData }: AboutSectionProps) {
   return (
     <header className="bg-primary text-center p-16 space-y-16">
       <h1
@@ -29,6 +27,7 @@ export default function AboutSection({
             title={card.title}
             description={card.description}
             iconName={card.icon}
+            iconColor="text-yellow"
           />
         ))}
       </div>

@@ -33,7 +33,34 @@
     "callToActionText": "Möchtest du Teil unserer Gemeinschaft werden und das Projekt mitgestalten? Wir laden dich herzlich ein, uns kennenzulernen und mit uns gemeinsam die Zukunft von Camp Currie zu formen.",
     "callToActionButton": "Mehr über die Gemeinschaft erfahren",
 
-    "titlePictureGallery": "Bildergalerie",
+    "titleImageGallery": "Bildergalerie",
+    "imageGalleryCategory": {
+      "1": {
+        "categoryName": "Hof",
+        "description": "Einblicke in unseren Hof",
+        "image": ""
+      },
+      "2": {
+        "categoryName": "Natur",
+        "description": "Die Schönheit der Natur",
+        "image": ""
+      },
+      "3": {
+        "categoryName": "Gemeinschaft",
+        "description": "Gemeinsam leben und gestalten",
+        "image": ""
+      },
+      "4": {
+        "categoryName": "Tiere",
+        "description": "Unsere Tiere",
+        "image": ""
+      },
+      "5": {
+        "categoryName": "Tiere",
+        "description": "Unsere Hühner",
+        "image": ""
+      }
+    },
 
     "titleNews": "Aktuelle News"
   }

@@ -3,9 +3,12 @@ import { InfoCard } from "./InfoCard";
 
 type IconProps = {
   variant: "icon";
+  href?: string | null;
   title: string;
   description: string;
   iconName: string;
+  iconColor?: string;
+  withIconBackground?: boolean;
 };
 
 type ImageProps = {

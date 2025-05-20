@@ -33,7 +33,34 @@
     "callToActionText": "Become a member now",
     "callToActionButton": "Learn more about the community",
 
-    "titlePictureGallery": "Image Gallery",
+    "titleImageGallery": "Image Gallery",
+    "imageGalleryCategory": {
+      "1": {
+        "categoryName": "Farm",
+        "description": "Insights into our farm",
+        "image": ""
+      },
+      "2": {
+        "categoryName": "Nature",
+        "description": "The beauty of nature",
+        "image": ""
+      },
+      "3": {
+        "categoryName": "Community",
+        "description": "Living and shaping together",
+        "image": ""
+      },
+      "4": {
+        "categoryName": "Animals",
+        "description": "Our animals",
+        "image": ""
+      },
+      "5": {
+        "categoryName": "Animals",
+        "description": "Our chickens",
+        "image": ""
+      }
+    },
 
     "titleNews": "News"
   }

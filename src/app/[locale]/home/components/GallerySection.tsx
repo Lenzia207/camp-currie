@@ -3,6 +3,7 @@ import AppButton from "@/components/ui/Buttons/AppButton";
 import { theme } from "@/config/theme";
 import React, { useState } from "react";
 import type { ImageGallerySection } from "../types/home-types";
+import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 
 interface GallerySectionProps {
   data: ImageGallerySection;
@@ -13,7 +14,10 @@ export default function ImageGallerySection({ data }: GallerySectionProps) {
   const galleryCatgories = data.category.map((cat) => cat.categoryName);
 
   // Get categories from the data. Adding 'new Set' to remove duplicates
-  const categories = ["Alle", ...new Set(data.category.map((cat) => cat.categoryName))];
+  const categories = [
+    "Alle",
+    ...new Set(data.category.map((cat) => cat.categoryName)),
+  ];
 
   const filteredPhotos =
     selected === "Alle"
@@ -21,11 +25,7 @@ export default function ImageGallerySection({ data }: GallerySectionProps) {
       : (galleryCatgories ?? []).filter((photo) => photo === selected);
 
   return (
-    <section className="bg-white text-center p-16 space-y-16">
-      <h1 className=" text-black " style={theme.font.titleLarge}>
-        {data.title}
-      </h1>
-
+    <SectionWrapper pageTitle={data.title}>
       <div className="flex justify-center gap-5 mb-8">
         {categories.map((cat) => (
           <AppButton
@@ -54,6 +54,6 @@ export default function ImageGallerySection({ data }: GallerySectionProps) {
           </div>
         ))}
       </div>
-    </section>
+    </SectionWrapper>
   );
 }

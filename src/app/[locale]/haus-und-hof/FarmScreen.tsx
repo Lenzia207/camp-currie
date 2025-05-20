@@ -3,6 +3,7 @@ import { FarmPageData } from "./types/farm-types";
 import DescriptionOverview from "@/components/ui/Texts/DescriptionOverview";
 import ImageGalleryList from "./components/ImageGalleryList";
 import BulletPointBanner from "@/components/ui/Texts/BulletPointBanner";
+import HofArealSection from "./components/HofArealSection";
 
 interface FarmScreenProps {
   data: FarmPageData;
@@ -21,6 +22,7 @@ export default async function FarmScreen({ data }: FarmScreenProps) {
 
       <ImageGalleryList items={data?.imageGallerySection?.farmArea} />
       <BulletPointBanner title={data.quickInfoBanner.header} columns={data.quickInfoBanner?.columns ?? []} />
+      <HofArealSection pageTitle={data.hofArealSection?.header ?? ""} />
     </div>
   );
 }

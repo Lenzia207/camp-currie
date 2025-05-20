@@ -71,6 +71,9 @@
           "bulletPoint": "Lorem ipsum dolor sit amet"
         }
       ]
+    },
+    "hofArealSection":{
+      "header": "Hof Areal"
     }
   }
 }

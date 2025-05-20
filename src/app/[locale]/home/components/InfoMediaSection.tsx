@@ -17,14 +17,14 @@ export default function InfoMediaSection({
   const TextColumn = (
     <div className="flex-1 flex flex-col min-h-[570px]">
       <h2
-        className="text-3xl font-bold text-gray-800"
+        className="text-black"
         style={theme.font.titleLarge}
       >
         {data.title}
       </h2>
       <div className="w-16 border-b-2 border-gray-800 mt-1 mb-6"></div>
       <p
-        className="text-gray-700 mb-6 leading-relaxed"
+        className="text-black mb-6 leading-relaxed"
         style={theme.font.paragraph}
       >
         {data.description}

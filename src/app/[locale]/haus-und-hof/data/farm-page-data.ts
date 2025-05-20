@@ -29,5 +29,9 @@ export async function fetchTranslationFarmPageData(): Promise<FarmPageData> {
         return [farm(`quickInfoBanner.bulletList.${index}.bulletPoint`)];
       }),
     },
+
+    hofArealSection: {
+      header: farm("hofArealSection.header"),
+    },
   };
 }

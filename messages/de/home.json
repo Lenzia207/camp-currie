@@ -3,39 +3,38 @@
     "headerText": "Camp Currie",
     "headerSubText": "Ein Gemeinschaftshof für nachhaltige Landwirtschaft in Oberösterreich",
     "aboutSection": {
-      "aboutUsTitle": "Über Uns",
-      "aboutUsDescription": "Ein Gemeinschaftshof für nachhaltige Landwirtschaft in Oberösterreich. Camp Currie ist mehr als nur ein Bio-Bauernhof - Es ist ein Ort, an dem Menschen zusammenkommen, um gemeinsam Neues zu schaffen. Unser Ziel ist es, einen Vollerwerbsbauernhof gemeinschaftlich zu bewirtschaften und dabei innovative Wege in der Landwirtschaft zu gehen.",
-      "aboutCards": [
+      "title": "Über Uns",
+      "description": "Ein Gemeinschaftshof für nachhaltige Landwirtschaft in Oberösterreich. Camp Currie ist mehr als nur ein Bio-Bauernhof - Es ist ein Ort, an dem Menschen zusammenkommen, um gemeinsam Neues zu schaffen. Unser Ziel ist es, einen Vollerwerbsbauernhof gemeinschaftlich zu bewirtschaften und dabei innovative Wege in der Landwirtschaft zu gehen.",
+      "cards": [
         {
-          "id": 1,
           "title": "Geschichte",
           "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
           "icon": "BookOpenText"
         },
         {
-          "id": 2,
           "title": "Vision",
           "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. ",
           "icon": "Sun"
         },
         {
-          "id": 3,
           "title": "Philosophie",
           "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
           "icon": "Shell"
         }
       ]
     },
-
-    "titleHof": "Unser Hof",
-    "descriptionHof": "Mit 26 Hektar wunderschön arrondierter Fläche – darunter 6 Hektar Wald, 14 Hektar Wiesen und 6 Hektar Ackerland – bietet unser Hof eine beeindruckende Vielfalt. Zwei Teiche, ein Sumpfgebiet, Wald, Wiesen und Felder laden dazu ein, die kleinen und großen Wunder der Natur zu entdecken. Unsere Gebäude umfassen ein gemütliches, bewohnbares Auszugshaus und einen größeren Dreiseithof mit Wirtschaftsgebäuden wie Heulager, Ställen und Maschinenhalle. Aktuell haben wir die Stallungen und das Wohnhaus liebevoll saniert – der perfekte Ort für neue Ideen und gemeinsames Leben.",
-
-    "titleAnimal": "Unsere Tiere",
-    "descriptionAnimal": "Auf unserem Hof leben Schafe, Kühe, Hühner, Enten, Puten, Gänse, zwei Ponys sowie Einstellpferde. Und wer weiß? Vielleicht kommen bald noch weitere Tiere hinzu. Wir bauen Getreide, Kartoffeln und eine Vielzahl an Gemüse und Kräutern in unserem Hausgarten an – natürlich biologisch.",
+    "hofSection": {
+      "title": "Unser Hof",
+      "description": "Mit 26 Hektar wunderschön arrondierter Fläche – darunter 6 Hektar Wald, 14 Hektar Wiesen und 6 Hektar Ackerland – bietet unser Hof eine beeindruckende Vielfalt. Zwei Teiche, ein Sumpfgebiet, Wald, Wiesen und Felder laden dazu ein, die kleinen und großen Wunder der Natur zu entdecken. Unsere Gebäude umfassen ein gemütliches, bewohnbares Auszugshaus und einen größeren Dreiseithof mit Wirtschaftsgebäuden wie Heulager, Ställen und Maschinenhalle. Aktuell haben wir die Stallungen und das Wohnhaus liebevoll saniert – der perfekte Ort für neue Ideen und gemeinsames Leben."
+    },
+    "animalSection": {
+      "title": "Unsere Tiere",
+      "description": "Auf unserem Hof leben Schafe, Kühe, Hühner, Enten, Puten, Gänse, zwei Ponys sowie Einstellpferde. Und wer weiß? Vielleicht kommen bald noch weitere Tiere hinzu. Wir bauen Getreide, Kartoffeln und eine Vielzahl an Gemüse und Kräutern in unserem Hausgarten an – natürlich biologisch."
+    },
     "communitySection": {
-      "titleCommunity": "Gemeinsam",
-      "subTitleCommunity": "Leben & Gestalten",
-      "descriptionCommunity": "Unser Gemeinschaftsprojekt besteht auser einer vielseitigen Gruppe von 4–6 Menschen, die das Auszugshaus bewohnen und gemeinsam gestalten. Die Gemeinschaftsräume – Küche, Bad, Wohnzimmer und Esszimmer – werden von uns allen genutzt. Camp Currie ist ein Ort mit viel Platz und voller Möglichkeiten, an dem Ideen wachsen und verwirklicht werden können. Was uns verbindet, ist die Freude an biologischer Landwirtschaft, gesunder Ernährung und der gemeinsamen Gestaltung eines nachhaltigen Lebensstils.",
+      "title": "Gemeinsam",
+      "subTitle": "Leben & Gestalten",
+      "description": "Unser Gemeinschaftsprojekt besteht auser einer vielseitigen Gruppe von 4–6 Menschen, die das Auszugshaus bewohnen und gemeinsam gestalten. Die Gemeinschaftsräume – Küche, Bad, Wohnzimmer und Esszimmer – werden von uns allen genutzt. Camp Currie ist ein Ort mit viel Platz und voller Möglichkeiten, an dem Ideen wachsen und verwirklicht werden können. Was uns verbindet, ist die Freude an biologischer Landwirtschaft, gesunder Ernährung und der gemeinsamen Gestaltung eines nachhaltigen Lebensstils.",
       "callToActionText": "Möchtest du Teil unserer Gemeinschaft werden und das Projekt mitgestalten? Wir laden dich herzlich ein, uns kennenzulernen und mit uns gemeinsam die Zukunft von Camp Currie zu formen.",
       "callToActionButton": "Mehr über die Gemeinschaft erfahren"
     },
@@ -43,31 +42,26 @@
       "title": "Bildergalerie",
       "categories": [
         {
-          "id": 1,
           "categoryName": "Hof",
           "description": "Einblicke in unseren Hof",
           "image": ""
         },
         {
-          "id": 2,
           "categoryName": "Natur",
           "description": "Die Schönheit der Natur",
           "image": ""
         },
         {
-          "id": 3,
           "categoryName": "Gemeinschaft",
           "description": "Gemeinsam leben und gestalten",
           "image": ""
         },
         {
-          "id": 4,
           "categoryName": "Tiere",
           "description": "Unsere Tiere",
           "image": ""
         },
         {
-          "id": 5,
           "categoryName": "Tiere",
           "description": "Unsere Hühner",
           "image": ""

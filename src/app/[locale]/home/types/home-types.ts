@@ -46,6 +46,7 @@ export interface CommunitySectionData {
 export interface ImageGalleryCategory {
   image: string;
   categoryName: string;
+  description: string;
 }
 
 export interface ImageGallerySection {

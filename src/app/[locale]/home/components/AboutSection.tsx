@@ -3,15 +3,15 @@ import { theme } from "@/config/theme";
 import { AboutCards } from "../types/home-types";
 
 interface AboutSectionProps {
-  title?: string;
-  description?: string;
+  title: string;
+  description: string;
   cards?: AboutCards[];
 }
 
-export default function AboutSection({ 
-  title = "", 
-  description = "", 
-  cards = []
+export default function AboutSection({
+  title,
+  description,
+  cards = [],
 }: AboutSectionProps) {
   return (
     <header className="bg-primary text-center p-16 space-y-16">
@@ -31,9 +31,9 @@ export default function AboutSection({
 
       {cards.length > 0 && (
         <div className="flex flex-row gap-10 justify-center items-stretch flex-wrap">
-          {cards.map((card) => (
+          {cards.map((card, id) => (
             <AppCard
-              key={card.id}
+              key={id}
               variant="icon"
               title={card.title}
               description={card.description}

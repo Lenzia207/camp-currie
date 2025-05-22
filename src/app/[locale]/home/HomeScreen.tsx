@@ -2,50 +2,37 @@ import AboutSection from "./components/AboutSection";
 import InfoMediaSection from "./components/InfoMediaSection";
 import Divider from "@/components/ui/Divider/Divider";
 import { HomePageData } from "./types/home-types";
-import { homeImages } from "@/components/ImageSlider/data/Images";
 import CommunitySection from "./components/CommunitySection";
 import GallerySection from "./components/GallerySection";
 import FAQSection from "./components/FaqSection";
-import { title } from "process";
+import { homeImages } from "@/components/ImageSlider/data/Images";
 
 interface HomeScreenProps {
-  data: HomePageData;
+  data?: HomePageData;
 }
 
 export default async function HomeScreen({ data }: HomeScreenProps) {
-  const aboutData = data.aboutSection;
-  const communityData = data.communitySection;
-  const imageGalleryData = data.imageGallerySection;
-  const faqData = data.faqSection;
+  if (!data) return null;
 
   return (
     <div className="mb-40">
       <AboutSection
-        title={aboutData.title}
-        description={aboutData.description}
-        cards={aboutData.cards}
+        title={data?.aboutSection?.title}
+        description={data?.aboutSection?.description}
+        cards={data?.aboutSection?.cards}
       />
-      <InfoMediaSection
-        data={data.hofSection}
-        // image={data.hofSection.video}
-      />
+      <InfoMediaSection data={data?.hofSection} />
       <Divider className="px-20 bg-white" />
-      <InfoMediaSection data={data.animalSection} reversed />
+      <InfoMediaSection data={data?.animalSection} reversed />
       <CommunitySection
-        title={communityData.title}
-        subTitle={communityData.subTitle}
-        description={communityData.description}
-        callToActionText={communityData.callToActionText}
-        callToActionButton={communityData.callToActionButton}
+        title={data?.communitySection?.title}
+        subTitle={data?.communitySection?.subTitle}
+        description={data?.communitySection?.description}
+        callToActionText={data?.communitySection?.callToActionText}
+        callToActionButton={data?.communitySection?.callToActionButton}
       />
-      <GallerySection
-        title={imageGalleryData.title}
-        categories={imageGalleryData.categories}
-      />
-      <FAQSection title={faqData.title} questions={faqData.questions} />
-      {/* <div className="pt-20 md:p-20">
-            <ImageSlider type="gallery" sliderImages={homeImages} />
-          </div> */}
+      <GallerySection {...data.imageGallerySection} />
+      <FAQSection {...data.faqSection} />
     </div>
   );
 }

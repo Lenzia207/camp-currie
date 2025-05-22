@@ -1,23 +1,27 @@
 {
   "FAQ": {
     "titleFAQ": "Häufige Fragen",
-    "questions": {
-      "1": {
-        "question": "Frage Nummer #1",
+    "questions": [
+        {
+        "id": 1,
+        "question": "Question #1",
         "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
       },
-      "2": {
-        "question": "Frage Nummer #2",
+       {
+        "id": 2,
+        "question": "Question #2",
         "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
       },
-      "3": {
-        "question": "Frage Nummer #3",
+       {
+        "id": 3,
+        "question": "Question #3",
         "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
       },
-      "4": {
-        "question": "Frage Nummer #4",
+       {
+        "id": 4,
+        "question": "Question #4",
         "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
       }
-    }
+    ]
   }
 }

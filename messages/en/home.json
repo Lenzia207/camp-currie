@@ -4,23 +4,23 @@
     "headerSubText": "A community farm for sustainable agriculture in Upper Austria",
     "aboutUsTitle": "About Us",
     "aboutUsDescription": "A community farm for sustainable agriculture in Upper Austria. Camp Currie is more than just an organic farm - it is a place where people come together to create new things. Our goal is to manage a full-time farm communally and to take innovative paths in agriculture.",
-    "aboutCards": {
-      "1": {
+    "aboutCards": [
+       {
         "title": "History",
         "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
         "icon": "BookOpenText"
       },
-      "2": {
+      {
         "title": "Vision",
         "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
         "icon": "Sun"
       },
-      "3": {
+     {
         "title": "Philosophy",
         "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
         "icon": "Shell"
       }
-    },
+    ],
     "titleHof": "Our Farm",
     "descriptionHof": "With 26 hectares of beautifully rounded land - including 6 hectares of forest, 14 hectares of meadows and 6 hectares of arable land - our farm offers an impressive variety. Two ponds, a swamp area, forest, meadows and fields invite you to discover the small and large wonders of nature. Our buildings include a cozy, habitable farmhouse and a larger three-sided courtyard with farm buildings such as hayloft, stables and machine hall. We have lovingly renovated the stables and the residential building - the perfect place for new ideas and shared life.",
 
@@ -34,33 +34,33 @@
     "callToActionButton": "Learn more about the community",
 
     "titleImageGallery": "Image Gallery",
-    "imageGalleryCategory": {
-      "1": {
+    "imageGalleryCategory": [
+  {
         "categoryName": "Farm",
         "description": "Insights into our farm",
         "image": ""
       },
-      "2": {
+     {
         "categoryName": "Nature",
         "description": "The beauty of nature",
         "image": ""
       },
-      "3": {
+  {
         "categoryName": "Community",
         "description": "Living and shaping together",
         "image": ""
       },
-      "4": {
+       {
         "categoryName": "Animals",
         "description": "Our animals",
         "image": ""
       },
-      "5": {
+   {
         "categoryName": "Animals",
         "description": "Our chickens",
         "image": ""
       }
-    },
+    ],
 
     "titleNews": "News"
   }

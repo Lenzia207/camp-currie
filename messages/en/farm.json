@@ -1,7 +1,8 @@
 {
-    "FarmPage":{
+    "FarmPage": {
         "pageTitle": "Our Farm",
         "pageDescription": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et",
+        "headerImage": "",
         "imageGallerySection": {
             "farmArea": [
               {
@@ -9,11 +10,11 @@
                 "description": "Unser liebevoll saniertes Wohnhaus aus dem 18. Jahrhundert.",
                 "areaImages": [
                   {
-                    "image": "/images/wohnhaus/wohnhaus-01.jpg",
+                    "image": "https://picsum.photos/1080/720?grayscale",
                     "description": "Frontansicht mit alter Kastanie"
                   },
                   {
-                    "image": "/images/wohnhaus/wohnhaus-02.jpg",
+                    "image": "https://picsum.photos/1080/720?grayscale",
                     "description": "Eingangsbereich mit Fachwerk"
                   }
                 ]
@@ -23,11 +24,11 @@
                 "description": "Hier lagert Heu, unsere Werkstätten und Maschinen.",
                 "areaImages": [
                   {
-                    "image": "/images/wirtschaftstrakt/halle-01.jpg",
+                   "image": "https://picsum.photos/1080/720?grayscale",
                     "description": "Maschinenhalle innen"
                   },
                   {
-                    "image": "/images/wirtschaftstrakt/garage-01.jpg",
+                   "image": "https://picsum.photos/1080/720?grayscale",
                     "description": "Alte Werkstattgarage"
                   }
                 ]
@@ -37,12 +38,43 @@
                 "description": "Unser gemütlicher Stall für die wolligen Vierbeiner.",
                 "areaImages": [
                   {
-                    "image": "/images/stall-schafe/schafe-aussicht.jpg",
-                    "description": "Schafe auf der Weide"
-                  }
+                   "image": "https://picsum.photos/1080/720?grayscale",
+                    "description": "Schafe auf der Weide"                  }
                 ]
               }
             ]
-          }
+        },
+        "quickInfoBanner": {
+            "header": "Overview Details",
+            "bulletList": [
+                {
+                    "bulletPoint": "Lorem ipsum dolor sit amet"
+                },
+                {
+                    "bulletPoint": "Lorem ipsum dolor sit amet"
+                },
+                {
+                    "bulletPoint": "Lorem ipsum dolor sit amet"
+                },
+                {
+                    "bulletPoint": "Lorem ipsum dolor sit amet"
+                },
+                {
+                    "bulletPoint": "Lorem ipsum dolor sit amet"
+                },
+                {
+                    "bulletPoint": "Lorem ipsum dolor sit amet"
+                },
+                {
+                    "bulletPoint": "Lorem ipsum dolor sit amet"
+                },
+                {
+                    "bulletPoint": "Lorem ipsum dolor sit amet"
+                }
+            ]
+        },
+        "hofArealSection": {
+            "header": "Farm Area"
+        }
     }
 }

@@ -10,7 +10,7 @@ interface FarmScreenProps {
 }
 
 export default async function FarmScreen({ data }: FarmScreenProps) {
-
+  console.log('Farm data:', JSON.stringify(data, null, 2));
   return (
     <div className="mb-40">
       <HeaderBanner
@@ -20,7 +20,7 @@ export default async function FarmScreen({ data }: FarmScreenProps) {
       />
       <DescriptionOverview description={data.pageDescription} />
 
-      <ImageGalleryList items={data?.imageGallerySection?.farmArea} />
+      <ImageGalleryList items={data.imageGallerySection.farmArea} />
       <BulletPointBanner title={data.quickInfoBanner.header} columns={data.quickInfoBanner?.columns ?? []} />
       <HofArealSection pageTitle={data.hofArealSection?.header ?? ""} />
     </div>

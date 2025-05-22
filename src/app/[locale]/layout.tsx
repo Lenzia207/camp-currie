@@ -34,7 +34,7 @@ const roboto = Roboto_Flex({
 });
 
 export async function generateStaticParams() {
-  return [{ lang: 'en' }, { lang: 'de' }]
+  return [{ locale: 'en' }, { locale: 'de' }]
 }
 
 export default async function LocaleLayout({

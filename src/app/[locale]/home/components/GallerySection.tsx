@@ -2,21 +2,22 @@
 import AppButton from "@/components/ui/Buttons/AppButton";
 import { theme } from "@/config/theme";
 import React, { useState } from "react";
-import type { ImageGallerySection } from "../types/home-types";
+import type { ImageGalleryCategory, ImageGallerySection } from "../types/home-types";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 
 interface GallerySectionProps {
-  data: ImageGallerySection;
+  title: string;
+  categories: ImageGalleryCategory[];
 }
 
-export default function ImageGallerySection({ data }: GallerySectionProps) {
+export default function ImageGallerySection({title, categories }: GallerySectionProps) {
   const [selected, setSelected] = useState<string>("Alle");
-  const galleryCatgories = data.category.map((cat) => cat.categoryName);
+  const galleryCatgories = categories.map((cat) => cat.categoryName);
 
   // Get categories from the data. Adding 'new Set' to remove duplicates
-  const categories = [
+  const allCategories = [
     "Alle",
-    ...new Set(data.category.map((cat) => cat.categoryName)),
+    ...new Set(categories.map((cat) => cat.categoryName)),
   ];
 
   const filteredPhotos =
@@ -25,9 +26,9 @@ export default function ImageGallerySection({ data }: GallerySectionProps) {
       : (galleryCatgories ?? []).filter((photo) => photo === selected);
 
   return (
-    <SectionWrapper pageTitle={data.title}>
+    <SectionWrapper pageTitle={title}>
       <div className="flex justify-center gap-5 mb-8">
-        {categories.map((cat) => (
+        {allCategories.map((cat) => (
           <AppButton
             variant="tag"
             text={cat}

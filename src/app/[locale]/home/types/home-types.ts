@@ -13,10 +13,10 @@ export interface HomePageData {
 export interface AboutSectionData {
   title: string;
   description: string;
-  cards: AboutCard[];
+  cards: AboutCards[];
 }
 
-export interface AboutCard {
+export interface AboutCards {
   id: string;
   title: string;
   description: string;
@@ -46,12 +46,11 @@ export interface CommunitySectionData {
 export interface ImageGalleryCategory {
   image: string;
   categoryName: string;
-
 }
 
 export interface ImageGallerySection {
   title: string;
-  category: ImageGalleryCategory[];
+  categories: ImageGalleryCategory[];
 }
 
 export interface FAQSectionData {

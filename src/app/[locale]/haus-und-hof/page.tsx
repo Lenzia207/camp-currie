@@ -3,7 +3,8 @@ import FarmScreen from "./FarmScreen";
 import { fetchFarmPageData } from "./data/farm-page-data";
 import { LocaleParams } from "@/i18n/local-params";
 
-export default async function HausUndHof({ params: { locale } }: LocaleParams) {
+export default async function HausUndHof(props: LocaleParams) {
+  const { locale } = await props.params;
   const data = await fetchFarmPageData(locale);
   return <PageWrapper pageContent={<FarmScreen data={data} />} />;
 }

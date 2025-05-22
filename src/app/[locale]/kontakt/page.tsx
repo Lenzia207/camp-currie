@@ -1,9 +1,11 @@
 import PageWrapper from "@/components/PageWrapper";
 import KontaktScreen from "./KontaktScreen";
-import { fetchTranslationContactPageData } from "./data/contact-page-data";
+import { fetchContactPageData } from "./data/contact-page-data";
+import { LocaleParams } from "@/i18n/local-params";
 
-export default async function KontaktPage() {
-  const data = await fetchTranslationContactPageData();
+export default async function KontaktPage(props: LocaleParams) {
+  const { locale } = await props.params;
+  const data = await fetchContactPageData(locale);
 
   return <PageWrapper pageContent={<KontaktScreen data={data} />} />;
 }

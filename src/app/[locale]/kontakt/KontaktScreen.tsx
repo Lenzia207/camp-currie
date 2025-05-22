@@ -28,9 +28,9 @@ export default function KontaktScreen({ data }: KontaktScreenProps) {
       </div>
 
       <div className="flex flex-row gap-10 justify-center items-stretch flex-wrap py-20">
-        {data.contactCards.map((card: ContactCard) => (
+        {data.contactCards.map((card: ContactCard, id) => (
           <AppCard
-            key={card.id}
+            key={id}
             variant="icon"
             title={card.title}
             description={card.description}

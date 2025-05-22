@@ -33,9 +33,9 @@ export default async function Home() {
       // />
       // )
       // }
-      pageContent={(translations) => (
+      pageContent={
         <HomeScreen data={data} />
-      )}
+      }
     />
   );
 }

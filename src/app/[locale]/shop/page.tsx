@@ -2,13 +2,9 @@ import PageWrapper from "@/components/PageWrapper";
 import Image from "next/image";
 
 export default async function ShopPage() {
-  const translationString = "";
-  const translationKeys = [""];
   return (
     <PageWrapper
-      translationString={translationString}
-      translationKeys={translationKeys}
-      pageContent={(translations) => (
+      pageContent={
         <div className="flex justify-center p-20">
           <Image
             src="/images/coming-soon-shop.webp"
@@ -17,7 +13,7 @@ export default async function ShopPage() {
             height={720}
           />
         </div>
-      )}
+      }
     />
   );
 }

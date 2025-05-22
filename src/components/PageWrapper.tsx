@@ -9,8 +9,8 @@ import { generateLocaleParams } from "@/app/utils";
 
 interface PageWrapperProps {
   readonly landingSection?: (translations: Record<string, string>) => ReactNode;
-  readonly headerContent?: (translations: Record<string, string>) => ReactNode;
-  readonly pageContent: (translations: Record<string, string>) => ReactNode;
+  readonly headerContent?: ReactNode;
+  readonly pageContent:  ReactNode;
   readonly translationString?: string;
   readonly translationKeys?: string[];
 }
@@ -34,13 +34,13 @@ export default async function PageWrapper({
       <div className="bg-beige">
         {landingSection?.(translations)}
         <MainNavigation />
-        {headerContent?.(translations)}
+        {headerContent}
         <CookieBanner />
 
         <div
         // className="md:pt-10 md:pl-32 md:pr-32"
         >
-          {pageContent(translations)}
+          {pageContent}
         </div>
 
         <Footer />

@@ -1,5 +1,9 @@
 import * as LucideIcons from "lucide-react";
 
+export function generateLocaleParams() {
+  return [{ locale: "de" }, { locale: "en" }];
+}
+
 export const getIconByName = (
   iconName: string
 ): React.ComponentType<any> | undefined => {

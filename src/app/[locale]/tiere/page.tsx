@@ -1,6 +1,6 @@
 import PageWrapper from "@/components/PageWrapper";
 
-export default async function MitgliedPage() {
+export default async function NewsPage() {
   const translationString = "";
   const translationKeys = [""];
   return (
@@ -9,7 +9,7 @@ export default async function MitgliedPage() {
       translationKeys={translationKeys}
       pageContent={(translations) => (
         <div>
-          <h1>Werde Mitglied</h1>
+          <h1>Unsere Tiere</h1>
         </div>
       )}
     />

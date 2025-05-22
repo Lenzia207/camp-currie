@@ -21,6 +21,10 @@ export const routing = defineRouting({
       en: "/house-and-farm",
       de: "/haus-und-hof",
     },
+    "/tiere":{
+      en: "/animals",
+      de: "/tiere",
+    },
     "/kontakt": {
       en: "/contact",
       de: "/kontakt",
@@ -29,9 +33,9 @@ export const routing = defineRouting({
       en: "/news",
       de: "/news",
     },
-    "/mitglied": {
+    "/mitmachen": {
       en: "/member",
-      de: "/mitglied",
+      de: "/mitmachen",
     },
     "/shop": {
       en: "/shop",

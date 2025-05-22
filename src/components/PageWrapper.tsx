@@ -3,8 +3,9 @@ import MainNavigation from "./ui/MainNavigation/MainNavigation";
 import { getTranslations } from "next-intl/server";
 import CookieBanner from "./Cookies/CookieBanner";
 import { CookieConsentProvider } from "./Cookies/CookieConsentContext";
-import FooterUI from "./ui/Footer/FooterUI";
 import Footer from "./ui/Footer/Footer";
+import { generateLocaleParams } from "@/app/utils";
+
 
 interface PageWrapperProps {
   readonly landingSection?: (translations: Record<string, string>) => ReactNode;
@@ -13,6 +14,7 @@ interface PageWrapperProps {
   readonly translationString?: string;
   readonly translationKeys?: string[];
 }
+export const generateStaticParams = generateLocaleParams;
 
 export default async function PageWrapper({
   landingSection,

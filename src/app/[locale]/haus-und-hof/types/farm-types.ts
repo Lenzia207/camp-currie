@@ -17,12 +17,12 @@ export interface ImageGalleryFarmArea {
   description: string;
 }
 
-interface FarmAreaImages {
+export interface FarmAreaImages {
   image: string;
   description: string;
 }
 
 export interface QuickInfoBanner {
   header: string;
-  bulletList?: { bulletPoint: string }[];
+  bulletList: { bulletPoint: string }[];
 }

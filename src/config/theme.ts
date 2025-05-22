@@ -25,7 +25,7 @@ export const theme = {
     titleLarge: {
       fontFamily: "Anton",
       fontSize: "3.5rem",
-      letterSpacing: "0.1rem",
+      letterSpacing: "0.05rem",
     },
     titleMedium: {
       fontFamily: "Anton",

@@ -1,55 +1,49 @@
 {
-  "FarmPage": {    "pageTitle": "Unser Hof",
+  "FarmPage": {
+    "pageTitle": "Unser Hof",
     "pageDescription": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et",
     "headerImage": "",
     "imageGallerySection": {
       "farmArea": [
-      {
-        "id": 1,
-        "title": "Wohnhaus",
-        "description": "Unser liebevoll saniertes Wohnhaus aus dem 18. Jahrhundert.",
-        "areaImages": [
-          {
-            "id": 1,
-            "image": "https://picsum.photos/seed/picsum/1080/720",
-            "description": "Frontansicht mit alter Kastanie"
-          },
-          {
-            "id": 2,
-            "image": "https://picsum.photos/1080/720?grayscale",
-            "description": "Eingangsbereich mit Fachwerk"
-          }
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Wirtschaftstrakt",
-        "description": "Hier lagert Heu, unsere Werkstätten und Maschinen.",
-        "areaImages": [
-          {
-            "id": 1,
-            "image": "https://picsum.photos/seed/picsum/1080/720",
-            "description": "Maschinenhalle innen"
-          },
-          {
-            "id": 2,
-            "image": "https://picsum.photos/seed/picsum/1080/720",
-            "description": "Alte Werkstattgarage"
-          }
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Stall Schafe",
-        "description": "Unser gemütlicher Stall für die wolligen Vierbeiner.",
-        "areaImages": [
-          {
-            "id": 1,
-            "image": "https://picsum.photos/seed/picsum/1080/720",
-            "description": "Schafe auf der Weide"
-          }
-        ]      }
-    ]
+        {
+          "title": "Wohnhaus",
+          "description": "Unser liebevoll saniertes Wohnhaus aus dem 18. Jahrhundert.",
+          "areaImages": [
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "description": "Frontansicht mit alter Kastanie"
+            },
+            {
+              "image": "https://picsum.photos/1080/720?grayscale",
+              "description": "Eingangsbereich mit Fachwerk"
+            }
+          ]
+        },
+        {
+          "title": "Wirtschaftstrakt",
+          "description": "Hier lagert Heu, unsere Werkstätten und Maschinen.",
+          "areaImages": [
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "description": "Maschinenhalle innen"
+            },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "description": "Alte Werkstattgarage"
+            }
+          ]
+        },
+        {
+          "title": "Stall Schafe",
+          "description": "Unser gemütlicher Stall für die wolligen Vierbeiner.",
+          "areaImages": [
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "description": "Schafe auf der Weide"
+            }
+          ]
+        }
+      ]
     },
     "quickInfoBanner": {
       "header": "Details in Übersicht",

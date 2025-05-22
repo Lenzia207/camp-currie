@@ -45,9 +45,9 @@ export default function ImageGallerySection({ data }: GallerySectionProps) {
       </div>
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4 px-4">
-        {filteredPhotos.map((photo) => (
+        {filteredPhotos.map((photo, id) => (
           <div
-            key={photo.indexOf(photo)}
+            key={id}
             className="bg-gray-300 rounded-lg aspect-square flex items-center justify-center"
           >
             {/* Später: <img src={photo.image} alt={photo.description} className="object-cover w-full h-full rounded-lg" /> */}

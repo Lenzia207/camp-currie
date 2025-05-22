@@ -7,15 +7,15 @@ interface ImageGalleryListProps {
 }
 
 export default function ImageGalleryList({ items }: ImageGalleryListProps) {
-  const itemRefs = useMemo(
-    () => items.map(() => createRef<HTMLDivElement>()),
-    [items]
-  );
+  // const itemRefs = useMemo(
+  //   () => items.map(() => createRef<HTMLDivElement>()),
+  //   [items]
+  // );
 
-  const scrollTo = (idx: number) => {
-    const ref = itemRefs[idx].current;
-    if (ref) ref.scrollIntoView({ behavior: "smooth" });
-  };
+  // const scrollTo = (idx: number) => {
+  //   const ref = itemRefs[idx].current;
+  //   if (ref) ref.scrollIntoView({ behavior: "smooth" });
+  // };
 
   if (!items || items.length === 0) {
     return <div>No gallery data available</div>;
@@ -28,14 +28,14 @@ export default function ImageGalleryList({ items }: ImageGalleryListProps) {
         {items.map((item, idx) => (
           <div
             key={idx}
-            ref={itemRefs[idx]}
+            // ref={itemRefs[idx]}
             className="h-screen flex items-center justify-center"
           >
             {item.areaImages.map((image, imgIdx) => (
               <div key={imgIdx} className="flex flex-col items-center">
                 <img
-                  src={image}
-                  alt={item.title}
+                  src={image.image}
+                  alt={image.description}
                   className="max-h-96 object-cover mb-4"
                 />
               </div>
@@ -49,7 +49,7 @@ export default function ImageGalleryList({ items }: ImageGalleryListProps) {
         {items.map((item, idx) => (
           <button
             key={idx}
-            onClick={() => scrollTo(idx)}
+            // onClick={() => scrollTo(idx)}
             className="block w-full text-left p-4 rounded-lg shadow hover:bg-gray-50 transition"
           >
             <h3 className="font-extrabold text-xl mb-1">{item.title}</h3>

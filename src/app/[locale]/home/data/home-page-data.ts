@@ -10,12 +10,12 @@ export async function fetchTranslationHomePageData(): Promise<HomePageData> {
 
   // IDs of all cards in the about section
   // This should be replaced with a dynamic fetch from the backend or a config file
-  const cardIds = ["1", "2", "3"];
+  const cardIds = ["0", "1", "2"];
 
-  const faqIds = ["1", "2", "3", "4"];
+  const faqIds = ["0", "1", "2", "3"];
 
   const imageGalleryCategory = [
-   "1", "2", "3", "4", "5"
+   "0", "1", "2", "3", "4"
   ];
 
   return {

@@ -33,6 +33,10 @@ const roboto = Roboto_Flex({
   variable: '--font-roboto',
 });
 
+export async function generateStaticParams() {
+  return [{ lang: 'en' }, { lang: 'de' }]
+}
+
 export default async function LocaleLayout({
   children,
   params,

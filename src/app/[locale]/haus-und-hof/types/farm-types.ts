@@ -12,7 +12,7 @@ export interface FarmPageData {
 }
 
 export interface ImageGalleryFarmArea {
-  areaImages: string[];
+  areaImages: FarmAreaImages[];
   title: string;
   description: string;
 }
@@ -26,7 +26,3 @@ export interface QuickInfoBanner {
   header: string;
   columns?: string[][];
 }
-
-// interface QuickInfoBannerBulletPoints {
-//   bulletPoint: string;
-// }

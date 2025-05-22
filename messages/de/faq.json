@@ -1,23 +1,27 @@
 {
   "FAQ": {
     "titleFAQ": "Häufige Fragen",
-    "questions": {
-      "1": {
+    "questions": [
+       {
+        "id": 1,
         "question": "Frage Nummer #1",
         "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
       },
-      "2": {
+       {
+        "id": 2,
         "question": "Frage Nummer #2",
         "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
       },
-      "3": {
+       {
+        "id": 3,
         "question": "Frage Nummer #3",
         "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
       },
-      "4": {
+       {
+        "id": 4,
         "question": "Frage Nummer #4",
         "answer": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr..."
       }
-    }
+    ]
   }
 }

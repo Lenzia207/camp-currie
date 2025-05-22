@@ -33,7 +33,7 @@ export default function NewsScreen({ data, locale }: NewsScreenProps) {
           <BlogItem            key={item.slug || idx}
             category={item.category}
             title={item.title}
-            description={item.description}
+            description={item.header}
             imagePath={item.image}
             slug={item.slug || `${idx}`}
             locale={locale}

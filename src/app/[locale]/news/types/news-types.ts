@@ -5,7 +5,8 @@ export interface NewsPageData {
 
 export interface NewsBlogs {
     title: string;
-    description: string;
+    header: string;
+    mainText: string;
     image: string;
     date: string;
     category: string;

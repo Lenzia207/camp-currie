@@ -4,7 +4,6 @@ import AppButton from "@/components/ui/Buttons/AppButton";
 import { theme } from "@/config/theme";
 import Image from "next/image";
 import Link from "next/link";
-import { Url } from "url";
 
 interface BlogItemProps {
   title: string;

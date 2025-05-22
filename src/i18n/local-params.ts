@@ -3,3 +3,9 @@ export interface LocaleParams {
     locale: string;
   };
 }
+export interface LocaleSlugParams {
+  params: {
+    locale: string;
+    slug: string
+  };
+}

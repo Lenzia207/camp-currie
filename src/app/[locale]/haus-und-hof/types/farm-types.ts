@@ -24,5 +24,5 @@ interface FarmAreaImages {
 
 export interface QuickInfoBanner {
   header: string;
-  columns?: string[][];
+  bulletList?: { bulletPoint: string }[];
 }

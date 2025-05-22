@@ -21,7 +21,7 @@ export default async function FarmScreen({ data }: FarmScreenProps) {
       <DescriptionOverview description={data.pageDescription} />
 
       <ImageGalleryList items={data.imageGallerySection.farmArea} />
-      <BulletPointBanner title={data.quickInfoBanner.header} columns={data.quickInfoBanner?.columns ?? []} />
+      <BulletPointBanner title={data.quickInfoBanner.header} bulletList={data.quickInfoBanner.bulletList ?? []} />
       <HofArealSection pageTitle={data.hofArealSection?.header ?? ""} />
     </div>
   );

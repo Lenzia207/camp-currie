@@ -8,6 +8,7 @@ interface GeneralButtonProps {
   onClick?: () => void;
   text: ReactNode;
   disabled?: boolean;
+  font: "titleSmall" | "paragraphLight";
 }
 
 export default function GeneralButton({
@@ -15,13 +16,14 @@ export default function GeneralButton({
   type = "button",
   text,
   disabled,
+  font = "titleSmall",
   ...props
 }: GeneralButtonProps) {
   return (
     <button
       onClick={onClick}
-      className="bg-primary hover:bg-black mt-auto text-white py-3 w-full rounded-full"
-      style={theme.font.titleSmall}
+      className={`bg-primary hover:bg-black mt-auto text-white py-3 w-full rounded-full`}
+      style={theme.font[font]}
       disabled={disabled}
       type={type}
       {...props}

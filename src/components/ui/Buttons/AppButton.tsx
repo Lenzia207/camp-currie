@@ -7,7 +7,7 @@ type TagButtonProps = {
   text: string;
   className?: string;
   onClick?: () => void;
-  children: ReactNode;
+  children: ReactNode;  
 };
 
 type GeneralButtonProps = {
@@ -17,6 +17,7 @@ type GeneralButtonProps = {
   onClick?: () => void;
   text: ReactNode;
   disabled?: boolean;
+  font: "titleSmall" | "paragraphLight";
 };
 
 type AppCardProps = GeneralButtonProps | TagButtonProps;

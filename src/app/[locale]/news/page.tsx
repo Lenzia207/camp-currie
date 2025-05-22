@@ -1,12 +1,15 @@
 import PageWrapper from "@/components/PageWrapper";
+import { LocaleParams } from "@/i18n/local-params";
+import { fetchNewsPageData } from "./data/news-data";
+import NewsScreen from "./NewsScreen";
 
-export default async function NewsPage() {
+export default async function NewsPage(props: LocaleParams) {
+  const { locale } = await props.params;
+  const data = await fetchNewsPageData(locale);
   return (
     <PageWrapper
       pageContent={
-        <div>
-          <h1>Aktuelle News</h1>
-        </div>
+        <NewsScreen data={data} />
       }
     />
   );

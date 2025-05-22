@@ -1,0 +1,45 @@
+"use client";
+import { useState } from "react";
+import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
+import CategoryFilter from "@/components/ui/Filters/CategoryFilter";
+import { NewsBlogs, NewsPageData } from "./types/news-types";
+import BlogItem from "./components/BlogItem";
+
+interface NewsScreenProps {
+  data: NewsPageData;
+}
+
+export default function NewsScreen({ data }: NewsScreenProps) {
+  const [filteredCategories, setFilteredCategories] = useState<NewsBlogs[]>(
+    data.blogs
+  );
+
+  return (
+    <div>
+      <div className="flex flex-col items-center">
+        <TitleHeader title={data.title} />
+      </div>
+
+      <CategoryFilter
+        items={data.blogs}
+        getCategory={(cat) => cat.category}
+        onFilterChange={setFilteredCategories}
+        defaultCategory="Alle"
+      />
+
+      <div className="flex flex-col gap-10 px-20 pb-10">
+        {filteredCategories.map((item, idx) => (
+          <BlogItem
+            key={idx}
+            category={item.category}
+            title={item.title}
+            description={item.description}
+            imagePath={item.image}
+            slug={`/news/${idx}`}
+           
+          />
+        ))}
+      </div>
+    </div>
+  );
+}

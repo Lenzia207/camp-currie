@@ -18,6 +18,7 @@ export default getRequestConfig(async ({requestLocale}) => {
       ...(await import(`../../messages/${locale}/farm.json`)).default,
       ...(await import(`../../messages/${locale}/about.json`)).default,
       ...(await import(`../../messages/${locale}/faq.json`)).default,
+      ...(await import(`../../messages/${locale}/news.json`)).default,
       ...(await import(`../../messages/${locale}/contact.json`)).default,
       ...(await import(`../../messages/${locale}/footer.json`)).default,
     }

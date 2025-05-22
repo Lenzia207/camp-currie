@@ -9,4 +9,5 @@ export interface NewsBlogs {
     image: string;
     date: string;
     category: string;
+    slug: string;
 }

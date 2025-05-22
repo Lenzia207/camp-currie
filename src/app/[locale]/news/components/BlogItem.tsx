@@ -12,6 +12,7 @@ interface BlogItemProps {
   description: string;
   imagePath: string;
   slug: string;
+  locale: string;
 }
 
 export default function BlogItem({
@@ -20,6 +21,7 @@ export default function BlogItem({
   description,
   imagePath,
   slug,
+  locale,
 }: BlogItemProps) {
   return (
     <div className="flex flex-col md:flex-row gap-8 bg-white rounded-lg overflow-hidden hover:shadow-md transition-shadow duration-300">
@@ -49,9 +51,7 @@ export default function BlogItem({
           <p className="text-black mb-6" style={theme.font.paragraph}>
             {description}
           </p>
-        </div>
-
-        <Link href={slug}>
+        </div>        <Link href={`/${locale}/news/${slug}`}>
           <AppButton
             variant="general"
             text="ARTIKEL LESEN"

@@ -9,7 +9,7 @@ export default async function NewsPage(props: LocaleParams) {
   return (
     <PageWrapper
       pageContent={
-        <NewsScreen data={data} />
+        <NewsScreen data={data} locale={locale} />
       }
     />
   );

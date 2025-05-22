@@ -7,9 +7,10 @@ import BlogItem from "./components/BlogItem";
 
 interface NewsScreenProps {
   data: NewsPageData;
+  locale: string;
 }
 
-export default function NewsScreen({ data }: NewsScreenProps) {
+export default function NewsScreen({ data, locale }: NewsScreenProps) {
   const [filteredCategories, setFilteredCategories] = useState<NewsBlogs[]>(
     data.blogs
   );
@@ -29,13 +30,13 @@ export default function NewsScreen({ data }: NewsScreenProps) {
 
       <div className="flex flex-col gap-10 px-20 pb-10">
         {filteredCategories.map((item, idx) => (
-          <BlogItem
-            key={idx}
+          <BlogItem            key={item.slug || idx}
             category={item.category}
             title={item.title}
             description={item.description}
             imagePath={item.image}
-            slug={`/news/${idx}`}
+            slug={item.slug || `${idx}`}
+            locale={locale}
            
           />
         ))}

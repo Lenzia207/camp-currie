@@ -1,16 +1,14 @@
 import { ReactNode } from "react";
 import MainNavigation from "./ui/MainNavigation/MainNavigation";
-import { getTranslations } from "next-intl/server";
 import CookieBanner from "./Cookies/CookieBanner";
 import { CookieConsentProvider } from "./Cookies/CookieConsentContext";
 import Footer from "./ui/Footer/Footer";
 import { generateLocaleParams } from "@/app/utils";
 
-
 interface PageWrapperProps {
-  readonly landingSection?: (translations: Record<string, string>) => ReactNode;
+  readonly landingSection?: ReactNode;
   readonly headerContent?: ReactNode;
-  readonly pageContent:  ReactNode;
+  readonly pageContent: ReactNode;
   readonly translationString?: string;
   readonly translationKeys?: string[];
 }
@@ -20,19 +18,11 @@ export default async function PageWrapper({
   landingSection,
   headerContent,
   pageContent,
-  translationString,
-  translationKeys,
 }: PageWrapperProps) {
-  const t = await getTranslations(translationString);
-
-  const translations: Record<string, string> = Object.fromEntries(
-    (translationKeys ?? []).map((key) => [key, t(key)])
-  );
-
   return (
     <CookieConsentProvider>
       <div className="bg-beige">
-        {landingSection?.(translations)}
+        {landingSection}
         <MainNavigation />
         {headerContent}
         <CookieBanner />

@@ -10,20 +10,15 @@ export const generateStaticParams = generateLocaleParams;
 export default async function Home(props: LocaleParams) {
   const { locale } = await props.params;
 
-  const translationString = "HomePage";
-  const translationKeys = ["headerText", "headerSubText"];
-
   const data = await fetchHomePageData(locale);
   return (
     <PageWrapper
-      translationString={translationString}
-      translationKeys={translationKeys}
-      landingSection={(translations) => (
+      landingSection={
         <LandingSection
-          title={translations.headerText}
-          subTitle={translations.headerSubText}
+          title={data.landingSection.headerText}
+          subTitle={data.landingSection.headerSubText}
         />
-      )}
+      }
       pageContent={<HomeScreen data={data} />}
     />
   );

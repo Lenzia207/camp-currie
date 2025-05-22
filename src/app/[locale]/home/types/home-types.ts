@@ -2,12 +2,18 @@
  * Type declarations for the home page.
  */
 export interface HomePageData {
+  landingSection: LandingSection;
   aboutSection: AboutSectionData;
   hofSection: HofSection;
   animalSection: AnimalSection;
   communitySection: CommunitySectionData;
   imageGallerySection: ImageGallerySection;
   faqSection: FAQSectionData;
+}
+
+export interface LandingSection {
+  headerText: string;
+  headerSubText: string;
 }
 
 export interface AboutSectionData {

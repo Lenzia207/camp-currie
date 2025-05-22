@@ -1,11 +1,13 @@
 {
   "HomePage": {
-    "headerText": "Camp Currie",
-    "headerSubText": "A community farm for sustainable agriculture in Upper Austria",
+    "landingSection": {
+      "headerText": "Camp Currie",
+      "headerSubText": "A community farm for sustainable agriculture in Upper Austria"
+    },
     "aboutSection": {
-      "aboutUsTitle": "About Us",
-      "aboutUsDescription": "A community farm for sustainable agriculture in Upper Austria. Camp Currie is more than just an organic farm - it is a place where people come together to create new things. Our goal is to manage a full-time farm communally and to take innovative paths in agriculture.",
-      "aboutCards": [
+      "title": "About Us",
+      "description": "A community farm for sustainable agriculture in Upper Austria. Camp Currie is more than just an organic farm - it is a place where people come together to create new things. Our goal is to manage a full-time farm communally and to take innovative paths in agriculture.",
+      "cards": [
         {
           "title": "History",
           "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
@@ -23,15 +25,18 @@
         }
       ]
     },
-    "titleHof": "Our Farm",
-    "descriptionHof": "With 26 hectares of beautifully rounded land - including 6 hectares of forest, 14 hectares of meadows and 6 hectares of arable land - our farm offers an impressive variety. Two ponds, a swamp area, forest, meadows and fields invite you to discover the small and large wonders of nature. Our buildings include a cozy, habitable farmhouse and a larger three-sided courtyard with farm buildings such as hayloft, stables and machine hall. We have lovingly renovated the stables and the residential building - the perfect place for new ideas and shared life.",
-
-    "titleAnimal": "Our Animals",
-    "descriptionAnimal": "On our farm live sheep, cows, chickens, ducks, turkeys, geese, two ponies and boarding horses. And who knows? Maybe more animals will be added soon. We grow cereals, potatoes and a variety of vegetables and herbs in our house garden - of course organically.",
+    "hofSection": {
+      "title": "Our Farm",
+      "description": "With 26 hectares of beautifully rounded land - including 6 hectares of forest, 14 hectares of meadows and 6 hectares of arable land - our farm offers an impressive variety. Two ponds, a swamp area, forest, meadows and fields invite you to discover the small and large wonders of nature. Our buildings include a cozy, habitable farmhouse and a larger three-sided courtyard with farm buildings such as hayloft, stables and machine hall. We have lovingly renovated the stables and the residential building - the perfect place for new ideas and shared life."
+    },
+    "animalSection": {
+      "title": "Our Animals",
+      "description": "On our farm live sheep, cows, chickens, ducks, turkeys, geese, two ponies and boarding horses. And who knows? Maybe more animals will be added soon. We grow cereals, potatoes and a variety of vegetables and herbs in our house garden - of course organically."
+    },
     "communitySection": {
-      "titleCommunity": "Living and Shaping Together",
-      "subTitleCommunity": "Living and Shaping Together",
-      "descriptionCommunity": "Our community project consists of a versatile group of 4-6 people who live in the farmhouse and shape it together. The common rooms - kitchen, bathroom, living room and dining room - are used by all of us. Camp Currie is a place with plenty of space and full of possibilities, where ideas can grow and be realized. What connects us is the joy of organic farming, healthy eating and the joint design of a sustainable lifestyle. [BREAK] Would you like to become part of our community and help shape the project? We cordially invite you to get to know us and to shape the future of Camp Currie together with us.",
+      "title": "Living and Shaping Together",
+      "subTitle": "Living and Shaping Together",
+      "description": "Our community project consists of a versatile group of 4-6 people who live in the farmhouse and shape it together. The common rooms - kitchen, bathroom, living room and dining room - are used by all of us. Camp Currie is a place with plenty of space and full of possibilities, where ideas can grow and be realized. What connects us is the joy of organic farming, healthy eating and the joint design of a sustainable lifestyle. [BREAK] Would you like to become part of our community and help shape the project? We cordially invite you to get to know us and to shape the future of Camp Currie together with us.",
       "callToActionText": "Become a member now",
       "callToActionButton": "Learn more about the community"
     },

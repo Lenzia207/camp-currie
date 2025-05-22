@@ -36,10 +36,10 @@ export default function CardGridSection({
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 justify-items-center">
-          {cards.map((card: ValueCard) => (
+          {cards.map((card: ValueCard, id) => (
             <AppCards
               variant="info"
-              key={card.id}
+              key={id}
               title={card.title}
               description={card.description}
             />

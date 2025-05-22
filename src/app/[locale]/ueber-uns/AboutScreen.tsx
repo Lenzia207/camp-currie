@@ -14,12 +14,12 @@ export default function AboutScreen({ data }: AboutScreenProps) {
   return (
     <div className="bg-background">
       <HeaderBanner
-        title={data.pageTitle}
+        title={data.title}
         imageUrl={""}
         className="text-black"
       />
 
-      <DescriptionOverview description={data.pageDescription} />
+      <DescriptionOverview description={data.description} />
 
       <InfoSection
         title={"Geschichte"}

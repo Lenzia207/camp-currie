@@ -2,10 +2,9 @@
  * Type declarations for the home page.
  */
 export interface AboutPageData {
-  pageTitle: string;
-  pageDescription: string;
+  title: string;
+  description: string;
   valueSection: ValueSectionData;
-
 }
 
 export interface ValueSectionData {
@@ -16,8 +15,6 @@ export interface ValueSectionData {
 }
 
 export interface ValueCard {
-  id: string;
   title: string;
   description: string;
-
 }

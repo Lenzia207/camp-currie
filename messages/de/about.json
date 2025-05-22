@@ -6,32 +6,32 @@
       "title": "Philosophie",
       "description": "Um dieses Gemeinschaftsprojekt zukunftsträchtig und nachhaltig zu gestalten sind uns einige Aspekte grundlegend wichtig",
       "icon": "Shell",
-      "cards": {
-        "1": {
+      "cards": [
+        {
           "title": "Wirtschaftliche Unabhängigkeit",
           "description": "Wir arbeitet stetig daran so viel wie möglich von unseren eigenen Nahrungsmitteln, Energie und anderen Notwendigkeiten produzieren, um unsere Abhängigkeit von externen Systemen zu verringern."
         },
-        "2": {
+        {
           "title": "Gemeinschaft",
           "description": "Wir glauben an die Kraft, zusammenzuarbeiten, Ressourcen zu teilen und sich gegenseitig zu unterstützen, um eine stärkere und widerstandsfähigere Gemeinschaft zu schaffen."
         },
-        "3": {
+        {
           "title": "Qualität statt Quantität",
           "description": "Wir arbeitet stetig daran so viel wie möglich von unseren eigenen Nahrungsmitteln, Energie und anderen Notwendigkeiten produzieren, um unsere Abhängigkeit von externen Systemen zu verringern."
         },
-        "4": {
+        {
           "title": "Nachhaltigkeit",
           "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
         },
-        "5": {
+        {
           "title": "Respekt",
           "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
         },
-        "6": {
+        {
           "title": "Verantwortung",
           "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
         }
-      }
+      ]
     }
   }
 }

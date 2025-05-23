@@ -8,7 +8,7 @@ export interface NewsBlogs {
     header: string;
     mainText: string;
     image: string;
-    date: string;
+    date: string; // ISO date string format (YYYY-MM-DD)
     category: string;
     slug: string;
 }

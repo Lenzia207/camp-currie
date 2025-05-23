@@ -4,12 +4,17 @@ import { theme } from "@/config/theme";
 import { NewsBlogs } from "../types/news-types";
 import Image from "next/image";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
+import { formatDate } from "../utils/date-formatter";
+import { calculateReadingTime, formatReadingTime } from "../utils/read-time";
 
 interface BlogPostScreenProps {
   blog: NewsBlogs;
+  locale: string;
 }
 
-export default function BlogPostScreen({ blog }: BlogPostScreenProps) {
+export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
+  const readingTime = calculateReadingTime(blog.mainText);
+
   return (
     <article>
       <div className="max-w-7xl mx-auto px-4 pt-8 bg-background">
@@ -27,18 +32,15 @@ export default function BlogPostScreen({ blog }: BlogPostScreenProps) {
         </div>
       </div>
 
-      <div className="pt-20 bg-white">
+      <div className="py-20 bg-white">
         <div className="flex max-w-7xl mx-auto px-4 ">
           <header className="flex-1 mb-8">
             <div className="flex flex-col gap-2 mb-4">
-              <span
-                className="text-primary"
-                style={theme.font.paragraphLight}
-              >
-                {blog.category}
+              <span className="text-black" style={theme.font.paragraphLight}>
+              {formatReadingTime(readingTime, locale)}
               </span>
               <span className="text-black" style={theme.font.paragraphLight}>
-                {blog.date}
+                {formatDate(blog.date, locale)}
               </span>
             </div>
           </header>

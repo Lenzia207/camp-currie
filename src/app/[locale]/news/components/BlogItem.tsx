@@ -50,7 +50,8 @@ export default function BlogItem({
           <p className="text-black mb-6" style={theme.font.paragraph}>
             {description}
           </p>
-        </div>        <Link href={`/${locale}/news/${slug}`}>
+        </div>
+        <Link href={`/${locale}/news/${slug}`}>
           <AppButton
             variant="general"
             text="ARTIKEL LESEN"

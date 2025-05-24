@@ -19,13 +19,12 @@ function convertGermanChars(str: string): string {
  * Generates a URL-friendly slug from a title and date
  * @param title The title to convert into a slug
  * @param date ISO date string (YYYY-MM-DD)
- * @param category Optional category to prefix the slug
  * @returns URL-friendly slug
  */
 export function generateSlug(
   title: string,
-  date: string,
-  category?: string
+  date?: string,
+
 ): string {
   // Convert title to lowercase and handle special characters
   let slug = convertGermanChars(title.toLowerCase());
@@ -37,14 +36,15 @@ export function generateSlug(
     .replace(/-+/g, "-") // Replace multiple hyphens with single hyphen
     .trim(); // Remove trailing spaces
 
-  // Get the year from the date
-  const year = new Date(date).getFullYear();
-  const month = new Date(date).getMonth() + 1; // Months are zero-based
-  const day = new Date(date).getDate();
+  // Get the year from the date or use current date if not provided
+  const dateObj = date ? new Date(date) : null;
+  const year = dateObj?.getFullYear();
+  const month = dateObj?.getMonth()? + 1 : 1; // Months are 0-indexed in JavaScript, so add 1
+  const day = dateObj?.getDate();
 
   const blogDate = `${year}${month
     .toString()
-    .padStart(2, "0")}${day.toString()}`;
+    .padStart(2, "0")}${day?.toString()}`;
 
   // Limit slug length while keeping words intact
   const maxSlugLength = 50;
@@ -58,6 +58,10 @@ export function generateSlug(
         break;
       }
     }
+  }
+
+  if (date == null || date == undefined || date == "") {
+    return slug; // If no date, return just the slug
   }
 
   // Combine parts: category (if exists) + year + slug

@@ -4,7 +4,7 @@ import CookieGate from "@/components/Cookies/CookieGate";
 import AppCard from "@/components/Cards/AppCards";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
-import { contactEmail, contactPhone, facebookWebLink } from "@/config/webLinks";
+import { facebookWebLink } from "@/config/webLinks";
 import dynamic from "next/dynamic";
 import { ContactCard, ContactPageData } from "./types/types";
 

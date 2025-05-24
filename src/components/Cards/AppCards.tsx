@@ -1,5 +1,6 @@
 import { IconCard } from "./IconCard";
 import { InfoCard } from "./InfoCard";
+import { ImageCard } from "./ImageCard";
 
 type IconProps = {
   variant: "icon";
@@ -12,10 +13,11 @@ type IconProps = {
 };
 
 type ImageProps = {
+  href?: string | null;
   variant: "image";
+  image: string;
   title: string;
-  description: string;
-  imageUrl: string;
+  description: string | React.ReactNode;
 };
 
 type InfoProps = {
@@ -30,8 +32,8 @@ export default function AppCard(props: AppCardProps) {
   switch (props.variant) {
     case "icon":
       return <IconCard {...props} />;
-    // case "image":
-    //   return <ImageCard {...props} />;
+    case "image":
+      return <ImageCard {...props} />;
     case "info":
       return <InfoCard {...props} />;
     default:

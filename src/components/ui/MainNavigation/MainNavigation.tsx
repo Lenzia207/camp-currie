@@ -12,6 +12,7 @@ import { routing } from '@/i18n/routing';
 const MainNavigation: React.FC = () => {
   const t = useTranslations("NavLinks");
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isSticky, setIsSticky] = useState(false);
   const [navItems, setNavItems] = useState<
     { href: keyof typeof routing.pathnames; label: string }[]
   >([]);
@@ -26,13 +27,31 @@ const MainNavigation: React.FC = () => {
     fetchNavItems();
   }, [t]);
 
+  useEffect(() => {
+    const handleScroll = () => {
+      const offset = window.scrollY;
+      setIsSticky(offset > 0);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
   // Toggle the mobile menu
   const toggleMenuHandler = () => {
     setIsMenuOpen((prevState) => !prevState);
   };
 
   return (
-    <nav className={navigationClass} id="content">
+    <nav
+      className={`${navigationClass} sticky top-0 z-50 transition-all duration-300 ${
+        isSticky ? "bg-white shadow-md" : "bg-transparent"
+      }`}
+      id="content"
+    >
       <AppLogo logoImage="/logos/camp_currie_logo_big.png" />
 
       {/* Only visible on mobile */}

@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import type { ImageGalleryCategory } from "../types/home-types";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
-import CategoryFilter from "@/components/ui/Filters/CategoryFilter";
+import CategoryFilter from "@/components/Filters/CategoryFilter";
 
 interface GallerySectionProps {
   title: string;

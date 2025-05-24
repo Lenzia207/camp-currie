@@ -8,23 +8,21 @@ import { generateLocaleParams } from "@/app/utils";
 interface PageWrapperProps {
   locale: string;
   readonly landingSection?: ReactNode;
-  readonly headerContent?: ReactNode;
   readonly pageContent: ReactNode;
 }
 export const generateStaticParams = generateLocaleParams;
 
 export default async function PageWrapper({
-  landingSection,
-  headerContent,
-  pageContent,
   locale,
+  landingSection,
+  pageContent,
 }: PageWrapperProps) {
   return (
     <CookieConsentProvider>
       <div className="bg-background">
         {landingSection}
         <MainNavigation locale={locale} />
-        {headerContent}
+        
         <CookieBanner />
 
         <div>{pageContent}</div>

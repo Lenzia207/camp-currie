@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import AppButton from "../Buttons/AppButton";
+import AppButton from "../ui/Buttons/AppButton";
 
 interface CategoryFilterProps<T> {
   items: T[];

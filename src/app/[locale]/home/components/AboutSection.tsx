@@ -1,4 +1,4 @@
-import AppCard from "@/components/ui/Cards/AppCards";
+import AppCard from "@/components/Cards/AppCards";
 import { theme } from "@/config/theme";
 import { AboutCards } from "../types/home-types";
 

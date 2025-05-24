@@ -1,6 +1,6 @@
 import { getIconByName } from "@/app/utils";
-import AppCards from "@/components/ui/Cards/AppCards";
-import AppCard from "@/components/ui/Cards/AppCards";
+import AppCards from "@/components/Cards/AppCards";
+import AppCard from "@/components/Cards/AppCards";
 import { theme } from "@/config/theme";
 import { ValueCard } from "../types/types";
 

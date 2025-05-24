@@ -1,7 +1,7 @@
 "use client";
 
 import CookieGate from "@/components/Cookies/CookieGate";
-import AppCard from "@/components/ui/Cards/AppCards";
+import AppCard from "@/components/Cards/AppCards";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
 import { contactEmail, contactPhone, facebookWebLink } from "@/config/webLinks";

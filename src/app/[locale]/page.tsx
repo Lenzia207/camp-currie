@@ -13,6 +13,7 @@ export default async function Home(props: LocaleParams) {
   const data = await fetchHomePageData(locale);
   return (
     <PageWrapper
+      locale={locale}
       landingSection={
         <LandingSection
           title={data.landingSection.headerText}

@@ -17,6 +17,7 @@ export default async function BlogPost(props: LocaleSlugParams) {
 
   return (
     <PageWrapper
+      locale={locale}
       pageContent={<BlogPostScreen blog={blogPost} locale={locale} />}
     />
   );

@@ -7,5 +7,5 @@ export default async function KontaktPage(props: LocaleParams) {
   const { locale } = await props.params;
   const data = await fetchContactPageData(locale);
 
-  return <PageWrapper pageContent={<KontaktScreen data={data} />} />;
+  return <PageWrapper locale={locale} pageContent={<KontaktScreen data={data} />} />;
 }

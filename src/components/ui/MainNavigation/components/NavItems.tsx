@@ -4,7 +4,7 @@ import { navItemContainer, navItemLinkClass, navItemsDivClass } from '../MainNav
 
 interface NavItemsProps {
   isMenuOpen: boolean;
-  navItems: {  href: keyof typeof routing.pathnames; label: string }[];
+  navItems: ReadonlyArray<{ href: keyof typeof routing.pathnames; label: string }>;
 }
 
 const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {

@@ -8,6 +8,7 @@ export default async function NewsPage(props: LocaleParams) {
   const data = await fetchNewsPageData(locale);
   return (
     <PageWrapper
+    locale={locale}
       pageContent={
         <NewsScreen data={data} locale={locale} />
       }

@@ -7,5 +7,5 @@ export default async function AboutPage(props: LocaleParams) {
   const { locale } = await props.params;
   const data = await fetchAboutPageData(locale);
   
-  return <PageWrapper pageContent={<AboutScreen data={data} />} />;
+  return <PageWrapper locale={locale} pageContent={<AboutScreen data={data} />} />;
 }

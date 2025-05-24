@@ -6,5 +6,7 @@ import { LocaleParams } from "@/i18n/local-params";
 export default async function HausUndHof(props: LocaleParams) {
   const { locale } = await props.params;
   const data = await fetchFarmPageData(locale);
-  return <PageWrapper pageContent={<FarmScreen data={data} />} />;
+  return (
+    <PageWrapper locale={locale} pageContent={<FarmScreen data={data} />} />
+  );
 }

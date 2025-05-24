@@ -45,7 +45,6 @@ export function generateSlug(
   const blogDate = `${year}${month
     .toString()
     .padStart(2, "0")}${day.toString()}`;
-  console.log("Date " + date);
 
   // Limit slug length while keeping words intact
   const maxSlugLength = 50;

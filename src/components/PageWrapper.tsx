@@ -6,11 +6,10 @@ import Footer from "./ui/Footer/Footer";
 import { generateLocaleParams } from "@/app/utils";
 
 interface PageWrapperProps {
+  locale: string;
   readonly landingSection?: ReactNode;
   readonly headerContent?: ReactNode;
   readonly pageContent: ReactNode;
-  readonly translationString?: string;
-  readonly translationKeys?: string[];
 }
 export const generateStaticParams = generateLocaleParams;
 
@@ -18,12 +17,13 @@ export default async function PageWrapper({
   landingSection,
   headerContent,
   pageContent,
+  locale
 }: PageWrapperProps) {
   return (
     <CookieConsentProvider>
       <div className="bg-beige">
         {landingSection}
-        <MainNavigation />
+        <MainNavigation locale={locale}/>
         {headerContent}
         <CookieBanner />
 

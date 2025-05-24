@@ -12,11 +12,11 @@ export async function fetchNewsPageData(locale: string): Promise<NewsPageData> {
   // Generate slugs for each blog post
   const blogsWithSlugs = data.blogs.map((blog: NewsBlogs) => ({
     ...blog,
-    slug: generateSlug(blog.title, blog.date, blog.category)
+    slug: generateSlug(blog.title, blog.date, blog.category),
   }));
 
   return {
     ...data,
-    blogs: blogsWithSlugs
+    blogs: blogsWithSlugs,
   };
 }

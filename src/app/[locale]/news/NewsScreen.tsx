@@ -15,9 +15,6 @@ export default function NewsScreen({ data, locale }: NewsScreenProps) {
     data.blogs
   );
 
-  console.log("Slug " + data.blogs[0].slug);
-  
-
   return (
     <div>
       <div className="flex flex-col items-center">
@@ -34,12 +31,12 @@ export default function NewsScreen({ data, locale }: NewsScreenProps) {
       <div className="flex flex-col gap-10 px-20 pb-10">
         {filteredCategories.map((item, idx) => (
           <BlogItem
-            key={item.slug || idx}
+            key={idx}
             category={item.category}
             title={item.title}
             description={item.header}
             imagePath={item.image}
-            slug={item.slug || `${idx}`}
+            slug={item.slug}
             locale={locale}
           />
         ))}

@@ -37,7 +37,7 @@ export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
           <header className="flex-1 mb-8">
             <div className="flex flex-col gap-2 mb-4">
               <span className="text-black" style={theme.font.paragraphLight}>
-              {formatReadingTime(readingTime, locale)}
+                {formatReadingTime(readingTime, locale)}
               </span>
               <span className="text-black" style={theme.font.paragraphLight}>
                 {formatDate(blog.date, locale)}

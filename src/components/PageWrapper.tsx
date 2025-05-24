@@ -17,21 +17,17 @@ export default async function PageWrapper({
   landingSection,
   headerContent,
   pageContent,
-  locale
+  locale,
 }: PageWrapperProps) {
   return (
     <CookieConsentProvider>
-      <div className="bg-beige">
+      <div className="bg-background">
         {landingSection}
-        <MainNavigation locale={locale}/>
+        <MainNavigation locale={locale} />
         {headerContent}
         <CookieBanner />
 
-        <div
-        // className="md:pt-10 md:pl-32 md:pr-32"
-        >
-          {pageContent}
-        </div>
+        <div>{pageContent}</div>
 
         <Footer />
       </div>

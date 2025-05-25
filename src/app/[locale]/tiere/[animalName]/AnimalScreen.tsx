@@ -2,14 +2,18 @@
 import { useState } from "react";
 import OverlayScreen from "@/components/Overlay/OverlayScreen";
 import { Animal } from "../types/animals-types";
-import AnimalBreedsPage from "./AnimalBreedsPage";
 import { useRouter } from "next/navigation";
+import BreedsOverlayPage from "./BreedsOverlayPage";
 
-interface AnimalOverlayPageProps {
+interface AnimalScreenProps {
+  locale: string;
   data: Animal;
 }
 
-export default function AnimalOverlayPage({ data }: AnimalOverlayPageProps) {
+export default function AnimalScreen({
+  locale,
+  data,
+}: AnimalScreenProps) {
   const [isOpen, setIsOpen] = useState(true);
   const router = useRouter();
 
@@ -21,10 +25,17 @@ export default function AnimalOverlayPage({ data }: AnimalOverlayPageProps) {
       router.back();
     }, 300);
   };
+  console.log(`slug for breed ${data.breeds.map((breed) => breed.slug)}`);
+
+  const hrefSlug = `/${locale}/tiere/${data.animalNameSlug}/`;
 
   return (
     <OverlayScreen isOpen={isOpen} onClose={handleClose}>
-      <AnimalBreedsPage title={data.name} cards={data.breeds} />
+      <BreedsOverlayPage
+        title={data.name}
+        cards={data.breeds}
+        slugBreedDetail={hrefSlug}
+      />
     </OverlayScreen>
   );
 }

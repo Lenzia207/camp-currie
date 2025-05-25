@@ -20,4 +20,11 @@ export interface Breed {
   name: string;
   description: string;
   image: string;
+  attributes: Attributes;
+  slug: string;
+}
+
+export interface Attributes {
+  title: string;
+  list: string[];
 }

@@ -23,6 +23,7 @@ export default function AboutScreen({ data }: AboutScreenProps) {
 
       <InfoSection
         title={"Geschichte"}
+        descriptionType="paragraph"
         description={
           "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
         }
@@ -32,6 +33,7 @@ export default function AboutScreen({ data }: AboutScreenProps) {
 
       <InfoSection
         title={"Vision"}
+        descriptionType="paragraph"
         description={
           "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
         }

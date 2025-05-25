@@ -12,32 +12,80 @@
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "name": "Ayam Cemani",
-              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": [
+                  "Schwarzes Fleisch",
+                  "Seltene Rasse",
+                  "Hochwertige Eier"
+                ]
+              }
             },
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "name": "Bayrische-Landzwerge",
-              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": [
+                  "Kompakte Größe",
+                  "Hervorragende Legeleistung",
+                  "Robust und anpassungsfähig"
+                ]
+              }
             },
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "name": "Gà H'Mông",
-              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": [
+                  "Traditionelle vietnamesische Rasse",
+                  "Schwarzes Gefieder",
+                  "Anpassungsfähig an verschiedene Klimazonen"
+                ]
+              }
             },
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "name": "Meierij's Hoen",
-              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": [
+                  "Holländische Rasse",
+                  "Gute Legeleistung",
+                  "Robust und gesund"
+                ]
+              }
             },
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "name": "Sizilianische Kronenkämme",
-              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": [
+                  "Hervorragende Legeleistung",
+                  "Schöne Federzeichnung",
+                  "Anpassungsfähig an verschiedene Klimazonen"
+                ]
+              }
             },
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "name": "Perlhühner",
-              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": [
+                  "Exotisches Aussehen",
+                  "Hochwertiges Fleisch",
+                  "Gute Anpassungsfähigkeit"
+                ]
+              }
             }
           ]
         },

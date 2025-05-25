@@ -1,5 +1,5 @@
 import { fetchAnimalsPageData } from "../data/fetch-data-animals";
-import AnimalOverlayPage from "./AnimalOverlayPage";
+import AnimalScreen from "./AnimalScreen";
 
 interface AnimalPageProps {
   params: {
@@ -21,5 +21,9 @@ export default async function AnimalPage({ params }: AnimalPageProps) {
     return <div>Animal-Breed not found</div>;
   }
 
-  return <AnimalOverlayPage data={animal} />;
+  return (
+   
+   <AnimalScreen locale={locale} data={animal} />
+   
+  );
 }

@@ -17,7 +17,8 @@ type ImageProps = {
   variant: "image";
   image: string;
   title: string;
-  description: string | React.ReactNode;
+  titleSize?: "medium" | "small";
+  description?: string | React.ReactNode;
 };
 
 type InfoProps = {

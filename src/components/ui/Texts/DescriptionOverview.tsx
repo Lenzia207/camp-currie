@@ -6,7 +6,7 @@ interface DescriptionOverviewProps {
 
 export default function DescriptionOverview({ description }: DescriptionOverviewProps) {
   return (
-    <p className="p-20 md text-black text-center" style={theme.font.paragraph}>
+    <p className="py-20 md text-black text-center" style={theme.font.paragraph}>
       {description}
     </p>
   );

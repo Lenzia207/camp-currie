@@ -14,16 +14,16 @@ export default function AnimalBreedsPage({
   cards,
 }: AnimalBreedsPageProps) {
   return (
-    <div className="p-8">
+    <div className="py-20 px-10">
       {/* Title */}
-      <div className="text-center mb-8">
+      <div className="text-center mb-20">
         <h1 className="text-2xl" style={theme.font.titleLarge}>
           Unsere {title}
         </h1>
       </div>
 
       {/* Grid Layout */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {cards.map((card, index) => (
           <div
             key={index}

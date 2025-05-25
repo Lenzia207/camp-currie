@@ -3,7 +3,6 @@ import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { AnimalsPageData } from "./types/animals-types";
 import DescriptionOverview from "@/components/ui/Texts/DescriptionOverview";
 import AppCard from "@/components/Cards/AppCards";
-import { theme } from "@/config/theme";
 import Link from "next/link";
 
 interface AnimalsScreenProps {
@@ -17,7 +16,7 @@ export default function AnimalsScreen({ data, locale }: AnimalsScreenProps) {
       <HeaderBanner title={data.title} imageUrl={""} className="text-black" />
       <DescriptionOverview description={data.description} />
 
-      <div className="flex flex-row flex-wrap gap-10 justify-center items-stretch ">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 md:grid-cols-3 lg:grid-cols-4 justify-items-center  p-20">
         {data.animalsSection.animals.map((animal, id) => {
           const breedList = (
             <div className="flex flex-col items-center gap-2">

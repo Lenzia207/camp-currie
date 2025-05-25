@@ -26,7 +26,7 @@ export default function OverlayScreen({
   return (
     <div
       className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto"
-      onClick={(e) => e.stopPropagation()}
+      onClick={(e) => e.preventDefault()}
       role="dialog"
       aria-modal="true"
     >
@@ -37,7 +37,7 @@ export default function OverlayScreen({
       />
 
       {/* Modal Container with max height and scrollable content */}
-      <div className="relative bg-white rounded-xl shadow-2xl w-[90%] max-w-2xl max-h-[90vh] overflow-y-auto m-4 z-50">
+      <div className="relative bg-white w-[90%] sm:w-[80%] md:w-[70%] lg:w-[60%] max-h-[90vh] overflow-y-auto no-scrollbar m-4 z-50  rounded-xl shadow-2xl">
         {/* Close button */}
         <button
           className="absolute top-4 right-4 bg-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-gray-100 transition-colors"
@@ -46,7 +46,6 @@ export default function OverlayScreen({
           <span className="text-2xl leading-none">&times;</span>
         </button>
 
-        {/* Content wrapper with padding */}
         {children}
       </div>
     </div>

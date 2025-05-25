@@ -1,62 +1,53 @@
+"use client";
 import React from "react";
-import { theme } from "@/config/theme";
+import { useEffect } from "react";
 
 interface OverlayScreenProps {
-  title: string;
-  cards: Array<{
-    name: string;
-    description: string;
-    image: string;
-  }>;
+  isOpen: boolean;
+  onClose: () => void;
+  children: React.ReactNode;
 }
 
-export default function OverlayScreen({ title, cards }: OverlayScreenProps) {
+export default function OverlayScreen({
+  isOpen,
+  onClose,
+  children,
+}: OverlayScreenProps) {
+  useEffect(() => {
+    const handleEsc = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
+    document.addEventListener("keydown", handleEsc);
+    return () => document.removeEventListener("keydown", handleEsc);
+  }, [onClose]);
+
+  if (!isOpen) return null;
+
   return (
-    <div className="min-h-screen bg-black text-white p-8">
-      {/* Title Section */}
-      <div className="container mx-auto mb-12 text-center">
-        <h1 className="mb-8" style={theme.font.titleLarge}>
-          Unsere {title}
-        </h1>
-      </div>
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto"
+      onClick={(e) => e.stopPropagation()}
+      role="dialog"
+      aria-modal="true"
+    >
+      {/* Semi-transparent backdrop */}
+      <div
+        className="fixed inset-0 bg-black bg-opacity-50 transition-opacity"
+        onClick={(e) => e.stopPropagation()}
+      />
 
-      {/* Grid Layout */}
-      <div className="container mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {cards.map((card, index) => (
-            <div
-              key={index}
-              className="bg-white rounded-lg overflow-hidden shadow-lg transform transition-all duration-300 hover:scale-105"
-            >
-              {/* Image Section */}
-              {card.image && (
-                <div className="h-48 bg-gray-200">
-                  <img
-                    src={card.image}
-                    alt={card.name}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              )}
+      {/* Modal Container with max height and scrollable content */}
+      <div className="relative bg-white rounded-xl shadow-2xl w-[90%] max-w-2xl max-h-[90vh] overflow-y-auto m-4 z-50">
+        {/* Close button */}
+        <button
+          className="absolute top-4 right-4 bg-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-gray-100 transition-colors"
+          onClick={onClose}
+        >
+          <span className="text-2xl leading-none">&times;</span>
+        </button>
 
-              {/* Content Section */}
-              <div className="p-6">
-                <h3
-                  className="text-black mb-4 text-center"
-                  style={theme.font.titleMedium}
-                >
-                  {card.name}
-                </h3>
-                <p
-                  className="text-black text-justify"
-                  style={theme.font.paragraphLight}
-                >
-                  {card.description}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
+        {/* Content wrapper with padding */}
+        {children}
       </div>
     </div>
   );

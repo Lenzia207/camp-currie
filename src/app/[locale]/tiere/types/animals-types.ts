@@ -21,10 +21,22 @@ export interface Breed {
   description: string;
   image: string;
   attributes: Attributes;
+  shop: ShopAnimalBreed;
   slug: string;
 }
 
 export interface Attributes {
   title: string;
   list: string[];
+}
+export interface ShopAnimalBreed {
+  orderTitle: string;
+  orderDescription: string;
+  products: Products[];
+}
+export interface Products {
+  name: string;
+  price: number;
+  image: string;
+  orderType: string;
 }

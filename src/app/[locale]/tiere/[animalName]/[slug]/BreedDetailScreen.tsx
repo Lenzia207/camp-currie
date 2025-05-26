@@ -7,6 +7,7 @@ import Divider from "@/components/ui/Divider/Divider";
 import { theme } from "@/config/theme";
 import AppCard from "@/components/Cards/AppCards";
 import Link from "next/link";
+import AppBanner from "./components/AppBanner";
 
 interface BreedDetailScreenProps {
   data: Breed;
@@ -38,28 +39,42 @@ export default function BreedDetailScreen({
           description={attributesList}
           iconName={"Heart"}
         />
-        <div className="flex items-center justify-center mb-10">
-          <TitleHeader title={"Bestellungen"} />
-        </div>{" "}
-        <Divider />
-        <TitleHeader title={`Weitere ${animalData.name}-Rassen`} fontSize="medium" />
-        {/* Display other breeds in a scrollable row */}
-          <div className=" overflow-x-auto no-scrollbar">
-            <div className="flex gap-6 px-8 pb-16 min-w-max">
-              {otherBreeds.map((breed: Breed, index: number) => (
-                <Link href={hrefOtherBreed + `${breed?.slug}`} key={index}>
+        {data.shop && (
+          <div>
+            <div className="flex flex-col items-center justify-center pt-10 pb-20">
+              <TitleHeader title={data.shop.orderTitle} />
+              <p
+                className="text-black text-center"
+                style={theme.font.paragraph}
+              >
+                {data.shop.orderDescription}
+              </p>
+            </div>
+
+            <div className="flex items-center justify-center gap-10 mb-20">
+              {data.shop.products.map((product, index) => (
+                <Link href={""} key={index}>
                   <AppCard
                     key={index}
-                    variant="image"
-                    image={breed.image}
-                    title={breed.name}
-                    titleSize="small"
+                    variant="shop"
+                    image={product.image}
+                    title={data.name}
+                    product={product.name}
+                    badgeText={product.orderType}
+                    price={product.price.toFixed(2)}
                   />
                 </Link>
               ))}
-       
+            </div>
+            <Divider />
           </div>
-        </div>
+        )}
+        <TitleHeader
+          title={`Weitere ${animalData.name}-Rassen`}
+          fontSize="medium"
+        />
+
+        <AppBanner data={otherBreeds} href={hrefOtherBreed} />
       </div>
     </div>
   );

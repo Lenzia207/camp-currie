@@ -20,6 +20,31 @@
                   "Seltene Rasse",
                   "Hochwertige Eier"
                 ]
+              },
+              "shop":{
+                "orderTitle":"Bestellung",
+                "orderDescription":"Bestelle jetzt Deine Ayam Cemani Küken oder Eier.",
+                "products": [
+                  {
+                    "name": "Bruteier",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  
+                  },
+                  {
+                    "name": "Küken",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Anfrage"
+                  },
+                  {
+                    "name": "Hennen",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  }
+                ]
               }
             },
             {
@@ -32,6 +57,31 @@
                   "Kompakte Größe",
                   "Hervorragende Legeleistung",
                   "Robust und anpassungsfähig"
+                ]
+              },
+               "shop":{
+                "orderTitle":"Bestellung",
+                "orderDescription":"Bestelle jetzt Deine Bayrische-Landzwerge Küken oder Eier.",
+                "products": [
+                  {
+                    "name": "Bruteier",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  
+                  },
+                  {
+                    "name": "Küken",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Anfrage"
+                  },
+                  {
+                    "name": "Hennen",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  }
                 ]
               }
             },
@@ -46,6 +96,31 @@
                   "Schwarzes Gefieder",
                   "Anpassungsfähig an verschiedene Klimazonen"
                 ]
+              },
+               "shop":{
+                "orderTitle":"Bestellung",
+                "orderDescription":"Bestelle jetzt Deine Gà H'Mông Küken oder Eier.",
+                "products": [
+                  {
+                    "name": "Bruteier",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  
+                  },
+                  {
+                    "name": "Küken",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Anfrage"
+                  },
+                  {
+                    "name": "Hennen",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  }
+                ]
               }
             },
             {
@@ -58,6 +133,31 @@
                   "Holländische Rasse",
                   "Gute Legeleistung",
                   "Robust und gesund"
+                ]
+              },
+               "shop":{
+                "orderTitle":"Bestellung",
+                "orderDescription":"Bestelle jetzt Deine Meierij's Hoen Küken oder Eier.",
+                "products": [
+                  {
+                    "name": "Bruteier",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  
+                  },
+                  {
+                    "name": "Küken",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Anfrage"
+                  },
+                  {
+                    "name": "Hennen",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  }
                 ]
               }
             },
@@ -72,6 +172,31 @@
                   "Schöne Federzeichnung",
                   "Anpassungsfähig an verschiedene Klimazonen"
                 ]
+              },
+               "shop":{
+                "orderTitle":"Bestellung",
+                "orderDescription":"Bestelle jetzt Deine Sizilianische Kronenkämme Küken oder Eier.",
+                "products": [
+                  {
+                    "name": "Bruteier",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  
+                  },
+                  {
+                    "name": "Küken",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Anfrage"
+                  },
+                  {
+                    "name": "Hennen",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  }
+                ]
               }
             },
             {
@@ -84,6 +209,31 @@
                   "Exotisches Aussehen",
                   "Hochwertiges Fleisch",
                   "Gute Anpassungsfähigkeit"
+                ]
+              },
+               "shop":{
+                "orderTitle":"Bestellung",
+                "orderDescription":"Bestelle jetzt Deine Perlhühner Küken oder Eier.",
+                "products": [
+                  {
+                    "name": "Bruteier",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  
+                  },
+                  {
+                    "name": "Küken",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Anfrage"
+                  },
+                  {
+                    "name": "Hennen",
+                    "price": 5.00,
+                    "image": "https://picsum.photos/seed/picsum/1080/720",
+                    "orderType": "Auf Bestellung"
+                  }
                 ]
               }
             }

@@ -1,11 +1,15 @@
 interface DividerProps {
   className?: string;
+  color?: string;
 }
 
-export default function Divider({ className }: DividerProps) {
+export default function Divider({
+  className,
+  color = "bg-yellow",
+}: DividerProps) {
   return (
     <div className={className}>
-      <div className="w-full h-0.5 bg-yellow" />
+      <div className={`w-full h-0.5 ${color}`} />
     </div>
   );
 }

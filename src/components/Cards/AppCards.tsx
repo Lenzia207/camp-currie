@@ -1,6 +1,7 @@
 import { IconCard } from "./IconCard";
 import { InfoCard } from "./InfoCard";
 import { ImageCard } from "./ImageCard";
+import { ShopCard } from "./ShopCard";
 
 type IconProps = {
   variant: "icon";
@@ -27,7 +28,18 @@ type InfoProps = {
   description: string;
 };
 
-type AppCardProps = IconProps | ImageProps | InfoProps;
+type ShopProps = {
+  href?: string | null;
+  variant: "shop";
+  image: string;
+  title: string;
+  titleSize?: "medium" | "small";
+  product: string;
+  badgeText: string;
+  price: string;
+}
+
+type AppCardProps = IconProps | ImageProps | InfoProps | ShopProps;
 
 export default function AppCard(props: AppCardProps) {
   switch (props.variant) {
@@ -37,6 +49,8 @@ export default function AppCard(props: AppCardProps) {
       return <ImageCard {...props} />;
     case "info":
       return <InfoCard {...props} />;
+    case "shop":
+      return <ShopCard {...props} />;
     default:
       return null;
   }

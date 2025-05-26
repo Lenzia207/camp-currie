@@ -19,11 +19,11 @@ import { useState } from "react";
 interface GallerySliderProps {
   readonly images: { src: string; alt: string }[];
 }
-
 export default function GallerySlider({ images }: GallerySliderProps) {
   const [thumbsSwiper, setThumbsSwiper] = useState<SwiperCore | null>(null);
   return (
-    <section>
+    // Add max-width and center the slider
+    <section className="mx-auto px-4">
       <Swiper
         loop
         navigation
@@ -42,16 +42,18 @@ export default function GallerySlider({ images }: GallerySliderProps) {
           EffectFade,
         ]}
         autoplay={{ delay: 3500 }}
-        className="forced-color-adjust-auto"
+        // Main slider
+        className="h-[600px] rounded-lg"
       >
-        {images.map((image) => (
-          <SwiperSlide key={image.src}>
+        {images.map((image, index) => (
+          <SwiperSlide key={index}>
             <Image
               src={image.src}
               alt={image.alt}
               height={1080}
               width={720}
-              className="block h-screen-minus-mainNavigation w-full object-cover rounded-lg"
+              // Main image
+              className="block h-[600px] w-full object-cover rounded-lg"
             />
           </SwiperSlide>
         ))}
@@ -66,7 +68,8 @@ export default function GallerySlider({ images }: GallerySliderProps) {
         freeMode={true}
         watchSlidesProgress={true}
         modules={[FreeMode, Navigation, Thumbs]}
-        className="thumbs mt-3 h-32 w-full rounded-lg"
+        // Thumbnail
+        className="thumbs mt-3 h-16 w-full rounded-lg"
       >
         {images.map((image, index) => (
           <SwiperSlide key={index}>
@@ -76,7 +79,7 @@ export default function GallerySlider({ images }: GallerySliderProps) {
                 alt={image.alt}
                 height={1080}
                 width={720}
-                className="block h-full w-full object-cover"
+                className="block h-full w-full object-cover rounded-lg"
               />
             </button>
           </SwiperSlide>

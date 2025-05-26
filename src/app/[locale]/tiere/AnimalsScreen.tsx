@@ -4,6 +4,13 @@ import { AnimalsPageData } from "./types/animals-types";
 import DescriptionOverview from "@/components/ui/Texts/DescriptionOverview";
 import AppCard from "@/components/Cards/AppCards";
 import Link from "next/link";
+import ImageSlider from "@/components/ImageSlider/ImageSlider";
+import { theme } from "@/config/theme";
+import AppButton from "@/components/ui/Buttons/AppButton";
+import BlobImage from "@/components/ui/BlobImage/BlobImage";
+import AnimalListSection from "./components/AnimalListSection";
+import GallerySection from "./components/GallerySection";
+import SponsorSection from "./components/SponsorSection";
 
 interface AnimalsScreenProps {
   data: AnimalsPageData;
@@ -14,32 +21,14 @@ export default function AnimalsScreen({ data, locale }: AnimalsScreenProps) {
   return (
     <div>
       <HeaderBanner title={data.title} imageUrl={""} className="text-black" />
-      <DescriptionOverview description={data.description} />
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 md:grid-cols-3 lg:grid-cols-4 justify-items-center  p-20">
-        {data.animalsSection.animals.map((animal, id) => {
-          const breedList = (
-            <div className="flex flex-col items-center gap-2">
-              {animal.breeds.map((breed, index) => (
-                <span key={index} className="text-black">
-                  {breed.name}
-                </span>
-              ))}
-            </div>
-          );
-
-          return (
-            <Link href={`/${locale}/tiere/${animal.animalNameSlug}`} key={id}>
-              <AppCard
-                variant="image"
-                image={animal.image}
-                title={animal.name}
-                description={breedList}
-              />
-            </Link>
-          );
-        })}
+      <div className="px-20">
+        <DescriptionOverview description={data.description} />
+        <AnimalListSection data={data} locale={locale} />
+        <GallerySection data={data} />
       </div>
+
+      <SponsorSection data={data} />
     </div>
   );
 }

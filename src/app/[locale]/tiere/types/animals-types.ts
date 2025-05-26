@@ -4,10 +4,11 @@ export interface AnimalsPageData {
   animalsSection: {
     animals: Animal[];
   };
-  gallerySection: {};
-  animalSponsorSection: {};
+  gallerySection: GallerySection;
+  sponsorSection: SponsorSection;
 }
 
+// Animal Section for the animals page
 export interface Animal {
   name: string;
   image: string;
@@ -39,4 +40,25 @@ export interface Products {
   price: number;
   image: string;
   orderType: string;
+}
+
+// Gallery section for the animals page
+export interface GallerySection {
+  title: string;
+  imageAnimals: ImageAnimal[];
+}
+
+export interface ImageAnimal {
+  image: string;
+  description: string;
+}
+
+// Sponsor section for the animals page
+export interface SponsorSection {
+  title: string;
+  description: string;
+  image: string;
+  href: string;
+  callToActionText: string;
+  buttonCallToAction: string;
 }

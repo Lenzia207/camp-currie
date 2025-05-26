@@ -265,6 +265,39 @@
           "breeds": []
         }
       ]
+    },
+    "gallerySection":{
+      "title": "Bildergalerie",
+      "imageAnimals": [
+        {
+          "image": "https://picsum.photos/1080/720",
+          "description": "Hühner auf der Weide"
+        },
+        {
+          "image": "https://picsum.photos/seed/picsum/1080/720",
+          "description": "Puten im Stall"
+        },
+        {
+          "image": "https://picsum.photos/1080/720",
+          "description": "Gänse am Teich"
+        },
+        {
+          "image": "https://picsum.photos/seed/picsum/1080/720",
+          "description": "Schafe auf der Weide"
+        },
+        {
+          "image": "https://picsum.photos/1080/720",
+          "description": "Kühe auf der Weide"
+        }
+      ]
+    },
+    "sponsorSection": {
+      "title": "Werde Pate",
+      "description": "Wenn Du eine Patenschaft für eines unserer Tiere übernehmen willst, kannst Du Dich gerne bei uns melden.",
+      "image":"https://picsum.photos/1080/720",
+      "href": "https://www.example.com/sponsors",
+      "callToActionText": "Falls Du selbst Tiere halten willst und Dich an unserem Projekt beteiligen willst, dann melde dich hier:",
+      "buttonCallToAction": "Mehr erfahren"
     }
   }
 }

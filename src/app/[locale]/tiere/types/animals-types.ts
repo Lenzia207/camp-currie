@@ -14,7 +14,7 @@ export interface Animal {
   image: string;
   description: string;
   breeds: Breed[];
-  animalNameSlug: string;
+  slug: string;
 }
 
 export interface Breed {

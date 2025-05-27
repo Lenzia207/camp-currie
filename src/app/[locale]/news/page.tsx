@@ -4,7 +4,7 @@ import { fetchNewsPageData } from "./data/news-data";
 import NewsScreen from "./NewsScreen";
 import { withStaticGeneration } from "@/config/static-config";
 
-const NewsPage = async  (props: LocaleParams) => {
+const NewsPage = async (props: LocaleParams) => {
   const { locale } = await props.params;
   const data = await fetchNewsPageData(locale);
   return (

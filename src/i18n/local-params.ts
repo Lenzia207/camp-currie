@@ -1,11 +1,11 @@
 export interface LocaleParams {
-  params: {
+  params:  Promise<{
     locale: string;
-  };
+  }>;
 }
 export interface LocaleSlugParams {
-  params: {
+  params: Promise<{
     locale: string;
     slug: string
-  };
+  }>;
 }

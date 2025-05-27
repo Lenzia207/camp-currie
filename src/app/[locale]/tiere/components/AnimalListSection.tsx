@@ -23,7 +23,7 @@ export default function AnimalListSection({ data, locale } : AnimalListSectionPr
                     );
         
                     return (
-                      <Link href={`/${locale}/tiere/${animal.animalNameSlug}`} key={id}>
+                      <Link href={`/${locale}/tiere/${animal.slug}`} key={id}>
                         <AppCard
                           variant="image"
                           image={animal.image}

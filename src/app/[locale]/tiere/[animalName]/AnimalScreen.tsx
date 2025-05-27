@@ -25,9 +25,8 @@ export default function AnimalScreen({
       router.back();
     }, 300);
   };
-  console.log(`slug for breed ${data.breeds.map((breed) => breed.slug)}`);
 
-  const hrefSlug = `/${locale}/tiere/${data.animalNameSlug}/`;
+  const hrefSlug = `/${locale}/tiere/${data.slug}/`;
 
   return (
     <OverlayScreen isOpen={isOpen} onClose={handleClose}>

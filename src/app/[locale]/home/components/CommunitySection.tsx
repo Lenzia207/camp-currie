@@ -1,6 +1,4 @@
-import AppCard from "@/components/Cards/AppCards";
 import { theme } from "@/config/theme";
-import { CommunitySectionData } from "../types/home-types";
 import AppButton from "@/components/ui/Buttons/AppButton";
 
 interface CommunitySectionProps {
@@ -48,7 +46,11 @@ export default function CommunitySection({
         {callToActionText}
       </p>
 
-      <AppButton variant="general" text={callToActionButton} />
+      <AppButton
+        variant="general"
+        text={callToActionButton}
+        font="titleSmall"
+      />
     </header>
   );
 }

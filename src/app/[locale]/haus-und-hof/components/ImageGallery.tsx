@@ -1,5 +1,5 @@
 import { theme } from "@/config/theme";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import Image from "next/image";
 import ArrowButton from "./ImageGalleryList/ArrowButton";
 import { FarmAreaImages, ImageGalleryFarmArea } from "../types/farm-types";
 
@@ -30,7 +30,8 @@ export default function ImageGallery({
       </p>
       <div className="relative">
         <div className="aspect-[16/9] w-full relative">
-          <img
+          <Image
+            fill
             src={currentImage.image}
             alt={currentImage.description}
             className="w-full h-full object-cover rounded-lg shadow-md"

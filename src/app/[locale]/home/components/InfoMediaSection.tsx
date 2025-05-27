@@ -29,7 +29,7 @@ export default function InfoMediaSection({
       >
         {data.description}
       </p>
-      <AppButton variant="general" text={"Mehr Anzeigen"} />
+      <AppButton variant="general" text={"Mehr Anzeigen"} font={"titleSmall"} />
     </div>
   );
 

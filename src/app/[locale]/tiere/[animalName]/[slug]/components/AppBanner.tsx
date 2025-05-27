@@ -3,8 +3,15 @@ import React from "react";
 import Link from "next/link";
 import AppCard from "@/components/Cards/AppCards";
 
+interface AppCardProps {
+
+  image: string;
+  name: string;
+  slug: string;
+
+}
 interface AppBannerProps {
-  data: any[];
+  data: AppCardProps[];
   href: string;
 }
 

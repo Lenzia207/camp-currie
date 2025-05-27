@@ -1,8 +1,5 @@
-import AppCard from "@/components/Cards/AppCards";
-import Link from "next/link";
-import { AnimalsPageData, Breed } from "../types/animals-types";
+import { AnimalsPageData } from "../types/animals-types";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
-import ImageSlider from "@/components/ImageSlider/ImageSlider";
 import BlobImage from "@/components/ui/BlobImage/BlobImage";
 import { theme } from "@/config/theme";
 import AppButton from "@/components/ui/Buttons/AppButton";

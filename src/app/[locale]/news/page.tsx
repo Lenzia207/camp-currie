@@ -2,8 +2,9 @@ import PageWrapper from "@/components/PageWrapper";
 import { LocaleParams } from "@/i18n/local-params";
 import { fetchNewsPageData } from "./data/news-data";
 import NewsScreen from "./NewsScreen";
+import { withStaticGeneration } from "@/config/static-config";
 
-export default async function NewsPage(props: LocaleParams) {
+const NewsPage = async  (props: LocaleParams) => {
   const { locale } = await props.params;
   const data = await fetchNewsPageData(locale);
   return (
@@ -15,3 +16,5 @@ export default async function NewsPage(props: LocaleParams) {
     />
   );
 }
+
+export default withStaticGeneration(NewsPage);

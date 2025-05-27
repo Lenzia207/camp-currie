@@ -1,3 +1,4 @@
+import { withStaticGeneration } from "@/config/static-config";
 import { fetchAnimalsPageData } from "../data/fetch-data-animals";
 import AnimalScreen from "./AnimalScreen";
 
@@ -8,7 +9,7 @@ interface AnimalPageProps {
   };
 }
 
-export default async function AnimalPage({ params }: AnimalPageProps) {
+const AnimalPage = async ({ params }: AnimalPageProps) =>{
   const { locale, animalName } = await params;
   const animalData = await fetchAnimalsPageData(locale);
 
@@ -27,3 +28,5 @@ export default async function AnimalPage({ params }: AnimalPageProps) {
    
   );
 }
+
+export default withStaticGeneration(AnimalPage);

@@ -3,8 +3,9 @@ import { fetchNewsPageData } from "../data/news-data";
 import BlogPostScreen from "./BlogPostScreen";
 import PageWrapper from "@/components/PageWrapper";
 import { LocaleSlugParams } from "@/i18n/local-params";
+import { withStaticGeneration } from "@/config/static-config";
 
-export default async function BlogPost(props: LocaleSlugParams) {
+const BlogPost = async (props: LocaleSlugParams) => {
   const { locale, slug } = await props.params;
   const newsData = await fetchNewsPageData(locale);
 
@@ -22,3 +23,5 @@ export default async function BlogPost(props: LocaleSlugParams) {
     />
   );
 }
+
+export default withStaticGeneration(BlogPost);

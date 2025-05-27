@@ -1,7 +1,44 @@
+import { Map as MapLibreGLMap, LngLatBounds } from 'maplibre-gl';
+import type { Feature, Point, LineString, MultiLineString, Position } from 'geojson';
+
+export const createMarkerGeoJson = (longitude: number, latitude: number): Feature<Point> => {
+  return {
+    type: "Feature",
+    geometry: {
+      type: "Point",
+      coordinates: [longitude, latitude]
+    },
+    properties: {}
+  };
+};
+
+export const extractAndSanitizeCoordinates = (geometry: LineString | MultiLineString): Position[] => {
+  if (geometry.type === "MultiLineString") {
+    return geometry.coordinates[0];
+  }
+  return geometry.coordinates;
+};
+
+export const createBoundsFromCoordinates = (
+  coordinates: Position[],
+  maplibregl: typeof import('maplibre-gl')
+): LngLatBounds => {
+  const bounds = new maplibregl.LngLatBounds(
+    coordinates[0] as [number, number],
+    coordinates[0] as [number, number]
+  );
+  
+  coordinates.forEach((coord) => {
+    bounds.extend(coord as [number, number]);
+  });
+
+  return bounds;
+};
+
 export const addMarker = (
-  mapInstance: any,
+  mapInstance: MapLibreGLMap,
   id: string,
-  data: any,
+  data: Feature<Point>,
   color: string,
   radius?: number 
 ) => {
@@ -26,48 +63,10 @@ export const addMarker = (
   if (mapInstance.isStyleLoaded && mapInstance.isStyleLoaded()) {
     addMarkerInternal();
   } else {
-    // Warte auf das "load"-Event, um sicherzustellen, dass der Stil fertig geladen ist
     mapInstance.once("load", addMarkerInternal);
   }
 };
 
-
-export const createMarkerGeoJson = (longitude: number, latitude: number) => {
-  return {
-    type: "Feature",
-    geometry: {
-      type: "Point",
-      coordinates: [longitude, latitude],
-    },
-  };
-};
-
-export const extractAndSanitizeCoordinates = (geometry: any) => {
-  let coords = geometry.coordinates;
-  if (geometry.type === "MultiLineString") {
-    coords = coords[0];
-  }
-
-  return coords.map((coord: any) => [Number(coord[0]), Number(coord[1])]);
-};
-
-export const createBoundsFromCoordinates = (
-  coordinates: [number, number][],
-  maplibregl: any
-): maplibregl.LngLatBounds => {
-  let bounds = new maplibregl.LngLatBounds(
-    coordinates[0],
-    coordinates[0]
-  );
-  
-  coordinates.forEach((coord: [number, number]) => {
-    bounds.extend(coord);
-  });
-
-  return bounds;
-};
-
-// get the route from the user's start location to the destination
 export const handleSearch = async (
   searchQuery: string,
   apiKey: string,
@@ -79,7 +78,6 @@ export const handleSearch = async (
   if (searchQuery.trim() === "") return;
 
   try {
-    // Use the autocomplete API to get the coordinates of the search query
     const geocodeUrl = `https://api.geoapify.com/v1/geocode/autocomplete?text=${encodeURIComponent(
       searchQuery
     )}&limit=5&apiKey=${apiKey}`;

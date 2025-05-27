@@ -4,9 +4,13 @@ import { navigationClass } from "../MainNavigationUI";
 import NavItems from "../components/NavItems";
 import HamburgerMenu from "../components/HamburgerMenu";
 import AppLogo from "../components/AppLogo";
+import { routing } from "@/i18n/routing";
 
 interface ClientNavigationProps {
-  navItems: any;
+  navItems: ReadonlyArray<{
+      href: keyof typeof routing.pathnames;
+      label: string;
+    }>;
 }
 
 export default function ClientNavigation({ navItems }: ClientNavigationProps) {

@@ -1,4 +1,3 @@
-import { getIconByName } from "@/app/utils";
 import { theme } from "@/config/theme";
 
 interface InfoCardProps {

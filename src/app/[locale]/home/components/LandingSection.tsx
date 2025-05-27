@@ -1,11 +1,15 @@
 import { theme } from "@/config/theme";
+import Image from "next/image";
 
 interface LandingSectionProps {
   title: string;
   subTitle?: string;
 }
 
-export default function LandingSection({ title, subTitle }: LandingSectionProps) {
+export default function LandingSection({
+  title,
+  subTitle,
+}: LandingSectionProps) {
   return (
     <section className="relative">
       <h1
@@ -14,9 +18,11 @@ export default function LandingSection({ title, subTitle }: LandingSectionProps)
       >
         {title}
       </h1>
-      <img
+      <Image
         src="/images/line-down.png"
         alt="Line Down"
+        width={500}
+        height={100}
         className="absolute top-36 center-x w-[30vw] h-[8vh] drop-shadow"
       />
       <p
@@ -26,15 +32,20 @@ export default function LandingSection({ title, subTitle }: LandingSectionProps)
         {subTitle}
       </p>
       <a href="#content" className="cursor-pointer">
-        <img
+        <Image
           src="/icons/icon_arrow_down_circle.svg"
           alt="Icon Arrow Down"
+          width={48}
+          height={48}
           className="absolute bottom-20 center-x size-12 bounce"
         />
       </a>
-      <img
+      <Image
         src="/images/Home_Landing_blur.png"
         alt="Logo"
+        width={1920}
+        height={1080} 
+        priority
         className="w-screen h-screen object-cover top-0 left-0 -z-10"
       />
     </section>

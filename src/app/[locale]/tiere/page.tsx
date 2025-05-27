@@ -2,8 +2,9 @@ import { LocaleParams } from "@/i18n/local-params";
 import PageWrapper from "@/components/PageWrapper";
 import AnimalsScreen from "./AnimalsScreen";
 import { fetchAnimalsPageData } from "./data/fetch-data-animals";
+import { withStaticGeneration } from "@/config/static-config";
 
-export default async function AnimalsPage(props: LocaleParams) {
+const AnimalsPage = async (props: LocaleParams) => {
   const { locale } = await props.params;
   const data = await fetchAnimalsPageData(locale);
 
@@ -20,3 +21,5 @@ export default async function AnimalsPage(props: LocaleParams) {
     />
   );
 }
+
+export default withStaticGeneration(AnimalsPage);

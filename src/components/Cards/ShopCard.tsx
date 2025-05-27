@@ -1,8 +1,6 @@
-import { getIconByName } from "@/app/utils";
 import { theme } from "@/config/theme";
 import Image from "next/image";
 import Divider from "../ui/Divider/Divider";
-import { style } from "@/app/[locale]/kontakt/components/StreetMap/StreetMapStyle";
 
 interface ShopCardProps {
   href?: string | null;

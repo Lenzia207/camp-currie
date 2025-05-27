@@ -1,5 +1,4 @@
 import HeaderBanner from "@/components/HeaderBanner/HeaderBanner";
-import { theme } from "@/config/theme";
 import InfoSection from "./components/InfoSection";
 import CurvedPath from "./components/CurvedPath";
 import CardGridSection from "./components/CardGridSection";

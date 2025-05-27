@@ -3,14 +3,12 @@ import MainNavigation from "./ui/MainNavigation/MainNavigation";
 import CookieBanner from "./Cookies/CookieBanner";
 import { CookieConsentProvider } from "./Cookies/CookieConsentContext";
 import Footer from "./ui/Footer/Footer";
-import { generateLocaleParams } from "@/app/utils";
 
 interface PageWrapperProps {
   locale: string;
   readonly landingSection?: ReactNode;
   readonly pageContent: ReactNode;
 }
-export const generateStaticParams = generateLocaleParams;
 
 export default async function PageWrapper({
   locale,

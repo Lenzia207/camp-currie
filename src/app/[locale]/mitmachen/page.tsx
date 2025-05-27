@@ -1,7 +1,8 @@
 import PageWrapper from "@/components/PageWrapper";
+import { withStaticGeneration } from "@/config/static-config";
 import { LocaleParams } from "@/i18n/local-params";
 
-export default async function MitmachenPage(props: LocaleParams) {
+const MitmachenPage = async (props: LocaleParams) => {
   const { locale } = await props.params;
 
   return (
@@ -15,3 +16,5 @@ export default async function MitmachenPage(props: LocaleParams) {
     />
   );
 }
+
+export default withStaticGeneration(MitmachenPage);

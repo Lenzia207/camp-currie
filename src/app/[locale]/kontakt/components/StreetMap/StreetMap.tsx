@@ -1,9 +1,10 @@
 "use client";
 import * as React from "react";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { Map } from "@vis.gl/react-maplibre";
 import "maplibre-gl/dist/maplibre-gl.css";
-import maplibregl from "maplibre-gl";
+import maplibregl, { Map as MapLibreGLMap, GeoJSONSource } from "maplibre-gl";
+import type { Feature, FeatureCollection, LineString, MultiLineString } from 'geojson';
 import { apiLink, geoapifyStyle, style } from "./StreetMapStyle";
 import {
   addMarker,
@@ -18,96 +19,94 @@ const destinationCampCurrie = {
   latitude: 48.39249407303816,
 };
 
+type RouteFeature = Feature<LineString | MultiLineString>;
+
+interface RouteData extends FeatureCollection {
+  features: RouteFeature[];
+}
+
+const fetchRouteAndAddLayer = async (
+  mapInstance: MapLibreGLMap,
+  userStartLocation: { longitude: number; latitude: number },
+  destinationCampCurrie: { longitude: number; latitude: number }
+) => {
+  try {
+    const routeUrl = `https://api.geoapify.com/v1/routing?waypoints=${userStartLocation.latitude},${userStartLocation.longitude}|${destinationCampCurrie.latitude},${destinationCampCurrie.longitude}&mode=drive&apiKey=${apiLink}&format=geojson`;
+    const res = await fetch(routeUrl);
+    const data: RouteData = await res.json();
+
+    if (!data.features?.length) {
+      console.error("No route found:", data);
+      return;
+    }
+
+    const geometry = data.features[0].geometry;
+    const sanitizedCoordinates = extractAndSanitizeCoordinates(geometry);
+    const bounds = createBoundsFromCoordinates(sanitizedCoordinates, maplibregl);
+    mapInstance.fitBounds(bounds, { padding: 20 });
+
+    const routeFeature: RouteFeature = {
+      type: "Feature",
+      geometry: data.features[0].geometry,
+      properties: {}
+    };
+
+    if (mapInstance.getSource("route")) {
+      const routeSource = mapInstance.getSource("route") as GeoJSONSource;
+      routeSource.setData(routeFeature);
+    } else {
+      mapInstance.addSource("route", {
+        type: "geojson",
+        data: routeFeature
+      });
+      mapInstance.addLayer(style);
+    }
+
+    const startMarkerGeoJson = createMarkerGeoJson(
+      userStartLocation.longitude,
+      userStartLocation.latitude
+    );
+    const destinationMarkerGeoJson = createMarkerGeoJson(
+      destinationCampCurrie.longitude,
+      destinationCampCurrie.latitude
+    );
+
+    addMarker(mapInstance, "startMarker", startMarkerGeoJson, "#F84C4C");
+    addMarker(mapInstance, "destinationMarker", destinationMarkerGeoJson, "#2DC4B2");
+  } catch (error) {
+    console.error("Error fetching route:", error);
+  }
+};
+
 export default function StreetMap() {
-  // Startpunkt zunächst als null
   const [userStartLocation, setUserStartLocation] = useState<{
     longitude: number;
     latitude: number;
   } | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
-  const [mapInstance, setMapInstance] = useState<any>(null);
+  const [mapInstance, setMapInstance] = useState<MapLibreGLMap | null>(null);
 
-  const fetchRouteAndAddLayer = async (mapInstance: any) => {
-    // Falls der Startpunkt noch nicht definiert wurde, beenden wir die Funktion.
-    if (!userStartLocation) {
-      console.error("Kein Startpunkt definiert.");
-      return;
-    }
-
-    try {
-      const routeUrl = `https://api.geoapify.com/v1/routing?waypoints=${userStartLocation.latitude},${userStartLocation.longitude}|${destinationCampCurrie.latitude},${destinationCampCurrie.longitude}&mode=drive&apiKey=${apiLink}&format=geojson`;
-      const res = await fetch(routeUrl);
-      const data = await res.json();
-
-      console.log("Route URL:", routeUrl);
-
-      if (!data.features || data.features.length === 0) {
-        console.error("Keine Route gefunden:", data);
-        return;
-      } else {
-        console.log("Route gefunden");
+  const memoizedFetchRoute = useCallback(
+    (mapInstance: MapLibreGLMap) => {
+      if (userStartLocation) {
+        fetchRouteAndAddLayer(mapInstance, userStartLocation, destinationCampCurrie);
       }
+    },
+    [userStartLocation]
+  );
 
-      const geometry = data.features[0].geometry;
-      const sanitizedCoordinates = extractAndSanitizeCoordinates(geometry);
-
-      // Erstelle die Bounds, damit die gesamte Route sichtbar ist
-      const bounds = createBoundsFromCoordinates(sanitizedCoordinates, maplibregl);
-      mapInstance.fitBounds(bounds, { padding: 20 });
-
-      // Route als GeoJSON-Feature hinzufügen
-      if (mapInstance.getSource("route")) {
-        (mapInstance.getSource("route") as any).setData(data);
-      } else {
-        mapInstance.addSource("route", {
-          type: "geojson",
-          data: data,
-        });
-        mapInstance.addLayer(style);
-      }
-
-      // Marker for start und destination as GeoJSON-Feature
-      const startMarkerGeoJson = createMarkerGeoJson(
-        userStartLocation.longitude,
-        userStartLocation.latitude
-      );
-
-      const destinationMarkerGeoJson = createMarkerGeoJson(
-        destinationCampCurrie.longitude,
-        destinationCampCurrie.latitude
-      );
-
-      // Add markers for start and destination
-      addMarker(mapInstance, "startMarker", startMarkerGeoJson,"#F84C4C");
-      addMarker(
-        mapInstance,
-        "destinationMarker",
-        destinationMarkerGeoJson,
-        "#2DC4B2"        
-      );
-    } catch (error) {
-      console.error("Error fetching route:", error);
-    }
-  };
-
-  // Update route when userStartLocation changes
   useEffect(() => {
     if (mapInstance && userStartLocation) {
-      fetchRouteAndAddLayer(mapInstance);
-      return;
-    } 
-
-    if (mapInstance && !userStartLocation) {
+      memoizedFetchRoute(mapInstance);
+    } else if (mapInstance && !userStartLocation) {
       const destinationMarkerGeoJson = createMarkerGeoJson(
         destinationCampCurrie.longitude,
         destinationCampCurrie.latitude
       );
       addMarker(mapInstance, "destinationMarker", destinationMarkerGeoJson, "#E94B4BFF", 5);
-    } 
+    }
+  }, [userStartLocation, mapInstance, memoizedFetchRoute]);
 
-  }, [userStartLocation, mapInstance]);
-
-  // Use destinationCampCurrie as fallback, if userStartLocation is not defined
   const initialView = userStartLocation
     ? {
         longitude: userStartLocation.longitude,

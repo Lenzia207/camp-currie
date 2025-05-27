@@ -1,5 +1,4 @@
 import { ContactPageData } from "../types/types";
-import { getTranslations } from "next-intl/server";
 
 /*
  * Fetches the translation data for the contact page.

@@ -11,8 +11,8 @@ type TagButtonProps = {
 };
 
 type GeneralButtonProps = {
-  variant: "general";
   [key: string]: unknown;
+  variant: "general";
   type?: "button" | "submit" | "reset";
   onClick?: () => void;
   text: ReactNode;

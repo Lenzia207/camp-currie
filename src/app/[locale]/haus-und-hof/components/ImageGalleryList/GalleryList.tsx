@@ -1,8 +1,12 @@
 import { theme } from "@/config/theme";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+
+interface GalleryItem {
+  title: string;
+  description: string;
+}
 
 interface GalleryListProps {
-  items: any[];
+  items: GalleryItem[];
   setCurrentImageIndex: (index: number) => void;
   setSelectedArea: (index: number) => void;
   selectedArea: number;

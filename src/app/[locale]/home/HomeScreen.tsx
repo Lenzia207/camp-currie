@@ -5,7 +5,6 @@ import { HomePageData } from "./types/home-types";
 import CommunitySection from "./components/CommunitySection";
 import GallerySection from "./components/GallerySection";
 import FAQSection from "./components/FaqSection";
-import { homeImages } from "@/components/ImageSlider/data/Images";
 
 interface HomeScreenProps {
   data?: HomePageData;

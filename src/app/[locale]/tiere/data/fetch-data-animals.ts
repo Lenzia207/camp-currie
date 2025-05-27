@@ -1,7 +1,8 @@
 import { generateSlug } from "../../news/utils/slug-generator";
 import { AnimalsPageData, Animal, Breed } from "../types/animals-types";
+import { cache } from "react";
 
-export async function fetchAnimalsPageData(
+export const fetchAnimalsPageData = cache( async function (
   locale: string
 ): Promise<AnimalsPageData> {
   const animalsData = await import(
@@ -25,4 +26,4 @@ export async function fetchAnimalsPageData(
       animals: animalsWithSlugs,
     },
   };
-}
+});

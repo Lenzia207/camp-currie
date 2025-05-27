@@ -1,9 +1,6 @@
 "use client";
 import React, { useState } from "react";
 import { ImageGalleryFarmArea } from "../types/farm-types";
-import { ChevronLeft, ChevronRight } from "lucide-react";
-import { theme } from "@/config/theme";
-import ArrowButton from "./ImageGalleryList/ArrowButton";
 import GalleryList from "./ImageGalleryList/GalleryList";
 import ImageGallery from "./ImageGallery";
 
@@ -14,6 +11,11 @@ interface ImageGalleryListProps {
 export default function ImageGalleryList({ items }: ImageGalleryListProps) {
   const [selectedArea, setSelectedArea] = useState(0);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  // Move useEffect to the top level
+  React.useEffect(() => {
+    setCurrentImageIndex(0);
+  }, [selectedArea]);
 
   if (!items || items.length === 0) {
     return <div>No gallery data available</div>;
@@ -39,12 +41,6 @@ export default function ImageGalleryList({ items }: ImageGalleryListProps) {
       prev === 0 ? selectedItem.areaImages.length - 1 : prev - 1
     );
   };
-
-  // Reset image index when changing areas
-  React.useEffect(() => {
-    setCurrentImageIndex(0);
-  }, [selectedArea]);
-
   const currentImage = selectedItem.areaImages[currentImageIndex];
 
   return (

@@ -1,6 +1,7 @@
 import PageWrapper from "@/components/PageWrapper";
 import { fetchAnimalsPageData } from "../../data/fetch-data-animals";
 import BreedDetailScreen from "./BreedDetailScreen";
+import { withStaticGeneration } from "@/config/static-config";
 
 interface BreedDetailPageProps {
   params: {
@@ -9,9 +10,9 @@ interface BreedDetailPageProps {
   };
 }
 
-export default async function BreedDetailPage({
+const BreedDetailPage = async({
   params,
-}: BreedDetailPageProps) {
+}: BreedDetailPageProps) =>{
   const { locale, slug } = await params;
   const breedData = await fetchAnimalsPageData(locale);
 
@@ -33,3 +34,5 @@ export default async function BreedDetailPage({
     />
   );
 }
+
+export default withStaticGeneration(BreedDetailPage);

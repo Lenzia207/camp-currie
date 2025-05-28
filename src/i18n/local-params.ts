@@ -4,14 +4,6 @@ export interface LocaleParams {
   }>;
 }
 
-// News Page Params
-export interface LocaleNewsParams {
-  params: Promise<{
-    locale: string;
-    slugNews: string;
-  }>;
-}
-
 // Animal Page Params
 export interface LocaleAnimalParams {
   params: Promise<{
@@ -25,3 +17,16 @@ export interface LocaleAnimalBreedParams {
     slugAnimalBreed: string;
   }>;
 }
+
+// Mitmachen Page Params
+
+
+// News Page Params
+export interface LocaleNewsParams {
+  params: Promise<{
+    locale: string;
+    slugNews: string;
+  }>;
+}
+
+

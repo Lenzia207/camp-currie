@@ -14,12 +14,10 @@ const AnimalsPage = async (props: LocaleParams) => {
 
   return (
     <PageWrapper
-    locale={locale}
-      pageContent={
-        <AnimalsScreen data={data} locale={locale}/>
-      }
+      locale={locale}
+      pageContent={<AnimalsScreen data={data} locale={locale} />}
     />
   );
-}
+};
 
 export default withStaticGeneration(AnimalsPage);

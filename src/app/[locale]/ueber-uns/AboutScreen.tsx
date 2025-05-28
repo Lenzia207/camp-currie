@@ -15,7 +15,6 @@ export default function AboutScreen({ data }: AboutScreenProps) {
       <HeaderBanner
         title={data.title}
         imageUrl={""}
-        className="text-black"
       />
 
       <DescriptionOverview description={data.description} />

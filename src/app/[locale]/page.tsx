@@ -5,20 +5,6 @@ import { fetchHomePageData } from "./home/data/home-page-data";
 import { LocaleParams } from "@/i18n/local-params";
 import { withStaticGeneration } from "@/config/static-config";
 
-
-
-// Generate metadata for the page
-// export async function generateMetadata(
-//   { params: { locale } }: LocaleParams
-// ): Promise<Metadata> {
-//   const data = await fetchHomePageData(locale);
-  
-//   return {
-//     title: `Camp Currie | ${data.landingSection.headerText}`,
-//     description: data.aboutSection.description,
-//   };
-// }
-
 const Home = async (props: LocaleParams) => {
   const { locale } = await props.params;
 

@@ -15,7 +15,6 @@ export default async function FarmScreen({ data }: FarmScreenProps) {
       <HeaderBanner
         title={data.pageTitle}
         imageUrl={data.headerImage ?? ""}
-        className="text-black"
       />
       <DescriptionOverview description={data.pageDescription} />
       <ImageGalleryList items={data.imageGallerySection.farmArea ?? []} />

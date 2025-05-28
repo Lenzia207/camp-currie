@@ -1,20 +1,25 @@
-import PageWrapper from "@/components/PageWrapper";
 import { withStaticGeneration } from "@/config/static-config";
-import { LocaleParams } from "@/i18n/local-params";
+
+import { LocaleAnimalParams, LocaleParams } from "@/i18n/local-params";
+import { notFound } from "next/navigation";
+import { fetchJoinPageData } from "./data/join-data";
+import JoinScreen from "./JoinScreen";
+import PageWrapper from "@/components/PageWrapper";
 
 const MitmachenPage = async (props: LocaleParams) => {
   const { locale } = await props.params;
+  const joinData = await fetchJoinPageData(locale);
+
+  if (!joinData) {
+    return notFound();
+  }
 
   return (
     <PageWrapper
-    locale={locale}
-      pageContent={
-        <div>
-          <h1>Werde Mitglied</h1>
-        </div>
-      }
+      locale={locale}
+      pageContent={<JoinScreen locale={locale} data={joinData} />}
     />
   );
-}
+};
 
 export default withStaticGeneration(MitmachenPage);

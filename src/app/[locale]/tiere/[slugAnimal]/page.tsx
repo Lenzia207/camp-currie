@@ -3,8 +3,8 @@ import { fetchAnimalsPageData } from "../data/fetch-data-animals";
 import AnimalScreen from "./AnimalScreen";
 import { LocaleAnimalParams } from "@/i18n/local-params";
 
-const AnimalPage = async ({ params }: LocaleAnimalParams) => {
-  const { locale, slugAnimal } = params;
+const AnimalPage = async (props : LocaleAnimalParams) => {
+  const { locale, slugAnimal } = await props.params;
   const animalData = await fetchAnimalsPageData(locale);
 
   // Find the specific animal using the generated slug

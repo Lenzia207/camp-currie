@@ -8,9 +8,9 @@ import AppButton from "@/components/ui/Buttons/AppButton";
 
 interface JoinScreenProps {
   data: JoinPageData;
-  locale: string;
+  locale?: string;
 }
-export default function JoinScreen({ data, locale }: JoinScreenProps) {
+export default function JoinScreen({ data }: JoinScreenProps) {
   const dataDescriptionSection = data.descriptionSection;
   const dataJoinOptionsSection = data.joinOptionsSection;
   const dataJoinProcessSection = data.joinProcessSection;

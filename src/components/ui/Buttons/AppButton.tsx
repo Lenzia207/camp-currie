@@ -7,7 +7,7 @@ type TagButtonProps = {
   text: string;
   className?: string;
   onClick?: () => void;
-  children: ReactNode;  
+  children: ReactNode;
 };
 
 type GeneralButtonProps = {
@@ -23,7 +23,6 @@ type GeneralButtonProps = {
 type AppCardProps = GeneralButtonProps | TagButtonProps;
 
 export default function AppButton(props: AppCardProps) {
-
   switch (props.variant) {
     case "general":
       return <GeneralButton {...props} />;
@@ -32,8 +31,4 @@ export default function AppButton(props: AppCardProps) {
     default:
       return null;
   }
-
-
-
 }
-

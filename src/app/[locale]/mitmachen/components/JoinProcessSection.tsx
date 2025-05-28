@@ -1,6 +1,5 @@
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
-import { InfoCards, JoinProcessSteps } from "../types/join-types";
-import AppCard from "@/components/Cards/AppCards";
+import { JoinProcessSteps } from "../types/join-types";
 
 interface JoinProcessSectionProps {
   title: string;

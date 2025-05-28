@@ -1,6 +1,6 @@
 import { withStaticGeneration } from "@/config/static-config";
 
-import { LocaleAnimalParams, LocaleParams } from "@/i18n/local-params";
+import { LocaleParams } from "@/i18n/local-params";
 import { notFound } from "next/navigation";
 import { fetchJoinPageData } from "./data/join-data";
 import JoinScreen from "./JoinScreen";

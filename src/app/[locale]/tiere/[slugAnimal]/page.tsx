@@ -1,17 +1,16 @@
 import { withStaticGeneration } from "@/config/static-config";
 import { fetchAnimalsPageData } from "../data/fetch-data-animals";
 import AnimalScreen from "./AnimalScreen";
-import { LocaleSlugParams } from "@/i18n/local-params";
+import { LocaleAnimalParams } from "@/i18n/local-params";
 
-const AnimalPage = async ({ params }: LocaleSlugParams) => {
-  const { locale, slug } = await params;
+const AnimalPage = async ({ params }: LocaleAnimalParams) => {
+  const { locale, slugAnimal } = params;
   const animalData = await fetchAnimalsPageData(locale);
 
   // Find the specific animal using the generated slug
-  const animal = animalData.animalsSection.animals.find((a) => a.slug === slug);
+  const animal = animalData.animalsSection.animals.find((a) => a.animalNameSlug === slugAnimal);
 
   if (!animal) {
-    console.log("No animal found for slug:", slug);
     return <div>Animal-Breed not found</div>;
   }
 

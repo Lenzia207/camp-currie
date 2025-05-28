@@ -25,8 +25,7 @@ export default function AnimalScreen({
       router.back();
     }, 300);
   };
-
-  const hrefSlug = `/${locale}/tiere/${data.slug}/`;
+  const hrefSlug = `/${locale}/tiere/${data.animalNameSlug}/`;
 
   return (
     <OverlayScreen isOpen={isOpen} onClose={handleClose}>

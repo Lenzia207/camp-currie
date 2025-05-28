@@ -1,9 +1,9 @@
 {
   "JoinPage": {
-    "title": "Mitmachen",
-    "subtitle": "Und werde Teil der Camp Currie Gemeinschaft",
+    "title": "Join Camp Currie",
+    "subTitle": "Become a part of our community and farming journey",
     "callToActionText": "Bist du bereit, den ersten Schritt zu machen? Wir freuen uns darauf, dich kennenzulernen!",
-    "callToActionButton": "Kontaktiere Uns & Starte Los",
+    "callToActionButton": "Join Now",
     "callToActionHref": "",
     "descriptionSection": {
       "title": "Warum Beitreten?",
@@ -11,7 +11,7 @@
       "image": "https://picsum.photos/seed/picsum/1080/720"
     },
     "joinOptionsSection": {
-      "title": "Mitgliederschaft Optionen",
+      "title": "Options for Participation",
       "infoCards": [
         {
           "title": "Passiv",
@@ -26,7 +26,7 @@
           "href": null
         },
         {
-          "title": "Mitmachen",
+          "title": "Join",
           "description": "Wenn Sie Erfahrungen in der Landwirtschaft und der Gemeinschaft sammeln wollen, können Sie über verschiedene Möglichkeiten sich beteiligen.",
           "descriptionBulletlist": [
             "Werden sie Mitgleid bei WWOOF und besuchen Sie unseren Hof (4h Arbeit pro Tag für kost und logie)",
@@ -39,7 +39,7 @@
           "href": null
         },
         {
-          "title": "Aktiv",
+          "title": "Activ",
           "description": "Für diejenigen, die voll und ganz in das Gemeinschaftsleben und die nachhaltige Landwirtschaft eintauchen wollen.\n\nWenn Sie selbst Projekte übernehmen wollen oder sich in den Kauf des Hofes einbringen wollen und vielleicht sogar hier leben wollen:",
           "descriptionBulletlist": [
             "Wohnen Sie vor Ort in Gemeinschafts- oder Privatunterkünften",
@@ -56,26 +56,26 @@
       ]
     },
     "joinProcessSection": {
-      "title": "Wie werde ich Mitglied?",
+      "title": "Become a Member",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Anfrage",
+          "title": "Application",
           "description": "Füllen Sie unser Beitrittsformular aus, um dein Interesse zu bekunden und uns ein wenig über sich selbst zu erzählen."
         },
         {
           "stepNumber": 2,
-          "title": "Besuch auf Camp Currie",
+          "title": "Visit Camp Currie",
           "description": "Wir laden Dich zu uns auf den Hof ein und lernen uns besser kennen. Wir zeigen dir die Bereiche und unser tägliches Leben am Camp Currie"
         },
         {
           "stepNumber": 3,
-          "title": "Probezeit",
+          "title": "Trial Period",
           "description": "Nehmen Sie an einer Probezeit teil (die Dauer variiert je nach Art der Mitgliedschaft), um das Gemeinschaftsleben kennenzulernen, bevor Sie eine längere Verpflichtung eingehen."
         },
         {
           "stepNumber": 4,
-          "title": "Entscheidung",
+          "title": "Final Decision",
           "description": "Nach der Probezeit fixieren wir die Mitgliederschaft oder passen bei Bedarf die Variante der Mitgliederschaft an."
         }
       ]

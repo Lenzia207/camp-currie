@@ -1,18 +1,51 @@
-import { log } from "console";
+import { theme } from "@/config/theme";
+import DescriptionSection from "./components/DescriptionSection";
+import JoinOptionsSection from "./components/JoinOptionsSection";
+import JoinProcessSection from "./components/JoinProcessSection";
 import { JoinPageData } from "./types/join-types";
 import HeaderBanner from "@/components/HeaderBanner/HeaderBanner";
+import AppButton from "@/components/ui/Buttons/AppButton";
 
 interface JoinScreenProps {
   data: JoinPageData;
   locale: string;
 }
 export default function JoinScreen({ data, locale }: JoinScreenProps) {
+  const dataDescriptionSection = data.descriptionSection;
+  const dataJoinOptionsSection = data.joinOptionsSection;
+  const dataJoinProcessSection = data.joinProcessSection;
 
-  log("JoinScreen data subtitle:", data.title);
   return (
-    <div>
+    <div className="bg-white">
       <div className="flex flex-col items-center">
-        <HeaderBanner title={data.title} subTitle={data.subTitle} imageUrl=""/>
+        <HeaderBanner title={data.title} subTitle={data.subTitle} imageUrl="" />
+      </div>
+
+      <DescriptionSection
+        title={dataDescriptionSection.title}
+        description={dataDescriptionSection.description}
+        image={dataDescriptionSection.image}
+      />
+
+      <JoinOptionsSection
+        title={dataJoinOptionsSection.title}
+        infoCards={dataJoinOptionsSection.infoCards}
+      />
+      <JoinProcessSection
+        title={dataJoinProcessSection.title}
+        steps={dataJoinProcessSection.steps}
+      />
+
+      <p className="flex justify-center" style={theme.font.paragraph}>
+        {data.callToActionText}
+      </p>
+      <div className="flex justify-center px-20 py-20">
+        <AppButton
+          variant={"general"}
+          type={"button"}
+          text={data.callToActionButton}
+          font={"titleSmall"}
+        />
       </div>
     </div>
   );

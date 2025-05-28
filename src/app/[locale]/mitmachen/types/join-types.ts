@@ -15,7 +15,7 @@ export interface DescriptionSection {
   image: string;
 }
 
-export interface JoinOptionsSection {
+interface JoinOptionsSection {
   title: string;
   infoCards: InfoCards[];
 }
@@ -27,7 +27,7 @@ export interface InfoCards {
   href?: string;
 }
 
-export interface JoinProcessSection {
+interface JoinProcessSection {
   title: string;
   steps: JoinProcessSteps[];
 }

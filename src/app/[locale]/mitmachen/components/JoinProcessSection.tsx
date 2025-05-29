@@ -1,5 +1,6 @@
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { JoinProcessSteps } from "../types/join-types";
+import AppCard from "@/components/Cards/AppCards";
 
 interface JoinProcessSectionProps {
   title: string;
@@ -17,12 +18,8 @@ export default function JoinProcessSection({
       </div>
       <div className="py-10">
         {steps.map((card, index) => (
-          <>
-            <div key={index} />
-            <div>{card.stepNumber}</div>
-            <div>{card.title}</div>
-            <div>{card.description}</div>
-          </>
+          <AppCard key={index} variant={"optionInfo"} title={card.title} description={card.description} />
+    
         ))}
       </div>
     </div>

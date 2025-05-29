@@ -16,13 +16,14 @@ export default function JoinOptionsSection({
       <div className="flex justify-center">
         <TitleHeader title={title} />
       </div>
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 items-center">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 justify-items-center mt-10">
         {infoCards.map((card, index) => (
           <AppCard
             key={index}
-            variant={"info"}
+            variant={"optionInfo"}
             title={card.title}
             description={card.description}
+            bulletList={card.descriptionBulletlist}
           />
         ))}
       </div>

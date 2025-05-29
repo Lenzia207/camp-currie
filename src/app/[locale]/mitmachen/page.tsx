@@ -1,5 +1,4 @@
 import { withStaticGeneration } from "@/config/static-config";
-
 import { LocaleParams } from "@/i18n/local-params";
 import { notFound } from "next/navigation";
 import { fetchJoinPageData } from "./data/join-data";

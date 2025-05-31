@@ -2,34 +2,43 @@ import { theme } from "@/config/theme";
 
 interface TitleHeaderProps {
   title: React.ReactNode;
+  subTitle?: React.ReactNode;
   fontSize?: "large" | "medium" | "small";
+  centred?: boolean;
 }
 
 export default function TitleHeader({
   title,
+  subTitle,
   fontSize = "large",
+  centred = false,
 }: Readonly<TitleHeaderProps>) {
-  if (fontSize === "small") {
-    return (
-      <div className="pb-4 text-black">
-        <h1 style={theme.font.titleSmall}>{title}</h1>
-      </div>
-    );
-  }
+  const getTitleStyle = () => {
+    switch (fontSize) {
+      case "small":
+        return theme.font.titleMediumSmall;
+      case "large":
+        return theme.font.titleLarge;
+      default:
+        return theme.font.titleMedium;
+    }
+  };
 
-  if (fontSize === "medium") {
-    return (
-      <div className="pb-6 text-black">
-        <h1 style={theme.font.titleMedium}>{title}</h1>
-      </div>
-    );
-  }
+  const getSubtitleStyle = () => {
+    switch (fontSize) {
+      case "small":
+        return theme.font.titleAnnie;
+      case "large":
+        return theme.font.titleLargeAnnie;
+      default:
+        return theme.font.titleLargeAnnie;
+    }
+  };
 
-  if (fontSize === "large") {
-    return (
-      <div className="pb-8 text-black">
-        <h1 style={theme.font.titleLarge}>{title}</h1>
-      </div>
-    );
-  }
+  return (
+    <div className={`pb-4 text-black ${centred ? "text-center" : ""}`}>
+      <h1 style={getTitleStyle()}>{title}</h1>
+      {subTitle && <p style={getSubtitleStyle()}>{subTitle}</p>}
+    </div>
+  );
 }

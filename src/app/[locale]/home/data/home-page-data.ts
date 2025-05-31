@@ -1,4 +1,6 @@
 import { HomePageData } from "../types/home-types";
+import { NewsBlogs } from "../../news/types/news-types";
+import { generateSlug } from "../../news/utils/slug-generator";
 import { cache } from "react";
 
 /*
@@ -9,13 +11,24 @@ import { cache } from "react";
 export const fetchHomePageData = cache(async function (
   locale: string
 ): Promise<HomePageData> {
-  const [homeData, faqData] = await Promise.all([
+  const [homeData, newsData, faqData ] = await Promise.all([
     import(`../../../../../messages/${locale}/home.json`),
+    import(`../../../../../messages/${locale}/news.json`),
     import(`../../../../../messages/${locale}/faq.json`),
   ]);
 
+  // Generate slugs for news items
+  const newsWithSlugs = {
+    ...newsData.default.NewsPage,
+    blogs: newsData.default.NewsPage.blogs.map((blog: NewsBlogs) => ({
+      ...blog,
+      slug: generateSlug(blog.title, blog.date),
+    })),
+  };
+
   return {
     ...homeData.default.HomePage,
+    newsSection: newsWithSlugs,
     faqSection: faqData.default.FAQ,
   };
 });

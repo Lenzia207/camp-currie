@@ -13,7 +13,7 @@ interface BlogPostScreenProps {
 }
 
 export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
-  const readingTime = calculateReadingTime(blog.mainText);
+  const readingTime = calculateReadingTime(blog.mainText ?? "");
 
   return (
     <article>

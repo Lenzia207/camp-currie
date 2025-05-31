@@ -18,12 +18,12 @@ export default function NewsScreen({ data, locale }: NewsScreenProps) {
   return (
     <div>
       <div className="flex flex-col items-center">
-        <TitleHeader title={data.title} />
+        <TitleHeader title={data.title + data.subTitle} />
       </div>
 
       <CategoryFilter
         items={data.blogs}
-        getCategory={(cat) => cat.category}
+        getCategory={(cat) => cat.category ?? ""}
         onFilterChange={setFilteredCategories}
         defaultCategory="Alle"
       />
@@ -32,9 +32,9 @@ export default function NewsScreen({ data, locale }: NewsScreenProps) {
         {filteredCategories.map((item, idx) => (
           <BlogItem
             key={idx}
-            category={item.category}
+            category={item.category ?? ""}
             title={item.title}
-            description={item.header}
+            description={item.header ?? ""}
             imagePath={item.image}
             slug={item.slug}
             locale={locale}

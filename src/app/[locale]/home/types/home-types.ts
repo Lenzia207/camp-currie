@@ -1,3 +1,5 @@
+import {  NewsPageData } from "../../news/types/news-types";
+
 /**
  * Type declarations for the home page.
  */
@@ -8,6 +10,7 @@ export interface HomePageData {
   animalSection: AnimalSection;
   communitySection: CommunitySectionData;
   imageGallerySection: ImageGallerySection;
+  newsSection: NewsPageData;
   faqSection: FAQSectionData;
 }
 
@@ -66,7 +69,6 @@ export interface FAQSectionData {
 }
 
 export interface FAQItem {
-  id: string;
   question: string;
   answer: string;
 }

@@ -5,12 +5,14 @@ import { HomePageData } from "./types/home-types";
 import CommunitySection from "./components/CommunitySection";
 import GallerySection from "./components/GallerySection";
 import FAQSection from "./components/FaqSection";
+import NewsSection from "./components/NewsSection";
 
 interface HomeScreenProps {
-  data?: HomePageData;
+  data: HomePageData;
+  locale: string;
 }
 
-export default async function HomeScreen({ data }: HomeScreenProps) {
+export default async function HomeScreen({ data, locale }: HomeScreenProps) {
   if (!data) return null;
 
   return (
@@ -31,6 +33,7 @@ export default async function HomeScreen({ data }: HomeScreenProps) {
         callToActionButton={data?.communitySection?.callToActionButton}
       />
       <GallerySection {...data.imageGallerySection} />
+      <NewsSection {...data.newsSection} locale={locale}/>
       <FAQSection {...data.faqSection} />
     </div>
   );

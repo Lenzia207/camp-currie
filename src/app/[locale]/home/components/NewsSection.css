@@ -1,0 +1,57 @@
+.newsSwiper {
+  margin-left: 0 !important;
+}
+
+.newsSwiper :global(.swiper-wrapper) {
+  margin-left: 0;
+}
+
+.newsSwiper :global(.swiper-button-next),
+.newsSwiper :global(.swiper-button-prev) {
+  color: #FF7C00;
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsSwiper :global(.swiper-button-next) {
+  right: -20px;
+}
+
+.newsSwiper :global(.swiper-button-prev) {
+  left: -20px;
+}
+
+.newsSwiper :global(.swiper-button-next)::after,
+.newsSwiper :global(.swiper-button-prev)::after {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.newsSwiper :global(.swiper-button-next:hover),
+.newsSwiper :global(.swiper-button-prev:hover) {
+  background-color: #FF7C00;
+  color: white;
+}
+
+.newsSwiper :global(.swiper-pagination) {
+  position: absolute;
+  bottom: 0 !important;
+}
+
+.newsSwiper :global(.swiper-pagination-bullet) {
+  background-color: #FF7C00; /* Primary color for pagination dots */
+}
+
+.newsSwiper :global(.swiper-pagination-bullet-active) {
+  background-color: #FF7C00;
+  transform: scale(1.2);
+}

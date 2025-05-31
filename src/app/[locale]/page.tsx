@@ -9,6 +9,8 @@ const Home = async (props: LocaleParams) => {
   const { locale } = await props.params;
 
   const data = await fetchHomePageData(locale);
+
+  if (!data) return <div>Loading...</div>;
   return (
     <PageWrapper
       locale={locale}
@@ -18,9 +20,9 @@ const Home = async (props: LocaleParams) => {
           subTitle={data.landingSection.headerSubText}
         />
       }
-      pageContent={<HomeScreen data={data} />}
+      pageContent={<HomeScreen data={data} locale={locale} />}
     />
   );
-}
+};
 
 export default withStaticGeneration(Home);

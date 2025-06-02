@@ -1,4 +1,4 @@
-import HeaderBanner from "@/components/HeaderBanner/HeaderBanner";
+import HeaderBanner from "@/components/Banner/HeaderBanner";
 import { FarmPageData } from "./types/farm-types";
 import DescriptionOverview from "@/components/ui/Texts/DescriptionOverview";
 import ImageGalleryList from "./components/ImageGalleryList";

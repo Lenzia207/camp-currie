@@ -6,6 +6,7 @@ import CommunitySection from "./components/CommunitySection";
 import GallerySection from "./components/GallerySection";
 import FAQSection from "./components/FaqSection";
 import NewsSection from "./components/NewsSection";
+import CcPartnerSection from "./components/CcPartnerSection";
 
 interface HomeScreenProps {
   data: HomePageData;
@@ -14,6 +15,9 @@ interface HomeScreenProps {
 
 export default async function HomeScreen({ data, locale }: HomeScreenProps) {
   if (!data) return null;
+
+  // console.log(data.ccPartnerSection);
+  
 
   return (
     <div className="mb-40">
@@ -34,6 +38,7 @@ export default async function HomeScreen({ data, locale }: HomeScreenProps) {
       />
       <GallerySection {...data.imageGallerySection} />
       <NewsSection {...data.newsSection} locale={locale}/>
+      <CcPartnerSection {...data.ccPartnerSection} />
       <FAQSection {...data.faqSection} />
     </div>
   );

@@ -1,4 +1,4 @@
-import HeaderBanner from "@/components/HeaderBanner/HeaderBanner";
+import HeaderBanner from "@/components/Banner/HeaderBanner";
 import { Animal, Breed } from "../../types/animals-types";
 import DescriptionOverview from "@/components/ui/Texts/DescriptionOverview";
 import InfoSection from "@/app/[locale]/ueber-uns/components/InfoSection";

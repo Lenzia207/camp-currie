@@ -69,8 +69,37 @@
           "image": ""
         }
       ]
-    }
+    },
 
-   
+    "ccPartnerSection": {
+      "title": "Unsere Partner",
+      "ccPartners": [
+        {
+          "name": "WWOOF",
+          "image": "",
+          "href": "https://www.wwoof.at"
+        },
+        {
+          "name": "Broholmer Zucht",
+          "image": "",
+          "href": "https://www.broholmer-zucht.com"
+        },
+        {
+          "name": "Die Donauwirtinnen",
+          "image": "",
+          "href": "https://www.diedonauwirtinnen.at"
+        },
+        {
+          "name": "Perspektive Landwirtschaft",
+          "image": "",
+          "href": "https://www.perspektive-landwirtschaft.at"
+        },
+        {
+          "name": "AIA Community",
+          "image": "",
+          "href": "https://www.aia.community"
+        }
+      ]
+    }
   }
 }

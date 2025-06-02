@@ -3,7 +3,7 @@ import DescriptionSection from "./components/DescriptionSection";
 import JoinOptionsSection from "./components/JoinOptionsSection";
 import JoinProcessSection from "./components/JoinProcessSection";
 import { JoinPageData } from "./types/join-types";
-import HeaderBanner from "@/components/HeaderBanner/HeaderBanner";
+import HeaderBanner from "@/components/Banner/HeaderBanner";
 import AppButton from "@/components/ui/Buttons/AppButton";
 
 interface JoinScreenProps {

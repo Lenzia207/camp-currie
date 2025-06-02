@@ -27,7 +27,6 @@ export default function NewsSection({
 }: NewsSectionProps) {
   return (
     <div>
-      {" "}
       <div className="py-20 px-4 lg:px-20">
         <div className="max-w-7xl mx-auto">
           <TitleHeader title={title} subTitle={subTitle} centred />

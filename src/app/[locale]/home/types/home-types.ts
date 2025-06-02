@@ -1,4 +1,4 @@
-import {  NewsPageData } from "../../news/types/news-types";
+import { NewsPageData } from "../../news/types/news-types";
 
 /**
  * Type declarations for the home page.
@@ -11,6 +11,7 @@ export interface HomePageData {
   communitySection: CommunitySectionData;
   imageGallerySection: ImageGallerySection;
   newsSection: NewsPageData;
+  ccPartnerSection: CCPartnerSection;
   faqSection: FAQSectionData;
 }
 
@@ -57,18 +58,25 @@ export interface ImageGalleryCategory {
   categoryName: string;
   description: string;
 }
-
 export interface ImageGallerySection {
   title: string;
   categories: ImageGalleryCategory[];
 }
 
-export interface FAQSectionData {
-  title: string;
-  questions: FAQItem[];
+export interface CCPartners {
+  name: string;
+  image: string;
+  href: string;
 }
-
+export interface CCPartnerSection {
+  title: string;
+  ccPartners: CCPartners[];
+}
 export interface FAQItem {
   question: string;
   answer: string;
+}
+export interface FAQSectionData {
+  title: string;
+  questions: FAQItem[];
 }

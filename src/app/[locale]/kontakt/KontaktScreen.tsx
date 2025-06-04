@@ -6,6 +6,8 @@ import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
 import dynamic from "next/dynamic";
 import { ContactCard, ContactPageData } from "./types/types";
+import FAQSection from "../home/components/FaqSection";
+import VisitUsSection from "./components/VisitUsSection";
 
 // Avoid hydration error by using dynamic import
 const StreetMapNoSSR = dynamic(
@@ -20,10 +22,10 @@ interface KontaktScreenProps {
 export default function KontaktScreen({ data }: KontaktScreenProps) {
   return (
     <div>
-      <div className="flex flex-col items-center">
-        <TitleHeader title={data.pageTitle} />
+      <div className="flex flex-col items-center pt-20">
+        <TitleHeader title={data.title} centred />
 
-        <p style={theme.font.paragraph}>{data.pageDescription}</p>
+        <p style={theme.font.paragraph}>{data.description}</p>
       </div>
 
       <div className="flex flex-row gap-10 justify-center items-stretch flex-wrap py-20">
@@ -40,9 +42,18 @@ export default function KontaktScreen({ data }: KontaktScreenProps) {
           />
         ))}
       </div>
+      <div className="flex flex-col px-20">
+        <TitleHeader title={data.locationTitle} fontSize={"medium"} />
+        <p style={theme.font.paragraph}>{data.locationDescription}</p>
+      </div>
+
       <CookieGate>
         <StreetMapNoSSR />
       </CookieGate>
+
+      <VisitUsSection {...data.visitUsSection} />
+
+      <FAQSection {...data.faqSection} />
     </div>
   );
 }

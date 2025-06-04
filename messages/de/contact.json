@@ -26,6 +26,54 @@
       }
     ],
     "locationTitle": "Wegbeschreibung",
-    "locationDescription": "Die Anreise mit dem Bus ist möglich. Nutzen Sie hierfür die ÖBB-Haltestellen „Königswiesen Kirche“ oder „Königswiesen Linzerstraße“"
+    "locationDescription": "Die Anreise mit dem Bus (www.oebb.at)  ist möglich. Nutzen Sie hierfür als Ziel die ÖBB-Haltestellen „Königswiesen Kirche“ „Königswiesen Linzerstraße“ (Bus 340) oder “St.Georgen am Walde Pflegkreuz“ (Bus 379).“",
+    "visitUsSection": {
+      "title": "Besuche Uns",
+      "socialMedia": {        "ccSocialMedia": [
+          {
+            "name": "Camp Currie Instagram",
+            "image": "/logos/Instagram_icon.png",
+            "href": "https://www.instagram.com/camp.currie/"
+          },
+          {
+            "name": "Camp Currie Facebook",
+            "image": "/logos/Facebook_Logo.png",
+            "href": "https://www.facebook.com/GemeinschaftsprojektCampCurrie"
+          },
+          {
+            "name": "Camp Currie Youtube",
+            "image": "/logos/YouTube_logo.png",
+            "href": "https://www.youtube.com/@campcurrie2670"
+          }
+        ],        "ccGeneralSocialMedia": [
+          {
+            "name": "Pferderast Camp Currie",
+            "image": "/logos/Muehlviertel_Logo.jpg",
+            "href": "https://www.muehlviertel.at/oesterreich-gastronomie/detail/430009336/pferderast-camp-currie.html"
+          },
+          {
+            "name": "Pferderast Camp Currie",
+            "image": "/logos/Marktgemeinde_Logo.png",
+            "href": "https://www.st.georgen.at/Pferderast_Camp_Currie"
+          }
+        ],
+        "otherSocialMedia":[          {
+            "name": "Claus Wiesinger Facebook",
+            "image": "/logos/Claus_Wiesinger_Fb.jpg",
+            "href": "https://www.facebook.com/profile.php?id=100077164101386"
+          },
+           {
+            "name": "Mühlviertel Bauernwiesn Webseite",
+            "image": "/logos/MBW_Logo.png",
+            "href": "https://www.mbw.farm/"
+          },
+           {
+            "name": "Mühlviertel Bauernwiesn Facebook",
+            "image": "/logos/MBW_FB.png",
+            "href": "https://www.facebook.com/MuehlviertlerBauernWiesn/"
+          }
+        ]
+      }
+    }
   }
 }

@@ -1,13 +1,16 @@
+import { FAQSectionData } from "../../home/types/home-types";
+
 /**
  * Type declarations for the contact page.
  */
 export interface ContactPageData {
-  pageTitle: string;
-  pageDescription: string;
+  title: string;
+  description: string;
   contactCards: ContactCard[];
   locationTitle: string;
   locationDescription: string;
-
+  visitUsSection: VisitUsSection;
+  faqSection: FAQSectionData;
 }
 
 /**
@@ -19,4 +22,21 @@ export interface ContactCard {
   title: string;
   description: string;
   href?: string | null;
+}
+
+export interface VisitUsSection {
+  title: string;
+  socialMedia: SocialMediaGroup;
+}
+
+export interface SocialMediaGroup {
+  ccSocialMedia: SocialMediaItem[];
+  ccGeneralSocialMedia: SocialMediaItem[];
+  otherSocialMedia: SocialMediaItem[];
+}
+
+export interface SocialMediaItem {
+  name: string;
+  image: string;
+  href: string;
 }

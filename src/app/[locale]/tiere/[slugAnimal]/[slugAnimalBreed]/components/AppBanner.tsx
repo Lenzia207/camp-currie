@@ -20,8 +20,9 @@ export default function AppBanner({ data, href, type }: AppBannerProps) {
   const renderCards = (prefix: string) => {
     if (type === "image") {
       return data.map((item, index) => (
-        <Link key={index} href={item.href ?? ""}>
-          <Image src={item.image} alt={item.name} width={480} height={480} />
+
+        <Link key={index} href={item.href ?? ""} className="mt-20">
+          <Image src={item.image} alt={item.name} width={200} height={90} />
         </Link>
       ));
     }

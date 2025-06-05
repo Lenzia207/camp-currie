@@ -24,7 +24,7 @@ interface KontaktScreenProps {
 export default function KontaktScreen({ data }: KontaktScreenProps) {
   return (
     <div>
-      <div className="flex flex-col items-center pt-20">
+      <div className="flex flex-col items-center pt-20 px-20 gap-10">
         <TitleHeader title={data.title} centred />
 
         <p style={theme.font.paragraph}>{data.description}</p>

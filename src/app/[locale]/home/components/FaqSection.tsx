@@ -19,7 +19,7 @@ export default function FAQSection({ title, questions }: FAQSectionProps) {
               {item.question}
             </h3>
 
-            <p className="mt-2 text-black" style={theme.font.paragraph}>
+            <p className="mt-2 text-black whitespace-pre-line" style={theme.font.paragraph}>
               {item.answer}
             </p>
 

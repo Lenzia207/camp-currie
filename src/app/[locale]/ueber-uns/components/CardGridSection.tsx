@@ -21,7 +21,7 @@ export default function CardGridSection({
     cards.length < 3 ? "justify-between lg:grid-cols-2" : "";
 
   return (
-    <section className="px-20 mb-20">
+    <section className="px-10 mb-20">
       <div className="w-full h-auto bg-white rounded-2xl p-20">
         <div className="flex flex-col items-center mb-20 ">
           {Icon && <Icon size={50} className="text-yellow mb-4" />}

@@ -14,7 +14,7 @@ export default function AboutScreen({ data }: AboutScreenProps) {
     <div className="bg-background">
       <HeaderBanner title={data.title} imageUrl={""} />
 
-      <div className="px-20">
+      <div className="px-10">
         <DescriptionOverview description={data.description} />
 
         <InfoSection

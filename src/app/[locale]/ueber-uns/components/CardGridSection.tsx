@@ -17,6 +17,8 @@ export default function CardGridSection({
   cards,
 }: CardGridSectionProps) {
   const Icon = getIconByName(iconName);
+  const styleWithLessCards =
+    cards.length < 3 ? "justify-between lg:grid-cols-2" : "";
 
   return (
     <section className="px-20 mb-20">
@@ -27,18 +29,19 @@ export default function CardGridSection({
             {title}
           </h3>
           <p
-            className="text-black leading-relaxed"
+            className="text-black leading-relaxed whitespace-pre-line"
             style={theme.font.paragraph}
           >
             {description}
           </p>
         </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 justify-items-center">
-          {cards.map((card: ValueCard, id) => (
+        <div
+          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 ${styleWithLessCards}`}
+        >
+          {cards.map((card: ValueCard, index) => (
             <AppCards
               variant="info"
-              key={id}
+              key={index}
               title={card.title}
               description={card.description}
             />

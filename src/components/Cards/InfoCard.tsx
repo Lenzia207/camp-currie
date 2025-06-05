@@ -11,7 +11,7 @@ export function InfoCard({ title, description }: InfoCardProps) {
       <h2 className="pb-10 text-primary" style={theme.font.titleMedium}>
         {title}
       </h2>
-      <p className=" text-black  text-justify" style={theme.font.paragraph}>
+      <p className=" text-black  text-justify whitespace-pre-line" style={theme.font.paragraph}>
         {description}
       </p>
     </div>

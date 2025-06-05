@@ -1,37 +1,33 @@
 {
   "AboutPage": {
     "title": "Über Uns",
-    "description": "Camp Currie ist ein Bauernhof in Oberösterreich ...",
-    "valueSection": {
-      "title": "Philosophie",
-      "description": "Um dieses Gemeinschaftsprojekt zukunftsträchtig und nachhaltig zu gestalten sind uns einige Aspekte grundlegend wichtig",
-      "icon": "Shell",
-      "cards": [
-        {
-          "title": "Wirtschaftliche Unabhängigkeit",
-          "description": "Wir arbeitet stetig daran so viel wie möglich von unseren eigenen Nahrungsmitteln, Energie und anderen Notwendigkeiten produzieren, um unsere Abhängigkeit von externen Systemen zu verringern."
-        },
-        {
-          "title": "Gemeinschaft",
-          "description": "Wir glauben an die Kraft, zusammenzuarbeiten, Ressourcen zu teilen und sich gegenseitig zu unterstützen, um eine stärkere und widerstandsfähigere Gemeinschaft zu schaffen."
-        },
-        {
-          "title": "Qualität statt Quantität",
-          "description": "Wir arbeitet stetig daran so viel wie möglich von unseren eigenen Nahrungsmitteln, Energie und anderen Notwendigkeiten produzieren, um unsere Abhängigkeit von externen Systemen zu verringern."
-        },
-        {
-          "title": "Nachhaltigkeit",
-          "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
-        },
-        {
-          "title": "Respekt",
-          "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
-        },
-        {
-          "title": "Verantwortung",
-          "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
-        }
-      ]
-    }
+    "description": "Willkommen auf unserem Hof.\n\nWir sind hier um gemeinsam etwas größeres zu erschaffen, einen Lebensplatz und einen Ort zum Entfalten.Gemeinsam kann man Dinge schaffen, die man alleine nicht bewältigen könnte und daher freuen wir uns über jeden der aktiv etwas zur Verbesserung beitragen möchte.\n\nUnser Bauernhof steht für artgerechte Tierhaltung, nachhaltige Bewirtschaftung und den respektvollen Umgang mit Mensch, Tier und Umwelt.\n\nKomm vorbei, schau es Dir an, vielleicht haben wir auch für Dich etwas dabei und vielleicht entsteht aus einer Bekanntschaft ein neues Projekt.",
+    "valueSection": [
+      {
+        "title": "Geschichte",
+        "description": "Die Idee enstand aus der Einsicht, dass man sich zwar eine bessere Welt wünschen kann, aber diese nicht entstehen kann, wenn man nicht selbst Hand anlegt.Wir waren eine Gruppe aus mehreren Leuten, die bereits 2018 mit der Suche nach einem geeigneten Objekt angefangen haben und daraus hat sich nach einem guten Zufall dieser Standort ergeben.\n\nWir sind seit 12/2022 hier auf Pacht und haben die Chance dieses Objekt unseres zu nennen.",
+        "icon": "BookOpenText"
+      },
+      {
+        "title": "Vision",
+        "description": "Uns verbindet das Interesse an biologischer Landwirtschaft, an gesunder Ernährung und am gemeinsamen Tun und Sich-Austauschen.\n\nWir stehen der Industrialisierung der Lebensmittelproduktion kritischgegenüber.\n\nWir sind Menschen mit unterschiedlichen Lebenshintergründen und Erfahrungen und sind offen für alle, die bei uns mitmachen wollen.\n\nUnsere Werte Wir übernehmen Verantwortung für den Boden als Grundlage unserer Ernährung. Im Sinne von Regionalität ('Die Kraft derNähe') und Saisonalität ist es uns wichtig, Nahrung dort herzustellen, wo sie gegessen wird bzw. Nahrung dort zu essen, wo sie gerade geerntet wurde.\n\nUnsere Felder bebauen wir unter Berücksichtigung ökologischer Aspekte und achten auf eine große Pflanzenund Sortenvielfalt.\n\nJahr für Jahr machen wir damit neue Erfahrungen, die wieder in denKreislauf einfließen. Wir bemühen uns um einen offenen Horizont,sind überparteilich aber nicht unpolitisch.",
+        "icon": "Sun"
+      },
+      {
+        "title": "Philosophie",
+        "description": "Gemeinsam sind wir stärker – das ist unser Leitfaden!\n\nVerantwortung, tägliche Aufgaben und das damit verbundene Risiko lassen sich auf mehreren Schultern besser verteilen als auf Einzelnen.\n\nDie Idee für dieses Gemeinschaftsprojekt entstand aus verschiedenen politischen Bewegungen und Strömungen. Grundsätzlich gilt: Verantwortung und Entscheidungen können nur dann getragen werden, wenn alle Beteiligten sich aktiv einbringen. Niemand erntet nur die Früchte, ohne zuvor das Risiko geteilt zu haben. Dieser Ansatz ist unter dem Begriff „Skin in the Game“ bekannt:\nhttps://sproutsschools.com/skin-in-the-game-no-risk-no-learning/\n\nDer Name des Projekts ist von einem Roman inspiriert und basiert auf der dazugehörigen Utopie-Analyse „The Politics of Starship Troopers“:\nhttps://www.youtube.com/watch?v=kVpYvV0O7uI&ab_channel=SargonofAkkad\nDieser Theorieansatz lässt sich am ehesten mit den heute bekannten Begriffen „Liberalismus“ oder „Voluntarismus“ umschreiben.\n\nKurz zusammengefasst:\nNur wer sich einbringt und beteiligt, hat auch ein Recht auf Mitbestimmung und Verantwortung.\n\nAuf gut Mühlviertlerisch:\nWas dem Hof nicht nutzt, wird abgesondert.",
+        "icon": "Shell",
+        "cards": [
+          {
+            "title": "Wirtschaftliche Unabhängigkeit",
+            "description": "So wie Gold und andere Edelmetalle einen intrinsischen Wert darstellen, sind auch Land und Materielle Güter, sowie die damit verbundenen Veredelungsprozesse, die Bewirtschaftung einer Landwirtschaft, eine Voraussetzung für Wert erhalt und Steigerung.\n\nWir sehen es also als essenziell für uns und die Beteiligten Personen einen Mehrwert sowie Wirtschaftliche Unabhängigkeit zu generieren."
+          },
+          {
+            "title": "Gemeinschaft",
+            "description": "Wir sind zur Zeit 3 Erwachsene + 1 Kind die dauerhaft hier Wohnen.\n\nDann haben wir noch viele Freunde und Bekannte, sowie nette Nachbarn und Familien Angehörige die öfters vorbei kommen.\n\nDu kannst auch ein Teil unserer Gruppe werden, wir haben noch ein altes Haus das Platz bietet und etwas Liebe gebrauchen könnte.\n\nSchau doch unter \"Mitmachen\" vorbei und sieh Dir an was für Möglichkeiten es gibt."
+          }
+        ]
+      }
+    ]
   }
 }

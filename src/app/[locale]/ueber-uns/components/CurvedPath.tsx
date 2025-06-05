@@ -27,7 +27,7 @@ export default function CurvedPath({
       >
         <path
           d={pathData[variant]}
-          className="stroke-black stroke-1 fill-none"
+          className="stroke-black opacity-25 stroke-1 fill-none"
         />
       </svg>
     </div>

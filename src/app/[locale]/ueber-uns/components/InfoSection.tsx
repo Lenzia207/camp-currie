@@ -19,8 +19,8 @@ export default function InfoSection({
 }: InfoSectionProps) {
   const Icon = getIconByName(iconName);
 
-    const renderDescription = () => {
-    if (descriptionType === 'list' && Array.isArray(description)) {
+  const renderDescription = () => {
+    if (descriptionType === "list" && Array.isArray(description)) {
       return (
         <ul className="list-disc pl-4 space-y-2" style={theme.font.paragraph}>
           {description.map((item, index) => (
@@ -31,11 +31,11 @@ export default function InfoSection({
         </ul>
       );
     }
-    
+
     return (
-      <p className="text-black leading-relaxed" style={theme.font.paragraph}>
+      <div className="text-black leading-relaxed" style={theme.font.paragraph}>
         {description as string}
-      </p>
+      </div>
     );
   };
 
@@ -55,9 +55,9 @@ export default function InfoSection({
         </h3>
       </div>
 
-      <p className="text-black leading-relaxed" style={theme.font.paragraph}>
-       {renderDescription()}
-      </p>
+      <div className="text-black text-justify leading-relaxed whitespace-pre-line" style={theme.font.paragraph}>
+        {renderDescription()}
+      </div>
     </div>
   );
 

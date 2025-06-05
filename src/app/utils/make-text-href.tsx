@@ -16,7 +16,7 @@ export function makeTextHref({
   icon,
   className = " hover:underline",
 }: TextWithLinkProps) {
-  return text.split(searchText).map((part, i, arr) => {
+  return text.split(searchText).map((part, i) => {
     if (i === 0) {
       return (
         <React.Fragment key={i}>

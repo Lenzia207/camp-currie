@@ -12,39 +12,34 @@ interface AboutScreenProps {
 export default function AboutScreen({ data }: AboutScreenProps) {
   return (
     <div className="bg-background">
-      <HeaderBanner
-        title={data.title}
-        imageUrl={""}
-      />
+      <HeaderBanner title={data.title} imageUrl={""} />
 
-      <DescriptionOverview description={data.description} />
+      <div className="px-20">
+        <DescriptionOverview description={data.description} />
 
-      <InfoSection
-        title={"Geschichte"}
-        descriptionType="paragraph"
-        description={
-          "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
-        }
-        iconName={"BookOpenText"}
-      />
-      <CurvedPath variant={"curve1"} />
+        <InfoSection
+          descriptionType="paragraph"
+          title={data.valueSection[0].title}
+          description={data.valueSection[0].description}
+          iconName={data.valueSection[0].icon}
+        />
+        <CurvedPath variant={"curve1"} />
 
-      <InfoSection
-        title={"Vision"}
-        descriptionType="paragraph"
-        description={
-          "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
-        }
-        iconName={"Sun"}
-        reversed
-      />
-      <CurvedPath variant={"curve2"} />
-      <CardGridSection
-        title={data.valueSection.title}
-        description={data.valueSection.description}
-        iconName={data.valueSection.icon}
-        cards={data.valueSection.cards}
-      />
+        <InfoSection
+          descriptionType="paragraph"
+          title={data.valueSection[1].title}
+          description={data.valueSection[1].description}
+          iconName={data.valueSection[1].icon}
+          reversed
+        />
+        <CurvedPath variant={"curve2"} />
+        <CardGridSection
+          title={data.valueSection[2].title}
+          description={data.valueSection[2].description}
+          iconName={data.valueSection[2].icon}
+          cards={data.valueSection[2].cards}
+        />
+      </div>
     </div>
   );
 }

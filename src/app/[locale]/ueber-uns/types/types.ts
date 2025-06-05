@@ -4,7 +4,7 @@
 export interface AboutPageData {
   title: string;
   description: string;
-  valueSection: ValueSectionData;
+  valueSection: ValueSectionData[];
 }
 
 export interface ValueSectionData {

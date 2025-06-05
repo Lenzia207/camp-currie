@@ -10,7 +10,6 @@ import FAQSection from "../home/components/FaqSection";
 import VisitUsSection from "./components/VisitUsSection";
 import React from "react";
 import { makeTextHref } from "@/app/utils/utils";
-// import { makeTextHref } from "@/app/utils/utils";
 
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/google-maps" title="google maps Icons">Google maps Icons erstellt von Freepik - Flaticon</a>
 
@@ -27,11 +26,8 @@ interface KontaktScreenProps {
 export default function KontaktScreen({ data }: KontaktScreenProps) {
   return (
     <div>
-      <div className="flex flex-col items-center pt-20 px-20 gap-10">
-        <TitleHeader title={data.title} centred />
+      <TitleHeader title={data.title} paragraph={data.description} centred />
 
-        <p style={theme.font.paragraph}>{data.description}</p>
-      </div>
       <div className="flex flex-row gap-10 justify-center items-stretch flex-wrap py-20">
         {data.contactCards.map((card: ContactCard, id) => (
           <AppCard

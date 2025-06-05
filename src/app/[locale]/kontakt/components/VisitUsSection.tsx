@@ -1,8 +1,6 @@
 import React from "react";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 import { SocialMediaGroup } from "../types/types";
-import Link from "next/link";
-import Image from "next/image";
 import LogoImages from "@/components/ui/Images/LogoImages";
 
 interface VisitUsSectionProps {
@@ -18,42 +16,69 @@ export default function VisitUsSection({
 
   return (
     <SectionWrapper pageTitle={title} bg={"bg-white"}>
-      <div className="flex flex-row justify-between items-center">
-        <div>
-          {socialMedia.ccSocialMedia?.map((item, index) => (
-            <LogoImages
-              key={`cc-${index}`}
-              href={item.href}
-              image={item.image}
-              alt={item.name}
-              width={100}
-              height={100}
-            />
-          ))}
+      <div className="flex flex-wrap justify-between mt-20 px-20">
+        {/* Left */}
+        <div className="grid grid-cols-2 justify-items-center gap-x-8">
+          {socialMedia.ccSocialMedia?.map((item, index) => {
+            const isThirdItem = index === 2;
+
+            return (
+              <div
+                key={`cc-${index}`}
+                className={`${isThirdItem ? "col-span-2 " : "col-span-1"}`}
+              >
+                <LogoImages
+                  key={`cc-${index}`}
+                  href={item.href}
+                  image={item.image}
+                  alt={item.name}
+                  width={isThirdItem ? 190 : 80}
+                  height={80}
+                />
+              </div>
+            );
+          })}
         </div>
-        <div>
-          {socialMedia.ccGeneralSocialMedia?.map((item, index) => (
-            <LogoImages
-              key={`cc-${index}`}
-              href={item.href}
-              image={item.image}
-              alt={item.name}
-              width={100}
-              height={100}
-            />
-          ))}
+
+        {/* Middle */}
+        <div className="grid grid-cols-1 justify-items-center">
+          {socialMedia.ccGeneralSocialMedia?.map((item, index) => {
+            const isThirdItem = index === 1;
+
+            return (
+              <LogoImages
+                key={`general-${index}`}
+                href={item.href}
+                image={item.image}
+                alt={item.name}
+                width={isThirdItem ? 400 : 250}
+                height={ 80}
+              />
+            );
+          })}
         </div>
-        <div>
-          {socialMedia.otherSocialMedia?.map((item, index) => (
-            <LogoImages
-              key={`cc-${index}`}
-              href={item.href}
-              image={item.image}
-              alt={item.name}
-              width={100}
-              height={100}
-            />
-          ))}
+
+        {/* Right */}
+        <div className="grid grid-cols-2 justify-items-center gap-x-8 ">
+          {socialMedia.otherSocialMedia?.map((item, index) => {
+            const isThirdItem = index === 2;
+
+            return (
+              <div
+                key={`other-${index}`}
+                className={`${isThirdItem ? "col-span-2 " : "col-span-1"}`}
+              >
+                <LogoImages
+                  key={`other-${index}`}
+                  href={item.href}
+                  image={item.image}
+                  alt={item.name}
+                  width={isThirdItem ? 190 : 100}
+                  height={180}
+                />
+              </div>
+            );
+          })}
         </div>
       </div>
     </SectionWrapper>

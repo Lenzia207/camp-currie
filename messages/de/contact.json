@@ -29,7 +29,8 @@
     "locationDescription": "Die Anreise mit dem Bus (www.oebb.at)  ist möglich. Nutzen Sie hierfür als Ziel die ÖBB-Haltestellen „Königswiesen Kirche“ „Königswiesen Linzerstraße“ (Bus 340) oder “St.Georgen am Walde Pflegkreuz“ (Bus 379).“",
     "visitUsSection": {
       "title": "Besuche Uns",
-      "socialMedia": {        "ccSocialMedia": [
+      "socialMedia": {
+        "ccSocialMedia": [
           {
             "name": "Camp Currie Instagram",
             "image": "/logos/Instagram_icon.png",
@@ -45,7 +46,8 @@
             "image": "/logos/YouTube_logo.png",
             "href": "https://www.youtube.com/@campcurrie2670"
           }
-        ],        "ccGeneralSocialMedia": [
+        ],
+        "ccGeneralSocialMedia": [
           {
             "name": "Pferderast Camp Currie",
             "image": "/logos/Muehlviertel_Logo.jpg",
@@ -57,17 +59,18 @@
             "href": "https://www.st.georgen.at/Pferderast_Camp_Currie"
           }
         ],
-        "otherSocialMedia":[          {
-            "name": "Claus Wiesinger Facebook",
-            "image": "/logos/Claus_Wiesinger_Fb.jpg",
-            "href": "https://www.facebook.com/profile.php?id=100077164101386"
-          },
-           {
+        "otherSocialMedia": [
+          {
             "name": "Mühlviertel Bauernwiesn Webseite",
             "image": "/logos/MBW_Logo.png",
             "href": "https://www.mbw.farm/"
           },
-           {
+          {
+            "name": "Claus Wiesinger Facebook",
+            "image": "/logos/Claus_Wiesinger_Fb.png",
+            "href": "https://www.facebook.com/profile.php?id=100077164101386"
+          },
+          {
             "name": "Mühlviertel Bauernwiesn Facebook",
             "image": "/logos/MBW_FB.png",
             "href": "https://www.facebook.com/MuehlviertlerBauernWiesn/"

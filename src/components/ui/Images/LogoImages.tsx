@@ -18,10 +18,10 @@ export default function LogoImages({
 }: LogoImagesProps) {
   return (
     <Link
-      //   key={`cc-${index}`}
       href={href}
       target="_blank"
       rel="noopener noreferrer"
+      className="hover:opacity-80 duration-300 hover:-translate-y-1 inline-block"
     >
       <Image src={image} width={width} height={height} alt={alt} />
     </Link>

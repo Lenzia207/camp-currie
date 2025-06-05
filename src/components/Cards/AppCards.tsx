@@ -12,6 +12,8 @@ type IconProps = {
   iconName: string;
   iconColor?: string;
   withIconBackground?: boolean;
+  titleHover?: string;
+  iconHover?: string;
 };
 
 type ImageProps = {

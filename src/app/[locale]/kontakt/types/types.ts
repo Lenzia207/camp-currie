@@ -22,6 +22,8 @@ export interface ContactCard {
   title: string;
   description: string;
   href?: string | null;
+  titleHover?: string;
+  iconHover?: string;
 }
 
 export interface VisitUsSection {

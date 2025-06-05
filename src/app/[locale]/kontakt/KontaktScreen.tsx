@@ -9,6 +9,8 @@ import { ContactCard, ContactPageData } from "./types/types";
 import FAQSection from "../home/components/FaqSection";
 import VisitUsSection from "./components/VisitUsSection";
 
+// TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/google-maps" title="google maps Icons">Google maps Icons erstellt von Freepik - Flaticon</a>
+
 // Avoid hydration error by using dynamic import
 const StreetMapNoSSR = dynamic(
   () => import("./components/StreetMap/StreetMap"),
@@ -39,6 +41,8 @@ export default function KontaktScreen({ data }: KontaktScreenProps) {
             iconColor="text-white"
             withIconBackground
             href={card.href}
+            titleHover={card.titleHover}
+            iconHover={card.iconHover}
           />
         ))}
       </div>

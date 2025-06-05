@@ -1,6 +1,5 @@
-import { getIconByName } from "@/app/utils";
+import { getIconByName } from "@/app/utils/utils";
 import { theme } from "@/config/theme";
-import { createDecipheriv } from "crypto";
 import Image from "next/image";
 
 interface IconCardProps {

@@ -1,4 +1,4 @@
-import { generateLocaleParams } from "@/app/utils";
+import { generateLocaleParams } from "@/app/utils/utils";
 import { LocaleParams } from "@/i18n/local-params";
 import type { JSX } from "react";
 

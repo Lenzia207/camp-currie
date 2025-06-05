@@ -1,4 +1,4 @@
-import { getIconByName } from "@/app/utils";
+import { getIconByName } from "@/app/utils/utils";
 import AppCards from "@/components/Cards/AppCards";
 import { theme } from "@/config/theme";
 import { ValueCard } from "../types/types";

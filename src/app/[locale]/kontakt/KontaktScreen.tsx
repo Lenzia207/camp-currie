@@ -8,6 +8,9 @@ import dynamic from "next/dynamic";
 import { ContactCard, ContactPageData } from "./types/types";
 import FAQSection from "../home/components/FaqSection";
 import VisitUsSection from "./components/VisitUsSection";
+import React from "react";
+import { makeTextHref } from "@/app/utils/utils";
+// import { makeTextHref } from "@/app/utils/utils";
 
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/google-maps" title="google maps Icons">Google maps Icons erstellt von Freepik - Flaticon</a>
 
@@ -29,7 +32,6 @@ export default function KontaktScreen({ data }: KontaktScreenProps) {
 
         <p style={theme.font.paragraph}>{data.description}</p>
       </div>
-
       <div className="flex flex-row gap-10 justify-center items-stretch flex-wrap py-20">
         {data.contactCards.map((card: ContactCard, id) => (
           <AppCard
@@ -46,17 +48,21 @@ export default function KontaktScreen({ data }: KontaktScreenProps) {
           />
         ))}
       </div>
-      <div className="flex flex-col px-20">
+      <div className="flex flex-col px-20 mb-10">
         <TitleHeader title={data.locationTitle} fontSize={"medium"} />
-        <p style={theme.font.paragraph}>{data.locationDescription}</p>
+        <div className="whitespace-pre-line" style={theme.font.paragraph}>
+          {makeTextHref({
+            text: data.locationDescription,
+            icon: "/icons/google-maps-icon.png",
+            searchText: "Ottenschlag 16, 4372 Sankt Georgen am Walde",
+            href: "https://www.google.com/maps/place/Ottenschlag+16,+4372+Ottenschlag/@48.3924642,14.8856346,17z",
+          })}
+        </div>
       </div>
-
       <CookieGate>
         <StreetMapNoSSR />
       </CookieGate>
-
       <VisitUsSection {...data.visitUsSection} />
-
       <FAQSection {...data.faqSection} />
     </div>
   );

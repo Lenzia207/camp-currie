@@ -1,4 +1,4 @@
-import { getIconByName } from "@/app/utils";
+import { getIconByName } from "@/app/utils/utils";
 import { theme } from "@/config/theme";
 import React from "react";
 

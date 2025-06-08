@@ -38,7 +38,7 @@ export default function TitleHeader({
   };
 
   return (
-    <div className={`flex flex-col ${centred ? "items-center" : ""} pt-20  gap-10`}>
+    <div className={`flex flex-col ${centred ? "items-center" : ""} py-10  gap-10`}>
       <div className={`pb-4 text-black ${centred ? "text-center" : ""}`}>
         <h1 style={getTitleStyle()}>{title}</h1>
         {subTitle && <p style={getSubtitleStyle()}>{subTitle}</p>}

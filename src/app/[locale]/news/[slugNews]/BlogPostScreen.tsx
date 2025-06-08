@@ -6,6 +6,7 @@ import Image from "next/image";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { formatDate } from "../utils/date-formatter";
 import { calculateReadingTime, formatReadingTime } from "../utils/read-time";
+import { findLinksAndMakeHref } from "@/app/utils/utils";
 
 interface BlogPostScreenProps {
   blog: NewsBlogs;
@@ -17,10 +18,10 @@ export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
 
   return (
     <article>
-      <div className="max-w-7xl mx-auto px-4 pt-8 bg-background">
+      <div className="max-w-7xl mx-auto px-10 pt-8 bg-background">
         <TitleHeader title={blog.title} />
 
-        <div className="relative w-full aspect-video">
+        <div className="relative w-10/12 aspect-video mx-auto">
           <Image
             src={blog.image}
             alt={blog.title}
@@ -31,9 +32,8 @@ export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
           />
         </div>
       </div>
-
       <div className="py-20 bg-white">
-        <div className="flex max-w-7xl mx-auto px-4 ">
+        <div className="flex mx-auto px-20 ">
           <header className="flex-1 mb-8">
             <div className="flex flex-col gap-2 mb-4">
               <span className="text-black" style={theme.font.paragraphLight}>
@@ -47,17 +47,22 @@ export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
 
           {/* Main Article Section */}
           <div className="flex flex-1 flex-col gap-10">
+            {blog.header && (
+              <div
+                className="text-black text-justify"
+                style={theme.font.paragraph}
+              >
+                {blog.header}
+              </div>
+            )}
             <div
-              className="text-black text-justify"
+              className="text-black text-justify whitespace-pre-line"
               style={theme.font.paragraph}
             >
-              {blog.header}
-            </div>
-            <div
-              className="text-black text-justify"
-              style={theme.font.paragraph}
-            >
-              {blog.mainText}
+              {findLinksAndMakeHref({
+                text: blog.mainText,
+                
+              })}
             </div>
           </div>
         </div>

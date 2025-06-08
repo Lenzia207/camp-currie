@@ -5,6 +5,8 @@ import ImageGalleryList from "./components/ImageGalleryList";
 import BulletPointBanner from "@/components/ui/Texts/BulletPointBanner";
 import HofArealSection from "./components/HofArealSection";
 
+// TODO adding data in farm.json corretcly
+
 interface FarmScreenProps {
   data: FarmPageData;
 }
@@ -12,12 +14,11 @@ interface FarmScreenProps {
 export default async function FarmScreen({ data }: FarmScreenProps) {
   return (
     <div className="mb-40">
-      <HeaderBanner
-        title={data.pageTitle}
-        imageUrl={data.headerImage ?? ""}
-      />
-      <DescriptionOverview description={data.pageDescription} />
-      <ImageGalleryList items={data.imageGallerySection.farmArea ?? []} />
+      <HeaderBanner title={data.pageTitle} imageUrl={data.headerImage ?? ""} />
+      <div className="px-10 pb-20">
+        <DescriptionOverview description={data.pageDescription} />
+        <ImageGalleryList items={data.imageGallerySection.farmArea ?? []} />
+      </div>
       <BulletPointBanner
         title={data.quickInfoBanner.header}
         bulletList={data.quickInfoBanner.bulletList ?? []}

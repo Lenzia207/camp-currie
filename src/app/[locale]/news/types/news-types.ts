@@ -7,7 +7,7 @@ export interface NewsPageData {
 export interface NewsBlogs {
   title: string;
   header?: string;
-  mainText?: string;
+  mainText: string;
   image: string;
   date: string; // ISO date string format (YYYY-MM-DD)
   category?: string;

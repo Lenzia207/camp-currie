@@ -44,7 +44,7 @@ export default function ImageGalleryList({ items }: ImageGalleryListProps) {
   const currentImage = selectedItem.areaImages[currentImageIndex];
 
   return (
-    <div className="flex flex-col lg:flex-row min-h-[600px] my-12 mx-4 lg:mx-8 ">
+    <div className="flex flex-col lg:flex-row min-h-[600px] ">
       {/* Left side: Image gallery */}
       <ImageGallery
         selectedItem={selectedItem}

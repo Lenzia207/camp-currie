@@ -34,7 +34,7 @@ export default function NewsScreen({ data, locale }: NewsScreenProps) {
             key={idx}
             category={item.category ?? ""}
             title={item.title}
-            description={item.header ?? ""}
+            description={(item.header || item.mainText) ?? ""}
             imagePath={item.image}
             slug={item.slug}
             locale={locale}

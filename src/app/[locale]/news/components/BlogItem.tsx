@@ -44,10 +44,16 @@ export default function BlogItem({
           >
             {category}
           </span>
-          <h2 className="text-black line-clamp-2  mb-4" style={theme.font.titleMedium}>
+          <h2
+            className="text-black line-clamp-2  mb-4"
+            style={theme.font.titleMedium}
+          >
             {title}
           </h2>
-          <p className="text-black mb-6" style={theme.font.paragraph}>
+          <p
+            className="text-black mb-6 line-clamp-3"
+            style={theme.font.paragraph}
+          >
             {description}
           </p>
         </div>

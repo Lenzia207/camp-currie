@@ -19,7 +19,7 @@ export interface Animal {
 
 export interface Breed {
   name: string;
-  description: string;
+  description?: string;
   image: string;
   attributes: Attributes;
   shop: ShopAnimalBreed;

@@ -31,7 +31,7 @@ export default function BreedsOverlayPage({
             variant="image"
             image={card.image}
             title={card.name}
-            description={card.description}
+            // description={card.description}
             titleSize="small"
           />
         ))}

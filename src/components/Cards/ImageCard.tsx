@@ -30,19 +30,19 @@ export function ImageCard({
         width={400}
         className="block object-cover rounded-t-2xl"
       />
-      <div className="p-10 flex flex-col h-full text-center ">
+      <div className=" flex flex-col h-full text-center ">
         <h2 className="pb-8 pt-7 text-black" style={titleStyle}>
           {title}
         </h2>
 
-        {description != null ? (
+        {description && (
           <div
-            className="flex flex-col items-center mt-2 text-black"
+            className="flex flex-col items-center mx-5 mt-2 mb-10 text-black"
             style={theme.font.paragraphLight}
           >
             {description}
           </div>
-        ) : null}
+        )}
       </div>
     </div>
   );

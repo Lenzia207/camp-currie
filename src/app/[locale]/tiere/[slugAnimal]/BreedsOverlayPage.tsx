@@ -1,5 +1,4 @@
 import { theme } from "@/config/theme";
-import Link from "next/link";
 import { Breed } from "../types/animals-types";
 import AppCard from "@/components/Cards/AppCards";
 
@@ -24,18 +23,17 @@ export default function BreedsOverlayPage({
       </div>
 
       {/* Grid Layout */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-3 justify-items-center gap-6">
         {cards.map((card, index) => (
-          <Link href={slugBreedDetail + card.slug} key={index}>
-            <AppCard
-              key={index}
-              variant="image"
-              image={card.image}
-              title={card.name}
-              description={card.description}
-              titleSize="small"
-            />
-          </Link>
+          <AppCard
+            key={index}
+            href={slugBreedDetail + card.slug}
+            variant="image"
+            image={card.image}
+            title={card.name}
+            description={card.description}
+            titleSize="small"
+          />
         ))}
       </div>
     </div>

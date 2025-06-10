@@ -1,5 +1,4 @@
 import AppCard from "@/components/Cards/AppCards";
-import Link from "next/link";
 import { AnimalsPageData } from "../types/animals-types";
 
 interface AnimalListSectionProps {
@@ -12,7 +11,7 @@ export default function AnimalListSection({
   locale,
 }: AnimalListSectionProps) {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 md:grid-cols-3 lg:grid-cols-4 justify-items-center py-20">
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 ">
       {data.animalsSection.animals.map((animal, id) => {
         const breedList = (
           <div className="flex flex-col items-center gap-2">
@@ -25,14 +24,14 @@ export default function AnimalListSection({
         );
 
         return (
-          <Link href={`/${locale}/tiere/${animal.animalNameSlug}`} key={id}>
-            <AppCard
-              variant="image"
-              image={animal.image}
-              title={animal.name}
-              description={breedList}
-            />
-          </Link>
+          <AppCard
+            variant="image"
+            href={`/${locale}/tiere/${animal.animalNameSlug}`}
+            key={id}
+            image={animal.image}
+            title={animal.name}
+            description={breedList}
+          />
         );
       })}
     </div>

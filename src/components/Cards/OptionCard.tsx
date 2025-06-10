@@ -3,7 +3,7 @@ import { theme } from "@/config/theme";
 interface OptionCardProps {
   title: string;
   description: string;
-  bulletList?: string[];
+  bulletList: React.ReactNode[];
 }
 
 export function OptionCard({

@@ -21,26 +21,25 @@
                   "Hochwertige Eier"
                 ]
               },
-              "shop":{
-                "orderTitle":"Bestellungen",
-                "orderDescription":"Bestelle jetzt Deine Ayam Cemani Küken oder Eier.",
+              "shop": {
+                "orderTitle": "Bestellungen",
+                "orderDescription": "Bestelle jetzt Deine Ayam Cemani Küken oder Eier.",
                 "products": [
                   {
                     "name": "Bruteier",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
-                  
                   },
                   {
                     "name": "Küken",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Anfrage"
                   },
                   {
                     "name": "Hennen",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
                   }
@@ -59,26 +58,25 @@
                   "Robust und anpassungsfähig"
                 ]
               },
-               "shop":{
-                "orderTitle":"Bestellungen",
-                "orderDescription":"Bestelle jetzt Deine Bayrische-Landzwerge Küken oder Eier.",
+              "shop": {
+                "orderTitle": "Bestellungen",
+                "orderDescription": "Bestelle jetzt Deine Bayrische-Landzwerge Küken oder Eier.",
                 "products": [
                   {
                     "name": "Bruteier",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
-                  
                   },
                   {
                     "name": "Küken",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Anfrage"
                   },
                   {
                     "name": "Hennen",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
                   }
@@ -97,26 +95,25 @@
                   "Anpassungsfähig an verschiedene Klimazonen"
                 ]
               },
-               "shop":{
-                "orderTitle":"Bestellungen",
-                "orderDescription":"Bestelle jetzt Deine Gà H'Mông Küken oder Eier.",
+              "shop": {
+                "orderTitle": "Bestellungen",
+                "orderDescription": "Bestelle jetzt Deine Gà H'Mông Küken oder Eier.",
                 "products": [
                   {
                     "name": "Bruteier",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
-                  
                   },
                   {
                     "name": "Küken",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Anfrage"
                   },
                   {
                     "name": "Hennen",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
                   }
@@ -135,26 +132,25 @@
                   "Robust und gesund"
                 ]
               },
-               "shop":{
-                "orderTitle":"Bestellungen",
-                "orderDescription":"Bestelle jetzt Deine Meierij's Hoen Küken oder Eier.",
+              "shop": {
+                "orderTitle": "Bestellungen",
+                "orderDescription": "Bestelle jetzt Deine Meierij's Hoen Küken oder Eier.",
                 "products": [
                   {
                     "name": "Bruteier",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
-                  
                   },
                   {
                     "name": "Küken",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Anfrage"
                   },
                   {
                     "name": "Hennen",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
                   }
@@ -173,26 +169,25 @@
                   "Anpassungsfähig an verschiedene Klimazonen"
                 ]
               },
-               "shop":{
-                "orderTitle":"Bestellungen",
-                "orderDescription":"Bestelle jetzt Deine Sizilianische Kronenkämme Küken oder Eier.",
+              "shop": {
+                "orderTitle": "Bestellungen",
+                "orderDescription": "Bestelle jetzt Deine Sizilianische Kronenkämme Küken oder Eier.",
                 "products": [
                   {
                     "name": "Bruteier",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
-                  
                   },
                   {
                     "name": "Küken",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Anfrage"
                   },
                   {
                     "name": "Hennen",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
                   }
@@ -211,26 +206,25 @@
                   "Gute Anpassungsfähigkeit"
                 ]
               },
-               "shop":{
-                "orderTitle":"Bestellungen",
-                "orderDescription":"Bestelle jetzt Deine Perlhühner Küken oder Eier.",
+              "shop": {
+                "orderTitle": "Bestellungen",
+                "orderDescription": "Bestelle jetzt Deine Perlhühner Küken oder Eier.",
                 "products": [
                   {
                     "name": "Bruteier",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
-                  
                   },
                   {
                     "name": "Küken",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Anfrage"
                   },
                   {
                     "name": "Hennen",
-                    "price": 5.00,
+                    "price": 5.0,
                     "image": "https://picsum.photos/seed/picsum/1080/720",
                     "orderType": "Auf Bestellung"
                   }
@@ -243,30 +237,242 @@
           "name": "Pute",
           "description": "Unsere Puten sind nicht nur für ihr Fleisch bekannt, sondern auch für ihre freundliche Art. Sie leben in einer großen Herde und genießen viel Platz zum Herumlaufen.",
           "image": "https://picsum.photos/seed/picsum/1080/720",
-          "breeds": []
+          "breeds": [
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Gröllwitzer Pute",
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": [],
+                "shop": {
+                  "orderTitle": "Bestellungen",
+                  "orderDescription": "Bestelle jetzt Deine____.",
+                  "products": [
+                    {
+                      "name": "",
+                      "price": 0,
+                      "image": "https://picsum.photos/seed/picsum/1080/720",
+                      "orderType": "Auf Bestellung"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Amerikanische / Kanadische Wildputen",
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": ["", "", ""],
+                "shop": {
+                  "orderTitle": "Bestellungen",
+                  "orderDescription": "Bestelle jetzt Deine____.",
+                  "products": [
+                    {
+                      "name": "",
+                      "price": 0,
+                      "image": "https://picsum.photos/seed/picsum/1080/720",
+                      "orderType": "Auf Bestellung"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
         },
         {
           "name": "Gänse",
           "description": "Unsere Gänse sind nicht nur für ihre Eier bekannt, sondern auch für ihre sanfte Art. Sie grasen auf unseren Weiden und tragen zur Pflege der Landschaft bei.",
           "image": "https://picsum.photos/seed/picsum/1080/720",
-          "breeds": []
+          "breeds": [
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Afrikanische Höckergänse",
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": ["", "", ""],
+                "shop": {
+                  "orderTitle": "Bestellungen",
+                  "orderDescription": "Bestelle jetzt Deine____.",
+                  "products": [
+                    {
+                      "name": "",
+                      "price": 0,
+                      "image": "https://picsum.photos/seed/picsum/1080/720",
+                      "orderType": "Auf Bestellung"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
         },
         {
           "name": "Schafe",
           "description": "Unsere Schafe sind nicht nur für ihre Wolle bekannt, sondern auch für ihre sanfte Art. Sie grasen auf unseren Weiden und tragen zur Pflege der Landschaft bei.",
           "image": "https://picsum.photos/seed/picsum/1080/720",
-          "breeds": []
+          "breeds": [
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Nolana x Schwarz Braunes Bergschaf",
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": ["", "", ""],
+                "shop": {
+                  "orderTitle": "Bestellungen",
+                  "orderDescription": "Bestelle jetzt Deine____.",
+                  "products": [
+                    {
+                      "name": "",
+                      "price": 0,
+                      "image": "https://picsum.photos/seed/picsum/1080/720",
+                      "orderType": "Auf Bestellung"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Waldschaf",
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": ["", "", ""],
+                "shop": {
+                  "orderTitle": "Bestellungen",
+                  "orderDescription": "Bestelle jetzt Deine____.",
+                  "products": [
+                    {
+                      "name": "",
+                      "price": 0,
+                      "image": "https://picsum.photos/seed/picsum/1080/720",
+                      "orderType": "Auf Bestellung"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Barbados Blackbelly / Kamerun",
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": ["", "", ""],
+                "shop": {
+                  "orderTitle": "Bestellungen",
+                  "orderDescription": "Bestelle jetzt Deine____.",
+                  "products": [
+                    {
+                      "name": "",
+                      "price": 0,
+                      "image": "https://picsum.photos/seed/picsum/1080/720",
+                      "orderType": "Auf Bestellung"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Alpines Steinschaf",
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": ["", "", ""],
+                "shop": {
+                  "orderTitle": "Bestellungen",
+                  "orderDescription": "Bestelle jetzt Deine____.",
+                  "products": [
+                    {
+                      "name": "",
+                      "price": 0,
+                      "image": "https://picsum.photos/seed/picsum/1080/720",
+                      "orderType": "Auf Bestellung"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Dorper",
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": ["", "", ""],
+                "shop": {
+                  "orderTitle": "Bestellungen",
+                  "orderDescription": "Bestelle jetzt Deine____.",
+                  "products": [
+                    {
+                      "name": "",
+                      "price": 0,
+                      "image": "https://picsum.photos/seed/picsum/1080/720",
+                      "orderType": "Auf Bestellung"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Haarschaf kreuzungen sind unser Ziel",
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": ["", "", ""],
+                "shop": {
+                  "orderTitle": "Bestellungen",
+                  "orderDescription": "Bestelle jetzt Deine____.",
+                  "products": [
+                    {
+                      "name": "",
+                      "price": 0,
+                      "image": "https://picsum.photos/seed/picsum/1080/720",
+                      "orderType": "Auf Bestellung"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
         },
 
         {
           "name": "Kühe",
           "description": "Unsere Kühe liefern nicht nur Milch, sondern sind auch ein wichtiger Teil unseres Hoflebens.",
           "image": "https://picsum.photos/seed/picsum/1080/720",
-          "breeds": []
+          "breeds": [ {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Hinterwälder – Galloway Kreuzung",
+              "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
+              "attributes": {
+                "title": "Besonderheiten",
+                "list": ["", "", ""],
+                "shop": {
+                  "orderTitle": "Bestellungen",
+                  "orderDescription": "Bestelle jetzt Deine____.",
+                  "products": [
+                    {
+                      "name": "",
+                      "price": 0,
+                      "image": "https://picsum.photos/seed/picsum/1080/720",
+                      "orderType": "Auf Bestellung"
+                    }
+                  ]
+                }
+              }
+            }]
         }
       ]
     },
-    "gallerySection":{
+    "gallerySection": {
       "title": "Bildergalerie",
       "imageAnimals": [
         {
@@ -293,11 +499,11 @@
     },
     "sponsorSection": {
       "title": "Werde Pate",
-      "description": "Wenn Du eine Patenschaft für eines unserer Tiere übernehmen willst, kannst Du Dich gerne bei uns melden.",
-      "image":"https://picsum.photos/1080/720",
+      "description": "Eine Patenschaft ermöglicht zusätzliche Fürsorge und trägt nachhaltig dazu bei, die Bedingungen für unsere Tiere weiter zu verbessern und ihr Wohl zu sichern.\n\n\u2022\u2001Kleine Tiere: 0,15€ / Tag = 55€ / Jahr\nHühner, Hasen\n\u2022\u2001Mittlere Tiere: 0,30€ / Tag = 110€ / Jahr\nSchafe, Ziegen, Nandus, Katzen\n\u2022\u2001Große Tiere: 0,60€ / Tag = 220€ / Jahr\nKühe, Pferde",
+      "image": "https://picsum.photos/1080/720",
       "href": "https://www.example.com/sponsors",
-      "callToActionText": "Falls Du selbst Tiere halten willst und Dich an unserem Projekt beteiligen willst, dann melde dich hier:",
-      "buttonCallToAction": "Mehr erfahren"
+      "callToActionText": "Eine Patenschaft läuft zunächst über ein Jahr und kann anschließend verlängert werden. Jede Patenschaft ist genau einem Tier zugeordnet und wird klar zugewiesen – so weißt du jederzeit, für welches Tier du Verantwortung übernimmst. Wir veröffentlichen alle Patenschaften sowohl auf unserer Website als auch direkt auf dem Hof. Nach einer kurzen Einführung kannst du dein Patentier eigenständig besuchen und erhältst von uns regelmäßig Updates zu seiner Entwicklung und seinem Gesundheitszustand.",
+      "buttonCallToAction": "Ich möchte Pate werden"
     }
   }
 }

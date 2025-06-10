@@ -8,7 +8,7 @@ type Options = {
 };
 
 // Hauptfunktion: minimal verschachtelt, early returns
-export function processText(
+export function processLinksInText(
   text: string,
   options: Options = {}
 ): React.ReactNode | React.ReactNode[] {

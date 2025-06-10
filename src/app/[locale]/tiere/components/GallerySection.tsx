@@ -8,7 +8,7 @@ interface GallerySectionProps {
 
 export default function GallerySection({ data }: GallerySectionProps) {
   return (
-    <>
+    <div>
       <div className="flex justify-center">
         <TitleHeader title={data.gallerySection.title} />
       </div>
@@ -22,6 +22,6 @@ export default function GallerySection({ data }: GallerySectionProps) {
           }))}
         />
       </div>
-    </>
+    </div>
   );
 }

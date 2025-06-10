@@ -9,7 +9,7 @@ import { ContactCard, ContactPageData } from "./types/types";
 import FAQSection from "../home/components/FaqSection";
 import VisitUsSection from "./components/VisitUsSection";
 import React from "react";
-import { processText } from "@/app/utils/processText/text-utils";
+import { processLinksInText } from "@/app/utils/processText/process-links-in-text";
 
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/google-maps" title="google maps Icons">Google maps Icons erstellt von Freepik - Flaticon</a>
 
@@ -47,7 +47,7 @@ export default function KontaktScreen({ data }: KontaktScreenProps) {
       <div className="flex flex-col px-20 mb-10">
         <TitleHeader title={data.locationTitle} fontSize={"medium"} />
         <div className="whitespace-pre-line" style={theme.font.paragraph}>
-          {processText(data.locationDescription, {
+          {processLinksInText(data.locationDescription, {
             manualLink: {
               searchText: "Ottenschlag 16, 4372 Sankt Georgen am Walde",
               href: "https://www.google.com/maps/place/Ottenschlag+16,+4372+Ottenschlag/@48.3924642,14.8856346,17z",

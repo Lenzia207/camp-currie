@@ -34,7 +34,7 @@ type OptionProps = {
   variant: "optionInfo";
   title: string;
   description: string;
-  bulletList?: string[];
+  bulletList: React.ReactNode[];
 };
 
 type ShopProps = {

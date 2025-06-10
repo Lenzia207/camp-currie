@@ -11,24 +11,23 @@ interface SponsorSectionProps {
 
 export default function SponsorSection({ data }: SponsorSectionProps) {
   return (
-    <div className="pt-20">
+    <div className="pt-20 bg-white">
       <div className="relative flex justify-between px-20">
         <div className="flex flex-col max-w-[45%] z-10 mb-10">
           <TitleHeader title={data.sponsorSection.title} fontSize="medium" />
-          <p style={theme.font.paragraphLight}>
+          <p className="whitespace-pre-line" style={theme.font.paragraphLight}>
             {data.sponsorSection.description}
           </p>
         </div>
 
-        <div className="absolute right-0 w-[45%]">
+        <div className="absolute right-7 top-10 w-[50%]">
           <BlobImage src={"https://picsum.photos/1080/720"} alt="" />
         </div>
+        <div className="absolute left-1/3 bottom-1/3 pl-20 pt-10">
+          <CurvedArrow />
+        </div>
       </div>
-      <div className="flex justify-center pl-20 pt-10">
-            <CurvedArrow />
-
-      </div>
-      <div className="bg-white px-10 pt-10">
+      <div className="bg-white px-20">
         <p style={theme.font.paragraphLight}>
           {data.sponsorSection.callToActionText}
         </p>

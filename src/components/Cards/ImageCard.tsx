@@ -17,10 +17,12 @@ export function ImageCard({
   description,
 }: ImageCardProps) {
   const titleStyle =
-    titleSize === "small" ? theme.font.titleMediumSmall : theme.font.titleMedium;
+    titleSize === "small"
+      ? theme.font.titleMediumSmall
+      : theme.font.titleMedium;
 
   const CardContent = (
-    <div className=" max-w-[400px] bg-white rounded-2xl shadow-md hover:shadow-2xl transition-shadow duration-200">
+    <div className="bg-white rounded-2xl h-full shadow-md overflow-hidden hover:shadow-2xl transition-shadow duration-200">
       <Image
         src={image}
         alt={title}
@@ -28,7 +30,7 @@ export function ImageCard({
         width={400}
         className="block object-cover rounded-t-2xl"
       />
-      <div className="py-5 px-2 text-center max-w-sm ">
+      <div className="p-10 flex flex-col h-full text-center ">
         <h2 className="pb-8 pt-7 text-black" style={titleStyle}>
           {title}
         </h2>
@@ -46,7 +48,7 @@ export function ImageCard({
   );
 
   return href ? (
-    <a href={href} target="_blank" rel="noopener noreferrer">
+    <a href={href} rel="noopener noreferrer">
       {CardContent}
     </a>
   ) : (

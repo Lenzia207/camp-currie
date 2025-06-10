@@ -1,11 +1,11 @@
 import AppCard from "@/components/Cards/AppCards";
 import { theme } from "@/config/theme";
-import { AboutCards } from "../types/home-types";
+import { ValueCard } from "../../ueber-uns/types/types";
 
 interface AboutSectionProps {
   title: string;
   description: string;
-  cards?: AboutCards[];
+  cards?: ValueCard[];
   locale?: string;
 }
 

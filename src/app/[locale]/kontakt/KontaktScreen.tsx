@@ -12,6 +12,9 @@ import React from "react";
 import { processLinksInText } from "@/app/utils/processText/process-links-in-text";
 
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/google-maps" title="google maps Icons">Google maps Icons erstellt von Freepik - Flaticon</a>
+// TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/kopieren" title="kopieren Icons">Kopieren Icons erstellt von Pixel perfect - Flaticon</a>
+
+// TODO Add copy function for Card
 
 // Avoid hydration error by using dynamic import
 const StreetMapNoSSR = dynamic(
@@ -39,6 +42,7 @@ export default function KontaktScreen({ data }: KontaktScreenProps) {
             iconColor="text-white"
             withIconBackground
             href={card.href}
+            action={card.action}
             titleHover={card.titleHover}
             iconHover={card.iconHover}
           />

@@ -2,5 +2,6 @@ import { makeTextHref } from "./make-text-href";
 import { getIconByName } from "./get-icon-by-name";
 import { generateLocaleParams } from "./generate-locale-params";
 import { findLinksAndMakeHref } from "./find-links-and-make-href";
+import { copyToClipboard } from "./copy-to-clipboard";
 
-export { generateLocaleParams, getIconByName, findLinksAndMakeHref, makeTextHref };
+export { generateLocaleParams, getIconByName, findLinksAndMakeHref, makeTextHref, copyToClipboard };

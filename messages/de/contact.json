@@ -9,21 +9,26 @@
       {
         "icon": "MapPin",
         "title": "Standort",
-        "titleHover": "Öffne in Google Maps",
+        "titleHover": "Öffnen in Google Maps",
         "iconHover": "/icons/google-maps-icon.png",
         "description": "Ottenschlag 16,\nSankt Georgen am Walde\n4372, Oberösterreich",
+        "action": null,
         "href": "https://www.google.com/maps/place/Ottenschlag+16,+4372+Ottenschlag/@48.3924642,14.8856346,17z/data=!3m1!4b1!4m6!3m5!1s0x47725581bceeb607:0x3271217e878a7658!8m2!3d48.3924607!4d14.8882095!16s%2Fg%2F11c5dm1xc3?entry=ttu&g_ep=EgoyMDI1MDUxMS4wIKXMDSoASAFQAw%3D%3D"
       },
       {
         "icon": "Phone",
         "title": "Telefon",
         "description": "+43 676 621 64 86\n+43 7954 27622",
-        "href": null
+        "href": null,
+        "action": null
       },
       {
         "icon": "User",
         "title": "Betreiber",
-        "description": "Claus Wiesinger\nBetriebsnummer 2363399\nClaus.W@gmx.net",
+        "description": "Claus Wiesinger\nBetriebsnummer 2363399\nclaus.w@gmx.net",
+        "iconHover": "/icons/copy-icon.png",
+        "titleHover": "Email Kopieren",
+        "action": "claus.w@gmx.net",
         "href": null
       }
     ],

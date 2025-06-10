@@ -22,6 +22,7 @@ export interface ContactCard {
   title: string;
   description: string;
   href?: string | null;
+  action?: string | null;
   titleHover?: string;
   iconHover?: string;
 }

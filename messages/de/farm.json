@@ -60,12 +60,16 @@
             {
               "image": "https://picsum.photos/1080/720?grayscale",
               "description": "Balkon"
+            },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "description": "Senkgrupe beim Wohnhaus"
             }
           ]
         },
         {
           "title": "Ausstattung Altes Wohnhaus",
-          "description": "/",
+          "description": "Das ältere Wohnhaus (7,9 × 20,5 m) verfügt laut Plan über zwei Vollgeschosse und ein ausbaufähiges Dachgeschoss. Im Erdgeschoss finden sich eine 43 m²-Stube, ein 8 m²-Vorraum mit Treppe, eine 20 m²-Küche, ein 10 m²-Bad/WC, ein 7,8 m²-Heizraum und ein 33 m²-Hackschnitzellager; im Obergeschoss drei Zimmer (28, 20, 40 m²), Vorraum, Abstellraum und weiteres Bad/WC. Abgerundet wird das Angebot durch einen Erdkeller.",
           "areaImages": [
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
@@ -95,12 +99,39 @@
           "areaImages": [
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Maschinenhalle"
+              "description": "Bergeraum mit 118m² inkl. Seilwinde"
             },
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Bergeraum mit 118m² inkl. Seilwinde"
+              "description": "Senkgrupe beim Wirtschaftstrakt"
             },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "description": "Umzäunte Koppeln"
+            },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "description": "Reitplatz"
+            },
+
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "description": "Pferdeunterstand"
+            },
+                {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "description": "Geräteschuppen"
+            },
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "description": "Autostellplätzen"
+            }
+          ]
+        },
+        {
+          "title": "Mitteltrakt",
+          "description": "Bei dem Mitteltrakt, oder auch Wirtschaftsbereich wurde 2023 das Dach saniert, er besteht aus dem unteren Bereich, den Ställen, sowie dem Heulager mit einer gesammtfläche von ca 210m² (EG) + 230m² im OG",
+          "areaImages": [
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "description": "Heulager (230 m²)"
@@ -112,67 +143,12 @@
           ]
         },
         {
-          "title": "Geräteschuppen",
-          "description": "-",
-          "areaImages": [
-            {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Geräteschuppen"
-            }
-          ]
-        },
-        {
-          "title": "Mitteltrakt",
-          "description": "Bei dem Mitteltrakt, oder auch Wirtschaftsbereich wurde 2023 das Dach saniert, er besteht aus dem unteren Bereich, den Ställen, sowie dem Heulager mit einer gesammtfläche von ca 210m² (EG) + 230m² im OG",
-          "areaImages": ""
-        },
-        {
           "title": "Stall Kühe",
           "description": "Für unsere Kühe haben wir neben den Paddocks ein Winterquartier eingerichtet, mit Auslauf und selbst gebauter Heuraufe.",
           "areaImages": [
-             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "/"
-            }
-          ]
-        },
-
-        {
-          "title": "Pferdehaltung",
-          "description": "-",
-          "areaImages": [
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Reitplatz"
-            },
-
-            {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Pferdeunterstand"
-            }
-          ]
-        },
-        {
-          "title": "Umzäunte Koppeln",
-          "description": "Fertig umzäunte Koppeln",
-          "areaImages": [
-            {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Zäune"
-            }
-          ]
-        },
-        {
-          "title": "Senkgruben",
-          "description": "Zwei Senkgruben, jeweils für Wirtschaftstrakt und Wohnhaus",
-          "areaImages": [
-            {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Senkgrupe beim Wirtschaftstrakt"
-            },
-            {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Senkgrupe beim Wohnhaus"
+              "description": "Für unsere Kühe haben wir neben den Paddocks ein Winterquartier eingerichtet, mit Auslauf und selbst gebauter Heuraufe."
             }
           ]
         }

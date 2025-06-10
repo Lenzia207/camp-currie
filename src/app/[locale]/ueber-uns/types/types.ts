@@ -15,6 +15,7 @@ export interface ValueSectionData {
 }
 
 export interface ValueCard {
+  icon: string;
   title: string;
   description: string;
 }

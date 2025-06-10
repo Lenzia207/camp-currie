@@ -7,6 +7,7 @@ import { OptionCard } from "./OptionCard";
 type IconProps = {
   variant: "icon";
   href?: string | null;
+  action?: string | null;
   title: string;
   description: string;
   iconName: string;

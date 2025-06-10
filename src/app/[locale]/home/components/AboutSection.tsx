@@ -6,15 +6,17 @@ interface AboutSectionProps {
   title: string;
   description: string;
   cards?: AboutCards[];
+  locale?: string;
 }
 
 export default function AboutSection({
   title,
   description,
   cards = [],
+  locale,
 }: AboutSectionProps) {
   return (
-    <header className="bg-primary text-center p-16 space-y-16">
+    <header className="flex flex-col bg-primary text-center p-16 space-y-16">
       {title && (
         <h1
           className="font-anton text-7xl text-white"
@@ -29,8 +31,8 @@ export default function AboutSection({
         </p>
       )}
 
-      {cards.length > 0 && (
-        <div className="flex flex-row gap-10 justify-center items-stretch flex-wrap">
+      {cards.length > 0 && locale && (
+        <div className="flex gap-10 justify-center items-stretch flex-wrap">
           {cards.map((card, id) => (
             <AppCard
               key={id}
@@ -39,6 +41,7 @@ export default function AboutSection({
               description={card.description}
               iconName={card.icon}
               iconColor="text-yellow"
+              href={`/${locale}/ueber-uns`}
             />
           ))}
         </div>

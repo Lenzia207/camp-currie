@@ -1,30 +1,11 @@
 {
   "HomePage": {
+    "pageDescription":"Ein Gemeinschaftshof für nachhaltige Landwirtschaft in Oberösterreich. Camp Currie ist mehr als nur ein Bio-Bauernhof - Es ist ein Ort, an dem Menschen zusammenkommen, um gemeinsam Neues zu schaffen. Unser Ziel ist es, einen Vollerwerbsbauernhof gemeinschaftlich zu bewirtschaften und dabei innovative Wege in der Landwirtschaft zu gehen.",
     "landingSection": {
       "headerText": "Camp Currie",
       "headerSubText": "Ein Gemeinschaftshof für nachhaltige Landwirtschaft in Oberösterreich"
     },
-    "aboutSection": {
-      "title": "Über Uns",
-      "description": "Ein Gemeinschaftshof für nachhaltige Landwirtschaft in Oberösterreich. Camp Currie ist mehr als nur ein Bio-Bauernhof - Es ist ein Ort, an dem Menschen zusammenkommen, um gemeinsam Neues zu schaffen. Unser Ziel ist es, einen Vollerwerbsbauernhof gemeinschaftlich zu bewirtschaften und dabei innovative Wege in der Landwirtschaft zu gehen.",
-      "cards": [
-        {
-          "title": "Geschichte",
-          "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
-          "icon": "BookOpenText"
-        },
-        {
-          "title": "Vision",
-          "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. ",
-          "icon": "Sun"
-        },
-        {
-          "title": "Philosophie",
-          "description": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
-          "icon": "Shell"
-        }
-      ]
-    },
+
     "hofSection": {
       "title": "Unser Hof",
       "description": "Mit 26 Hektar wunderschön arrondierter Fläche – darunter 6 Hektar Wald, 14 Hektar Wiesen und 6 Hektar Ackerland – bietet unser Hof eine beeindruckende Vielfalt. Zwei Teiche, ein Sumpfgebiet, Wald, Wiesen und Felder laden dazu ein, die kleinen und großen Wunder der Natur zu entdecken. Unsere Gebäude umfassen ein gemütliches, bewohnbares Auszugshaus und einen größeren Dreiseithof mit Wirtschaftsgebäuden wie Heulager, Ställen und Maschinenhalle. Aktuell haben wir die Stallungen und das Wohnhaus liebevoll saniert – der perfekte Ort für neue Ideen und gemeinsames Leben."
@@ -76,27 +57,27 @@
       "ccPartners": [
         {
           "name": "WWOOF",
-          "image": "",
+          "image": "/logos/partner_logos/wwoof.png",
           "href": "https://www.wwoof.at"
         },
         {
           "name": "Broholmer Zucht",
-          "image": "",
+          "image": "/logos/partner_logos/tierwelt-rauch.avif",
           "href": "https://www.broholmer-zucht.com"
         },
         {
           "name": "Die Donauwirtinnen",
-          "image": "",
+          "image": "/logos/partner_logos/die-donauwirtinnen.jpg",
           "href": "https://www.diedonauwirtinnen.at"
         },
         {
           "name": "Perspektive Landwirtschaft",
-          "image": "",
+          "image": "/logos/partner_logos/perspektive-landwirtschaft.png",
           "href": "https://www.perspektive-landwirtschaft.at"
         },
         {
           "name": "AIA Community",
-          "image": "",
+          "image": "/logos/partner_logos/aia-community.png",
           "href": "https://www.aia.community"
         }
       ]

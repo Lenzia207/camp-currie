@@ -1,11 +1,13 @@
 import { NewsPageData } from "../../news/types/news-types";
+import { AboutPageData } from "../../ueber-uns/types/types";
 
 /**
  * Type declarations for the home page.
  */
 export interface HomePageData {
   landingSection: LandingSection;
-  aboutSection: AboutSectionData;
+  pageDescription: string
+  aboutSection: AboutPageData;
   hofSection: HofSection;
   animalSection: AnimalSection;
   communitySection: CommunitySectionData;
@@ -18,19 +20,6 @@ export interface HomePageData {
 export interface LandingSection {
   headerText: string;
   headerSubText: string;
-}
-
-export interface AboutSectionData {
-  title: string;
-  description: string;
-  cards: AboutCards[];
-}
-
-export interface AboutCards {
-  id: string;
-  title: string;
-  description: string;
-  icon: string;
 }
 
 export interface HofSection {

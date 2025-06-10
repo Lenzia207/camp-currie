@@ -11,8 +11,9 @@ import { cache } from "react";
 export const fetchHomePageData = cache(async function (
   locale: string
 ): Promise<HomePageData> {
-  const [homeData, newsData, faqData ] = await Promise.all([
+  const [homeData, aboutData, newsData, faqData ] = await Promise.all([
     import(`../../../../../messages/${locale}/home.json`),
+    import(`../../../../../messages/${locale}/about.json`),
     import(`../../../../../messages/${locale}/news.json`),
     import(`../../../../../messages/${locale}/faq.json`),
   ]);
@@ -28,6 +29,7 @@ export const fetchHomePageData = cache(async function (
 
   return {
     ...homeData.default.HomePage,
+    aboutSection: aboutData.default.AboutPage,
     newsSection: newsWithSlugs,
     faqSection: faqData.default.FAQ,
   };

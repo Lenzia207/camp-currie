@@ -14,15 +14,15 @@ interface AppBannerProps {
   data: AppCardProps[];
   href?: string;
   type?: string;
+  classNameImage?: string;
 }
 
-export default function AppBanner({ data, href, type }: AppBannerProps) {
+export default function AppBanner({ data, href, type, classNameImage }: AppBannerProps) {
   const renderCards = (prefix: string) => {
     if (type === "image") {
       return data.map((item, index) => (
-
-        <Link key={index} href={item.href ?? ""} className="mt-20">
-          <Image src={item.image} alt={item.name} width={200} height={90} />
+        <Link key={index} href={item.href ?? ""} className={`flex items-center ${classNameImage ?? undefined}`}>
+          <Image src={item.image} alt={item.name} width={200} height={190} />
         </Link>
       ));
     }
@@ -47,7 +47,7 @@ export default function AppBanner({ data, href, type }: AppBannerProps) {
   };
 
   return (
-    <div className="relative overflow-hidden pb-20">
+    <div className="relative overflow-hidden">
       <div className="flex gap-6 animate-scroll">
         {/* First round */}
         {renderCards("first")}

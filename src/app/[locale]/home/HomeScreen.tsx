@@ -16,15 +16,13 @@ interface HomeScreenProps {
 export default async function HomeScreen({ data, locale }: HomeScreenProps) {
   if (!data) return null;
 
-  // console.log(data.ccPartnerSection);
-  
-
   return (
     <div className="mb-40">
       <AboutSection
         title={data?.aboutSection?.title}
-        description={data?.aboutSection?.description}
-        cards={data?.aboutSection?.cards}
+        description={data?.pageDescription}
+        cards={data?.aboutSection?.valueSection}
+        locale={locale}
       />
       <InfoMediaSection data={data?.hofSection} />
       <Divider className="px-20 bg-white" />

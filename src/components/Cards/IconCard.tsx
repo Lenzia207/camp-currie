@@ -34,7 +34,7 @@ export function IconCard({
   const CardContent = (
     <div className="relative group">
       <div
-        className={`min-h-[480px] bg-white rounded-2xl shadow-2xl p-10 text-center max-w-sm min-w-[480px] ${
+        className={`flex-1 min-w-[300px] max-w-[350px] min-h-[480px] h-full bg-white rounded-2xl shadow-2xl p-10 text-center ${
           href ? "duration-300 hover:-translate-y-5 inline-block" : ""
         } `}
       >
@@ -45,7 +45,7 @@ export function IconCard({
           {title}
         </h2>
         <p
-          className="mt-2 text-black whitespace-pre-line"
+          className="mt-2 text-black line-clamp-6 text-justify whitespace-pre-line"
           style={theme.font.paragraph}
         >
           {description}

@@ -16,7 +16,7 @@ export default function CcPartnerSection({
 
   return (
     <SectionWrapper pageTitle={title} bg={"bg-white"}>
-      <AppBanner data={ccPartners} type={"image"} />
+      <AppBanner data={ccPartners} type={"image"}/>
     </SectionWrapper>
   );
 }

@@ -2,6 +2,7 @@ import { getIconByName } from "@/app/utils/utils";
 import AppCards from "@/components/Cards/AppCards";
 import { theme } from "@/config/theme";
 import { ValueCard } from "../types/types";
+import { processLinksInText } from "@/app/utils/processText/process-links-in-text";
 
 interface CardGridSectionProps {
   title: string;
@@ -32,11 +33,11 @@ export default function CardGridSection({
             className="text-black leading-relaxed whitespace-pre-line"
             style={theme.font.paragraph}
           >
-            {description}
+            {processLinksInText(description, { autoDetectUrls: true })}
           </p>
         </div>
         <div
-          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 ${styleWithLessCards}`}
+          className={`grid grid-cols-1 lg:grid-cols-2 gap-10 ${styleWithLessCards}`}
         >
           {cards.map((card: ValueCard, index) => (
             <AppCards

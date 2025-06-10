@@ -15,7 +15,10 @@ export default function AboutScreen({ data }: AboutScreenProps) {
       <HeaderBanner title={data.title} imageUrl={""} />
 
       <div className="px-10">
+        <div className="my-20">
+
         <DescriptionOverview description={data.description} />
+        </div>
 
         <InfoSection
           descriptionType="paragraph"

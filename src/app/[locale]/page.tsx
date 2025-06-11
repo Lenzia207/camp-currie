@@ -14,12 +14,7 @@ const Home = async (props: LocaleParams) => {
   return (
     <PageWrapper
       locale={locale}
-      landingSection={
-        <LandingSection
-          title={data.landingSection.headerText}
-          subTitle={data.landingSection.headerSubText}
-        />
-      }
+      landingSection={<LandingSection {...data.landingSection} />}
       pageContent={<HomeScreen data={data} locale={locale} />}
     />
   );

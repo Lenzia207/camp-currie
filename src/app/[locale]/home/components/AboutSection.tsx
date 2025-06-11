@@ -5,14 +5,14 @@ import { ValueCard } from "../../ueber-uns/types/types";
 interface AboutSectionProps {
   title: string;
   description: string;
-  cards?: ValueCard[];
+  valueSection?: ValueCard[];
   locale?: string;
 }
 
 export default function AboutSection({
   title,
   description,
-  cards = [],
+  valueSection = [],
   locale,
 }: AboutSectionProps) {
   return (
@@ -31,9 +31,9 @@ export default function AboutSection({
         </p>
       )}
 
-      {cards.length > 0 && locale && (
+      {valueSection.length > 0 && locale && (
         <div className="flex gap-10 justify-center items-stretch flex-wrap">
-          {cards.map((card, id) => (
+          {valueSection.map((card, id) => (
             <AppCard
               key={id}
               variant="icon"

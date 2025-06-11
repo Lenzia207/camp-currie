@@ -7,8 +7,10 @@ import { withStaticGeneration } from "@/config/static-config";
 const AboutPage = async (props: LocaleParams) => {
   const { locale } = await props.params;
   const data = await fetchAboutPageData(locale);
-  
-  return <PageWrapper locale={locale} pageContent={<AboutScreen data={data} />} />;
-}
 
-export default withStaticGeneration(AboutPage) ;
+  return (
+    <PageWrapper locale={locale} pageContent={<AboutScreen data={data} />} />
+  );
+};
+
+export default withStaticGeneration(AboutPage);

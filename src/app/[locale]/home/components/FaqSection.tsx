@@ -11,7 +11,7 @@ interface FAQSectionProps {
 
 export default function FAQSection({ title, questions }: FAQSectionProps) {
   return (
-    <SectionWrapper pageTitle={title}>
+    <SectionWrapper title={title}>
       <div className="max-w-4xl mx-auto">
       {questions?.map((item: FAQItem, index) => (
           <div key={index} className="mb-8">

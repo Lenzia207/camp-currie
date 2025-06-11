@@ -6,7 +6,7 @@ import { AboutPageData } from "../../ueber-uns/types/types";
  */
 export interface HomePageData {
   landingSection: LandingSection;
-  pageDescription: string
+  pageDescription: string;
   aboutSection: AboutPageData;
   hofSection: HofSection;
   animalSection: AnimalSection;
@@ -18,19 +18,22 @@ export interface HomePageData {
 }
 
 export interface LandingSection {
-  headerText: string;
-  headerSubText: string;
+  title: string;
+  subTitle: string;
 }
 
 export interface HofSection {
   title: string;
   description: string;
+  btnText: string;
   // video: string;
 }
 
 export interface AnimalSection {
   title: string;
   description: string;
+  btnText: string;
+
   // video: string;
 }
 export interface CommunitySectionData {

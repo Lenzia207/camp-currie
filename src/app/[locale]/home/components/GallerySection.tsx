@@ -13,7 +13,7 @@ export default function ImageGallerySection({ title, categories }: GallerySectio
   const [filteredCategories, setFilteredCategories] = useState<ImageGalleryCategory[]>(categories);
 
   return (
-    <SectionWrapper pageTitle={title}>
+    <SectionWrapper title={title}>
       <CategoryFilter
         items={categories}
         getCategory={(cat) => cat.categoryName}

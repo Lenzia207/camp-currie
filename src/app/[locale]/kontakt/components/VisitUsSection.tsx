@@ -15,7 +15,7 @@ export default function VisitUsSection({
   if (!socialMedia) return null;
 
   return (
-    <SectionWrapper pageTitle={title} bg={"bg-white"}>
+    <SectionWrapper title={title} bg={"bg-white"}>
       <div className="flex flex-wrap justify-between mt-20 px-20">
         {/* Left */}
         <div className="grid grid-cols-2 justify-items-center gap-x-8">

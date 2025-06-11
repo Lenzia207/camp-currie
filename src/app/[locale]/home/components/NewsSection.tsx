@@ -1,18 +1,24 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import NewsItem from "./ui/NewsItem";
 import { NewsBlogs } from "../../news/types/news-types";
 import { formatDate } from "../../news/utils/date-formatter";
 import AppButton from "@/components/ui/Buttons/AppButton";
+import Link from "next/link";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination } from "swiper/modules";
+import { Autoplay, Navigation, Pagination } from "swiper/modules";
+import SwiperCore from "swiper";
+
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import "./NewsSection.css";
-import Link from "next/link";
 
+import { useState } from "react";
+import { NavigationOptions } from "swiper/types";
+import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 interface NewsSectionProps {
   title: string;
   subTitle: string;
@@ -26,33 +32,85 @@ export default function NewsSection({
   blogs,
   locale,
 }: NewsSectionProps) {
+  const prevRef = useRef<HTMLButtonElement>(null);
+  const nextRef = useRef<HTMLButtonElement>(null);
+  const [swiper, setSwiper] = useState<SwiperCore>();
+
+  useEffect(() => {
+    if (swiper && prevRef.current && nextRef.current) {
+      const nav = swiper.params.navigation as NavigationOptions;
+
+      nav.prevEl = prevRef.current;
+      nav.nextEl = nextRef.current;
+      swiper.navigation.init();
+      swiper.navigation.update();
+    }
+  }, [swiper, prevRef.current, nextRef.current]);
+
   return (
-    <div>
-      <div className="py-20 px-4 lg:px-20">
-        <div className="max-w-7xl mx-auto">
-          <TitleHeader title={title} subTitle={subTitle} centred />
-          <div className="flex  gap-10">
+    <SectionWrapper title={title} subTitle={subTitle}>
+      <div className="max-w-7xl mx-auto">
+        <div className="flex gap-5 items-center">
+          {/* The AppButton to create navigation outside the slides for the previous Slide */}
+          <AppButton
+            ref={prevRef}
+            variant="navigation"
+            iconName="CircleArrowLeft"
+            className="opacity-50"
+          />
+
+          <Swiper
+            slidesPerView={4}
+            spaceBetween={20}
+            loop
+            autoplay={{
+              delay: 3000,
+              disableOnInteraction: false,
+            }}
+            pagination={{
+              clickable: true,
+            }}
+            navigation={{
+              prevEl: prevRef.current,
+              nextEl: nextRef.current,
+            }}
+            onSwiper={setSwiper}
+            modules={[Autoplay, Navigation, Pagination]}
+            className="flex-1"
+          >
             {blogs?.map((blog: NewsBlogs, idx) => (
-              <NewsItem
-                key={idx}
-                image={blog.image}
-                date={formatDate(blog.date, locale)}
-                title={blog.title}
-                href={`/${locale}/news/${blog.slug}`}
-              />
+              <SwiperSlide key={idx}>
+                <div className="mb-14">
+                  <NewsItem
+                    image={blog.image}
+                    date={formatDate(blog.date, locale)}
+                    title={blog.title}
+                    href={`/${locale}/news/${blog.slug}`}
+                  />
+                </div>
+              </SwiperSlide>
             ))}
-          </div>
-          <div className="flex justify-center py-20">
-            <Link href={`/${locale}/mitmachen`}>
+          </Swiper>
+
+          {/* The AppButton to create navigation outside the slides for next Slides*/}
+          <AppButton
+            ref={nextRef}
+            variant="navigation"
+            iconName="CircleArrowRight"
+            className="opacity-50"
+          />
+        </div>
+
+        <div className="mt-10">
+          <Link href={`/${locale}/mitmachen`}>
             <AppButton
               variant={"general"}
               text={"Mehr Anzeigen"}
               font={"titleSmall"}
-              />
-              </Link>
-          </div>
+            />
+          </Link>
         </div>
       </div>
-    </div>
+    </SectionWrapper>
   );
 }

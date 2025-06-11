@@ -7,7 +7,7 @@ interface HofArealSectionProps {
 export default function HofArealSection({ pageTitle }: HofArealSectionProps) {
   return (
     <div>
-      <SectionWrapper pageTitle={pageTitle}>
+      <SectionWrapper title={pageTitle}>
         <div>
             
         </div>

@@ -17,21 +17,20 @@ export default async function HomeScreen({ data, locale }: HomeScreenProps) {
   if (!data) return null;
 
   return (
-    <div className="mb-40">
+    <>
       <AboutSection
-        title={data?.aboutSection?.title}
-        description={data?.pageDescription}
-        cards={data?.aboutSection?.valueSection}
+        {...data?.aboutSection}
+        description={data.pageDescription}
         locale={locale}
       />
       <InfoMediaSection
-        data={data?.hofSection}
-        hrefButton={`/${locale}/haus-und-hof`}
+        {...data?.hofSection}
+        btnHref={`/${locale}/haus-und-hof`}
       />
       <Divider className="px-20 bg-white" />
       <InfoMediaSection
-        data={data?.animalSection}
-        hrefButton={`/${locale}/tiere`}
+        {...data?.animalSection}
+        btnHref={`/${locale}/tiere`}
         reversed
       />
       <CommunitySection {...data.communitySection} locale={locale} />
@@ -39,6 +38,5 @@ export default async function HomeScreen({ data, locale }: HomeScreenProps) {
       <NewsSection {...data.newsSection} locale={locale} />
       <CcPartnerSection {...data.ccPartnerSection} />
       <FAQSection {...data.faqSection} />
-    </div>
-  );
-}
+    </>
+  );}

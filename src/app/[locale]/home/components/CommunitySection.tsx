@@ -21,14 +21,16 @@ export default function CommunitySection({
   locale,
 }: CommunitySectionProps) {
   return (
-    <header className="bg-background text-center p-16 space-y-16">
-      <h1 className="text-black" style={theme.font.titleLarge}>
-        {title}
-      </h1>
+    <header className="flex flex-col bg-background text-center p-16 space-y-16">
+      <header>
+        <h1 className="text-black" style={theme.font.titleLarge}>
+          {title}
+        </h1>
 
-      <span className="mt-10 text-black" style={theme.font.titleLargeAnnie}>
-        {subTitle}
-      </span>
+        <span className=" text-black" style={theme.font.titleLargeAnnie}>
+          {subTitle}
+        </span>
+      </header>
 
       <div className="flex flex-row gap-10 px-20">
         <p
@@ -49,10 +51,10 @@ export default function CommunitySection({
       >
         {callToActionText}
       </p>
+
       <Link href={`/${locale}/mitmachen`}>
         <AppButton
           variant="general"
-          href={`/${locale}/mitmachen`}
           text={callToActionButton}
           font="titleSmall"
         />

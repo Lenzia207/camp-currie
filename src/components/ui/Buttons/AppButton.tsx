@@ -1,6 +1,7 @@
-import { ReactNode } from "react";
-import GeneralButton from "./GeneralButton";
-import TagButton from "./TagButton";
+import { ReactNode, Ref } from "react";
+import GeneralButton from "./components/GeneralButton";
+import TagButton from "./components/TagButton";
+import NavigationButton from "./components/NavigationButton";
 
 type TagButtonProps = {
   variant: "tag";
@@ -20,7 +21,15 @@ type GeneralButtonProps = {
   font: "titleSmall" | "paragraphLight";
 };
 
-type AppCardProps = GeneralButtonProps | TagButtonProps;
+interface NavigationButtonProps {
+  variant: "navigation";
+  ref: Ref<HTMLButtonElement>;
+  iconName: string;
+  className?: string;
+  onClick?: () => void;
+}
+
+type AppCardProps = GeneralButtonProps | TagButtonProps | NavigationButtonProps;
 
 export default function AppButton(props: AppCardProps) {
   switch (props.variant) {
@@ -28,6 +37,8 @@ export default function AppButton(props: AppCardProps) {
       return <GeneralButton {...props} />;
     case "tag":
       return <TagButton {...props} />;
+    case "navigation":
+      return <NavigationButton {...props} />;
     default:
       return null;
   }

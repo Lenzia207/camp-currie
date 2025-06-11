@@ -2,7 +2,7 @@
 import { theme } from "@/config/theme";
 import { ReactNode } from "react";
 
-interface AppButtonProps {
+interface TagButtonProps {
   text: string;
   className?: string;
   onClick?: () => void;
@@ -13,7 +13,7 @@ export default function TagButton({
   text,
   className,
   onClick,
-}: AppButtonProps) {
+}: TagButtonProps) {
   return (
     <button
       key={text}

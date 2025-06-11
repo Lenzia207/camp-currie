@@ -5,35 +5,41 @@ import { AnimalSection, HofSection } from "../types/home-types";
 import Link from "next/link";
 
 interface InfoMediaSectionProps {
-  data: AnimalSection | HofSection;
   animalData?: HofSection;
   reversed?: boolean;
-  hrefButton: string;
+  title: string;
+  description: string;
+  btnHref: string;
+  btnText: string;
 }
 export default function InfoMediaSection({
-  data,
-  hrefButton,
+  title,
+  description,
+  btnHref,
+  btnText,
   reversed,
 }: InfoMediaSectionProps) {
-  if (!data) return null;
-
   const TextColumn = (
-    <div className="flex-1 flex flex-col min-h-[570px]">
-      <h2
-        className="text-black"
-        style={theme.font.titleLarge}
-      >
-        {data.title}
-      </h2>
-      <div className="w-16 border-b-2 border-gray-800 mt-1 mb-6"></div>
-      <p
-        className="text-black mb-6 leading-relaxed"
-        style={theme.font.paragraph}
-      >
-        {data.description}
-      </p>
-      <Link href={hrefButton}>
-      <AppButton variant="general" text={"Mehr Anzeigen"} font={"titleSmall"} />
+    <div className="flex-1 flex flex-col justify-between min-h-[570px]">
+      <div>
+        <h2 className="text-black" style={theme.font.titleLarge}>
+          {title}
+        </h2>
+        <div className="w-16 border-b-2 border-gray-800 mt-1 mb-6"></div>
+        <p
+          className="text-black mb-6 leading-relaxed"
+          style={theme.font.paragraph}
+        >
+          {description}
+        </p>
+      </div>
+
+      <Link href={btnHref}>
+        <AppButton
+          variant="general"
+          text={btnText}
+          font={"titleSmall"}
+        />
       </Link>
     </div>
   );

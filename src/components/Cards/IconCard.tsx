@@ -1,6 +1,5 @@
 import { copyToClipboard, getIconByName } from "@/app/utils/utils";
 import { theme } from "@/config/theme";
-import Image from "next/image";
 import OverlayCard from "./component/OverlayCard";
 
 interface IconCardProps {

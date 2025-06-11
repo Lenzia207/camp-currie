@@ -24,18 +24,19 @@ export default async function HomeScreen({ data, locale }: HomeScreenProps) {
         cards={data?.aboutSection?.valueSection}
         locale={locale}
       />
-      <InfoMediaSection data={data?.hofSection} />
-      <Divider className="px-20 bg-white" />
-      <InfoMediaSection data={data?.animalSection} reversed />
-      <CommunitySection
-        title={data?.communitySection?.title}
-        subTitle={data?.communitySection?.subTitle}
-        description={data?.communitySection?.description}
-        callToActionText={data?.communitySection?.callToActionText}
-        callToActionButton={data?.communitySection?.callToActionButton}
+      <InfoMediaSection
+        data={data?.hofSection}
+        hrefButton={`/${locale}/haus-und-hof`}
       />
+      <Divider className="px-20 bg-white" />
+      <InfoMediaSection
+        data={data?.animalSection}
+        hrefButton={`/${locale}/tiere`}
+        reversed
+      />
+      <CommunitySection {...data.communitySection} locale={locale} />
       <GallerySection {...data.imageGallerySection} />
-      <NewsSection {...data.newsSection} locale={locale}/>
+      <NewsSection {...data.newsSection} locale={locale} />
       <CcPartnerSection {...data.ccPartnerSection} />
       <FAQSection {...data.faqSection} />
     </div>

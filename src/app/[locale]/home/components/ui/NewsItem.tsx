@@ -12,12 +12,9 @@ interface NewsItemProps {
 export default function NewsItem({ image, date, title, href }: NewsItemProps) {
   return (
     <Link href={href}>
-      <div className="relative group cursor-pointer">
-        {/* Background card (orange) */}
-        <div className="absolute top-1 left-1 w-full h-full bg-primary rounded-2xl transition-transform group-hover:translate-x-1 group-hover:translate-y-1" />
-
+      <div className="group cursor-pointer">
         {/* Foreground card (white) */}
-        <div className="relative bg-white rounded-2xl transition-transform group-hover:-translate-x-1 group-hover:-translate-y-1">
+        <div className="bg-white rounded-2xl h-full shadow-md overflow-hidden hover:shadow-2xl transition-shadow duration-200">
           <Image
             src={image}
             alt={title}

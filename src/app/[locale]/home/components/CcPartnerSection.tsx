@@ -1,7 +1,7 @@
 import React from "react";
 import type { CCPartners } from "../types/home-types";
-import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 import AppBanner from "../../tiere/[slugAnimal]/[slugAnimalBreed]/components/AppBanner";
+import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 
 interface CcPartnerSectionProps {
   title: string;
@@ -15,8 +15,9 @@ export default function CcPartnerSection({
   if (!ccPartners) return null;
 
   return (
-    <SectionWrapper pageTitle={title} bg={"bg-white"}>
-      <AppBanner data={ccPartners} type={"image"}/>
-    </SectionWrapper>
+    <div className="bg-white pb-10">
+      <TitleHeader title={title} centred />
+      <AppBanner data={ccPartners} type={"image"} />
+    </div>
   );
 }

@@ -22,7 +22,7 @@ export default function JoinOptionsSection({
 
           // filter out links in the card.descriptionBulletlist
           const descriptionBulletlist: React.ReactNode[] =
-            card.descriptionBulletlist.flatMap((bullet, i) => {
+            card.descriptionBulletlist.flatMap((bullet) => {
               const result = processLinksInText(bullet, {
                 manualLink: {
                   searchText: "WWOOF",

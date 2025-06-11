@@ -2,14 +2,17 @@ import AppButton from "@/components/ui/Buttons/AppButton";
 import { theme } from "@/config/theme";
 import React from "react";
 import { AnimalSection, HofSection } from "../types/home-types";
+import Link from "next/link";
 
 interface InfoMediaSectionProps {
   data: AnimalSection | HofSection;
   animalData?: HofSection;
   reversed?: boolean;
+  hrefButton: string;
 }
 export default function InfoMediaSection({
   data,
+  hrefButton,
   reversed,
 }: InfoMediaSectionProps) {
   if (!data) return null;
@@ -29,7 +32,9 @@ export default function InfoMediaSection({
       >
         {data.description}
       </p>
+      <Link href={hrefButton}>
       <AppButton variant="general" text={"Mehr Anzeigen"} font={"titleSmall"} />
+      </Link>
     </div>
   );
 

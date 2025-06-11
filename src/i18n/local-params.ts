@@ -18,9 +18,6 @@ export interface LocaleAnimalBreedParams {
   }>;
 }
 
-// Mitmachen Page Params
-
-
 // News Page Params
 export interface LocaleNewsParams {
   params: Promise<{
@@ -28,5 +25,3 @@ export interface LocaleNewsParams {
     slugNews: string;
   }>;
 }
-
-

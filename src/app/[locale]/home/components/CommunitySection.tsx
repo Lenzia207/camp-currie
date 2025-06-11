@@ -1,5 +1,7 @@
+"use client";
 import { theme } from "@/config/theme";
 import AppButton from "@/components/ui/Buttons/AppButton";
+import Link from "next/link";
 
 interface CommunitySectionProps {
   title: string;
@@ -7,6 +9,7 @@ interface CommunitySectionProps {
   description: string;
   callToActionText: string;
   callToActionButton: string;
+  locale: string;
 }
 
 export default function CommunitySection({
@@ -15,6 +18,7 @@ export default function CommunitySection({
   description,
   callToActionText,
   callToActionButton,
+  locale,
 }: CommunitySectionProps) {
   return (
     <header className="bg-background text-center p-16 space-y-16">
@@ -45,12 +49,14 @@ export default function CommunitySection({
       >
         {callToActionText}
       </p>
-
-      <AppButton
-        variant="general"
-        text={callToActionButton}
-        font="titleSmall"
-      />
+      <Link href={`/${locale}/mitmachen`}>
+        <AppButton
+          variant="general"
+          href={`/${locale}/mitmachen`}
+          text={callToActionButton}
+          font="titleSmall"
+        />
+      </Link>
     </header>
   );
 }

@@ -15,7 +15,7 @@ export default function SponsorSection({ data }: SponsorSectionProps) {
       <div className="relative flex justify-between px-20">
         <div className="flex flex-col max-w-[45%] z-10 mb-10">
           <TitleHeader title={data.sponsorSection.title} fontSize="medium" />
-          <p className="whitespace-pre-line" style={theme.font.paragraphLight}>
+          <p className="whitespace-pre-line " style={theme.font.paragraphLight}>
             {data.sponsorSection.description}
           </p>
         </div>

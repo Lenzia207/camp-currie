@@ -17,12 +17,28 @@ interface AppBannerProps {
   classNameImage?: string;
 }
 
-export default function AppBanner({ data, href, type, classNameImage }: AppBannerProps) {
+export default function AppBanner({
+  data,
+  href,
+  type,
+  classNameImage,
+}: AppBannerProps) {
   const renderCards = (prefix: string) => {
     if (type === "image") {
       return data.map((item, index) => (
-        <Link key={index} href={item.href ?? ""} className={`flex items-center ${classNameImage ?? undefined}`}>
-          <Image src={item.image} alt={item.name} width={200} height={190} />
+        <Link
+          key={index}
+          href={item.href ?? ""}
+          className={`flex items-center ${classNameImage ?? undefined}`}
+        >
+          <div className="relative h-20 w-40">
+            <Image
+              src={item.image}
+              alt={item.name}
+              fill
+              className="object-contain"
+            />
+          </div>
         </Link>
       ));
     }

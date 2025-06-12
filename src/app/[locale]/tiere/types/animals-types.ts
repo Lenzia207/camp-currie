@@ -45,13 +45,13 @@ export interface Products {
 // Gallery section for the animals page
 export interface GallerySection {
   title: string;
-  imageAnimals: ImageAnimal[];
+  imageAnimals: string[];
 }
 
-export interface ImageAnimal {
-  image: string;
-  description: string;
-}
+// export interface ImageAnimal {
+//   image: string;
+//   description: string;
+// }
 
 // Sponsor section for the animals page
 export interface SponsorSection {

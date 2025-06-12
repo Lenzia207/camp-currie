@@ -26,15 +26,14 @@ export interface HofSection {
   title: string;
   description: string;
   btnText: string;
-  // video: string;
+  images: string[];
 }
 
 export interface AnimalSection {
   title: string;
   description: string;
   btnText: string;
-
-  // video: string;
+  images: string[];
 }
 export interface CommunitySectionData {
   title: string;

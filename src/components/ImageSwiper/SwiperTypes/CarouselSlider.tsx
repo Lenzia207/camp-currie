@@ -7,7 +7,7 @@ import "swiper/css/pagination";
 import Image from "next/image";
 
 interface CarouselSliderProps {
-  readonly images: { src: string; alt: string }[];
+ images: string[];
 }
 
 export default function CarouselSlider({ images }: CarouselSliderProps) {
@@ -19,10 +19,10 @@ export default function CarouselSlider({ images }: CarouselSliderProps) {
         autoplay={{ delay: 3500 }}
       >
         {images.map((image) => (
-          <SwiperSlide key={image.src}>
+          <SwiperSlide key={image.length}>
             <Image
-              src={image.src}
-              alt={image.alt}
+              src={image}
+              alt={image.toString()}
               height={1080}
               width={720}
               className="block h-screen-minus-mainNavigation w-full object-cover"

@@ -304,7 +304,7 @@
         {
           "name": "Schafe",
           "description": "Unsere Schafe sind nicht nur für ihre Wolle bekannt, sondern auch für ihre sanfte Art. Sie grasen auf unseren Weiden und tragen zur Pflege der Landschaft bei.",
-          "image": "https://picsum.photos/seed/picsum/1080/720",
+          "image": "/images/animals/sheeps/sheep-group.jpg",
           "breeds": [
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
@@ -432,8 +432,9 @@
         {
           "name": "Kühe",
           "description": "Unsere Kühe liefern nicht nur Milch, sondern sind auch ein wichtiger Teil unseres Hoflebens.",
-          "image": "https://picsum.photos/seed/picsum/1080/720",
-          "breeds": [ {
+          "image": "/images/animals/cows/cow-group.jpg",
+          "breeds": [
+            {
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "name": "Hinterwälder – Galloway Kreuzung",
               "attributes": {
@@ -452,7 +453,8 @@
                   ]
                 }
               }
-            }]
+            }
+          ]
         }
       ]
     },

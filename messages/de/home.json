@@ -13,8 +13,9 @@
     },
     "animalSection": {
       "title": "Unsere Tiere",
-      "description": "Auf unserem Hof leben Schafe, Kühe, Hühner, Enten, Puten, Gänse, zwei Ponys sowie Einstellpferde. Und wer weiß? Vielleicht kommen bald noch weitere Tiere hinzu. Wir bauen Getreide, Kartoffeln und eine Vielzahl an Gemüse und Kräutern in unserem Hausgarten an – natürlich biologisch.",
-      "btnText": "Mehr über unsere Tiere"
+      "description": "Unsere Tiere auf Camp Currie sind stille Helfer und treue Freunde auf unserem Hof. Mit ihrem Grasen und Wühlen bauen sie Humus auf, verwandeln Gras und Felder in wertvolles Fleisch und bereichern so unsere Böden und unsere Speisekarte. Gleichzeitig schenken sie uns Ruhe, sichern eine verlässliche Einnahmequelle und gestalten das Leben hier auf dem Hof lebendiger und bunter.\nWir setzen bewusst auf Artenvielfalt: Jede Tierart bringt ihre eigenen Stärken mit, und gemeinsam schaffen sie ein stabiles, naturverbundenes Ökosystem. Die Diversität schützt uns vor Ausfällen, fördert gesunde Kreisläufe und lässt unsere Weiden und Ställe harmonisch zusammenwirken.\nAktuell leben bei uns Kühe, Schafe, Pferde, Hühner, Puten, Enten, Gänse, Perlhühner und Hasen – und natürlich unsere Hauskatzen, die das Hofleben mit Streicheleinheiten und Mäusejagd bereichern.\n\nWas fehlt noch in dieser bunten Gemeinschaft? Mach uns einen Vorschlag und werde Pate eines unserer Tiere – wir freuen uns auf deine Ideen!",
+      "btnText": "Mehr über unsere Tiere",
+      "images": ["/images/animals/cows/cow-group.jpg","/images/animals/sheeps/sheep-group.jpg","/images/animals/chickens/chickens-little.jpg","/images/animals/chicken-duck-pute-group.jpg","/images/animals/chickens/chicken-family.jpg","/images/animals/chickens/chickens-black-group.jpeg","/images/animals/cats/cat-group.jpg" ]
     },
     "communitySection": {
       "title": "Gemeinsam",

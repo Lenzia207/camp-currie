@@ -17,7 +17,7 @@ import Image from "next/image";
 import { useState } from "react";
 
 interface GallerySliderProps {
-  readonly images: { src: string; alt: string }[];
+ images: string[];
 }
 export default function GallerySlider({ images }: GallerySliderProps) {
   const [thumbsSwiper, setThumbsSwiper] = useState<SwiperCore | null>(null);
@@ -48,8 +48,8 @@ export default function GallerySlider({ images }: GallerySliderProps) {
         {images.map((image, index) => (
           <SwiperSlide key={index}>
             <Image
-              src={image.src}
-              alt={image.alt}
+              src={image}
+              alt={image.toString()}
               height={1080}
               width={720}
               // Main image
@@ -75,8 +75,8 @@ export default function GallerySlider({ images }: GallerySliderProps) {
           <SwiperSlide key={index}>
             <button className="flex h-full w-full items-center justify-center">
               <Image
-                src={image.src}
-                alt={image.alt}
+                src={image}
+                alt={image.toString()}
                 height={1080}
                 width={720}
                 className="block h-full w-full object-cover rounded-lg"

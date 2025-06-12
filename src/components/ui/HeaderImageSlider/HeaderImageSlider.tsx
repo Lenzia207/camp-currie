@@ -1,4 +1,3 @@
-import ImageSlider from "@/components/ImageSlider/ImageSlider";
 import {
   headerImageContainer,
   headerSubTextDiv,
@@ -6,11 +5,12 @@ import {
   headerTextDiv,
   imageSliderContainer,
 } from "./HeaderImageSliderUI";
+import ImageSwiper from "@/components/ImageSwiper/AppSwiper";
 
 interface HeaderImageSliderProps {
   readonly headerText: string;
   readonly headerSubText?: string;
-  readonly sliderImages: { src: string; alt: string }[];
+  readonly sliderImages: string[];
 }
 
 export default function HeaderImageSlider({
@@ -22,7 +22,7 @@ export default function HeaderImageSlider({
     <div className={headerImageContainer}>
       {/* ImageSlider */}
       <div className={imageSliderContainer}>
-        <ImageSlider sliderImages={sliderImages} type="carousel" />
+        <ImageSwiper variant="carousel" images={sliderImages} />
       </div>
 
       {/* Header Text */}

@@ -9,7 +9,7 @@ interface GallerySectionProps {
   categories: ImageGalleryCategory[];
 }
 
-export default function ImageGallerySection({ title, categories }: GallerySectionProps) {
+export default function GallerySection({ title, categories }: GallerySectionProps) {
   const [filteredCategories, setFilteredCategories] = useState<ImageGalleryCategory[]>(categories);
 
   return (

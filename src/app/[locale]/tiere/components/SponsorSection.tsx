@@ -6,17 +6,25 @@ import AppButton from "@/components/ui/Buttons/AppButton";
 import CurvedArrow from "@/components/ui/Arrows/CurvedArrow";
 
 interface SponsorSectionProps {
-  data: AnimalsPageData;
+  title: string;
+  description: string;
+  callToActionText: string;
+  buttonCallToAction: string;
 }
 
-export default function SponsorSection({ data }: SponsorSectionProps) {
+export default function SponsorSection({
+  title,
+  description,
+  callToActionText,
+  buttonCallToAction,
+}: SponsorSectionProps) {
   return (
     <div className="pt-20 bg-white">
       <div className="relative flex justify-between px-20">
         <div className="flex flex-col max-w-[45%] z-10 mb-10">
-          <TitleHeader title={data.sponsorSection.title} fontSize="medium" />
+          <TitleHeader title={title} fontSize="medium" />
           <p className="whitespace-pre-line " style={theme.font.paragraphLight}>
-            {data.sponsorSection.description}
+            {description}
           </p>
         </div>
 
@@ -28,13 +36,11 @@ export default function SponsorSection({ data }: SponsorSectionProps) {
         </div>
       </div>
       <div className="bg-white px-20">
-        <p style={theme.font.paragraphLight}>
-          {data.sponsorSection.callToActionText}
-        </p>
+        <p style={theme.font.paragraphLight}>{callToActionText}</p>
         <div className="py-20">
           <AppButton
             variant="general"
-            text={data.sponsorSection.buttonCallToAction}
+            text={buttonCallToAction}
             font={"titleSmall"}
           />
         </div>

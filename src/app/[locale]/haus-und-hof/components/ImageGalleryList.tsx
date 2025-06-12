@@ -12,7 +12,6 @@ export default function ImageGalleryList({ items }: ImageGalleryListProps) {
   const [selectedArea, setSelectedArea] = useState(0);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
-  // Move useEffect to the top level
   React.useEffect(() => {
     setCurrentImageIndex(0);
   }, [selectedArea]);

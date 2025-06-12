@@ -1,22 +1,26 @@
-import { AnimalsPageData } from "../types/animals-types";
+import { ImageAnimal } from "../types/animals-types";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import ImageSlider from "@/components/ImageSlider/ImageSlider";
 
 interface GallerySectionProps {
-  data: AnimalsPageData;
+  title: string;
+  imageAnimals: ImageAnimal[];
 }
 
-export default function GallerySection({ data }: GallerySectionProps) {
+export default function GallerySection({
+  title,
+  imageAnimals = [],
+}: GallerySectionProps) {
   return (
     <div>
       <div className="flex justify-center">
-        <TitleHeader title={data.gallerySection.title} />
+        <TitleHeader title={title} />
       </div>
 
       <div className="pb-10">
         <ImageSlider
           type={"gallery"}
-          sliderImages={data.gallerySection.imageAnimals.map((animal) => ({
+          sliderImages={imageAnimals.map((animal) => ({
             src: animal.image,
             alt: animal.description,
           }))}

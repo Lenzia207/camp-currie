@@ -16,8 +16,7 @@ export default function AboutScreen({ data }: AboutScreenProps) {
 
       <div className="px-10">
         <div className="my-20">
-
-        <DescriptionOverview description={data.description} />
+          <DescriptionOverview description={data.description} />
         </div>
 
         <InfoSection

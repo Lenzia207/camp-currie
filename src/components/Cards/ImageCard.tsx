@@ -22,22 +22,23 @@ export function ImageCard({
       : theme.font.titleMedium;
 
   const CardContent = (
-    <div className="bg-white rounded-2xl h-full shadow-md overflow-hidden hover:shadow-2xl transition-shadow duration-200">
-      <Image
-        src={image}
-        alt={title}
-        height={262}
-        width={400}
-        className="block object-cover rounded-t-2xl"
-      />
-      <div className=" flex flex-col h-full text-center ">
-        <h2 className="pb-8 pt-7 text-black" style={titleStyle}>
+    <div className="flex flex-col bg-white rounded-2xl w-64 md:w-56 sm:w-64 lg:w-full h-full shadow-md overflow-hidden hover:shadow-2xl transition-shadow duration-200">
+      <div className="relative h-48">
+        <Image
+          src={image}
+          alt={title}
+          fill
+          className="object-cover rounded-t-2xl"
+        />
+      </div>
+      <div className="text-center">
+        <h2 className="py-8 px-10 text-black" style={titleStyle}>
           {title}
         </h2>
 
         {description && (
           <div
-            className="flex flex-col items-center mx-5 mt-2 mb-10 text-black"
+            className="items-center mx-5 mt-2 mb-10 text-black"
             style={theme.font.paragraphLight}
           >
             {description}

@@ -16,12 +16,12 @@ export default function AnimalsScreen({ data, locale }: AnimalsScreenProps) {
       <HeaderBanner title={data.title} imageUrl={""} />
 
       <div className="flex flex-col gap-20 px-20 py-20">
-        <DescriptionOverview description={data.description} />
-        <AnimalListSection data={data} locale={locale} />
-        <GallerySection data={data} />
+        <DescriptionOverview {...data} />
+        <AnimalListSection {...data.animalsSection} locale={locale} />
+        <GallerySection {...data.gallerySection} />
       </div>
 
-      <SponsorSection data={data} />
+      <SponsorSection {...data.sponsorSection} />
     </div>
   );
 }

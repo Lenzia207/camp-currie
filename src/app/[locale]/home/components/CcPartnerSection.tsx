@@ -1,6 +1,6 @@
 import React from "react";
 import type { CCPartners } from "../types/home-types";
-import AppBanner from "../../tiere/[slugAnimal]/[slugAnimalBreed]/components/AppBanner";
+import AppBanner from "../../../../components/Banner/AppBanner";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 
 interface CcPartnerSectionProps {

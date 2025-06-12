@@ -37,13 +37,13 @@ export default function OverlayScreen({
       />
 
       {/* Modal Container with max height and scrollable content */}
-      <div className="relative bg-white w-[90%] sm:w-[80%] md:w-[70%] lg:w-[60%] max-h-[90vh] overflow-y-auto no-scrollbar m-4 z-50  rounded-xl shadow-2xl">
+      <div className="relative bg-white w-[90%]  max-h-[90vh] overflow-y-auto no-scrollbar m-4 z-50  rounded-xl shadow-2xl">
         {/* Close button */}
         <button
-          className="absolute top-4 right-4 bg-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-gray-100 transition-colors"
+          className="absolute p-4 top-4 right-5 bg-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-gray-100 transition-colors"
           onClick={onClose}
         >
-          <span className="text-2xl leading-none">&times;</span>
+          <span className="text-4xl leading-none pb-2 text-black">&times;</span>
         </button>
 
         {children}

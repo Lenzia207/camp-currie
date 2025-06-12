@@ -3,35 +3,34 @@ import { Breed } from "../types/animals-types";
 import AppCard from "@/components/Cards/AppCards";
 
 interface BreedsOverlayPageProps {
-  title: string;
-  cards: Breed[];
+  name: string;
+  breeds: Breed[];
   slugBreedDetail: string;
 }
 
 export default function BreedsOverlayPage({
-  title,
-  cards,
+  name,
+  breeds,
   slugBreedDetail,
 }: BreedsOverlayPageProps) {
   return (
     <div className="py-20 px-10">
       {/* Title */}
       <div className="text-center mb-20">
-        <h1 className="text-2xl" style={theme.font.titleLarge}>
-          Unsere {title}
+        <h1 style={theme.font.titleLarge}>
+          Unsere {name}
         </h1>
       </div>
 
       {/* Grid Layout */}
       <div className="grid grid-cols-1 lg:grid-cols-3 justify-items-center gap-6">
-        {cards.map((card, index) => (
+        {breeds.map((card, index) => (
           <AppCard
             key={index}
             href={slugBreedDetail + card.slug}
             variant="image"
             image={card.image}
             title={card.name}
-            // description={card.description}
             titleSize="small"
           />
         ))}

@@ -7,7 +7,7 @@ import Divider from "@/components/ui/Divider/Divider";
 import { theme } from "@/config/theme";
 import AppCard from "@/components/Cards/AppCards";
 import Link from "next/link";
-import AppBanner from "./components/AppBanner";
+import AppBanner from "../../../../../components/Banner/AppBanner";
 
 interface BreedDetailScreenProps {
   data: Breed;

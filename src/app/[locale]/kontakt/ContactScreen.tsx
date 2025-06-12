@@ -14,8 +14,6 @@ import { processLinksInText } from "@/app/utils/processText/process-links-in-tex
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/google-maps" title="google maps Icons">Google maps Icons erstellt von Freepik - Flaticon</a>
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/kopieren" title="kopieren Icons">Kopieren Icons erstellt von Pixel perfect - Flaticon</a>
 
-// TODO Add copy function for Card
-
 // Avoid hydration error by using dynamic import
 const StreetMapNoSSR = dynamic(
   () => import("./components/StreetMap/StreetMap"),
@@ -26,12 +24,12 @@ interface KontaktScreenProps {
   data: ContactPageData;
 }
 
-export default function KontaktScreen({ data }: KontaktScreenProps) {
+export default function ContactScreen({ data }: KontaktScreenProps) {
   return (
     <div>
       <TitleHeader title={data.title} paragraph={data.description} centred />
 
-      <div className="flex flex-row gap-10 justify-center items-stretch flex-wrap py-20">
+      <div className="flex gap-10 justify-center items-stretch flex-wrap py-20">
         {data.contactCards.map((card: ContactCard, id) => (
           <AppCard
             key={id}

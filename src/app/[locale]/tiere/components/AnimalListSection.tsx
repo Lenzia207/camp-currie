@@ -1,18 +1,18 @@
 import AppCard from "@/components/Cards/AppCards";
-import { AnimalsPageData } from "../types/animals-types";
+import { Animal, AnimalsPageData } from "../types/animals-types";
 
 interface AnimalListSectionProps {
-  data: AnimalsPageData;
+  animals: Animal[];
   locale: string;
 }
 
 export default function AnimalListSection({
-  data,
+  animals,
   locale,
 }: AnimalListSectionProps) {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 ">
-      {data.animalsSection.animals.map((animal, id) => {
+      {animals.map((animal, id) => {
         const breedList = (
           <div className="flex flex-col items-center gap-2">
             {animal.breeds.map((breed, index) => (

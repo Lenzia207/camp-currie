@@ -30,8 +30,7 @@ export default function AnimalScreen({
   return (
     <OverlayScreen isOpen={isOpen} onClose={handleClose}>
       <BreedsOverlayPage
-        title={data.name}
-        cards={data.breeds}
+       {...data}
         slugBreedDetail={hrefSlug}
       />
     </OverlayScreen>

@@ -1,11 +1,11 @@
 import AppButton from "@/components/ui/Buttons/AppButton";
 import { theme } from "@/config/theme";
 import React from "react";
-import { AnimalSection, HofSection } from "../types/home-types";
 import Link from "next/link";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay, EffectFade, Pagination } from "swiper/modules";
 
 interface InfoMediaSectionProps {
-  animalData?: HofSection;
   reversed?: boolean;
   title: string;
   description: string;
@@ -35,11 +35,7 @@ export default function InfoMediaSection({
       </div>
 
       <Link href={btnHref}>
-        <AppButton
-          variant="general"
-          text={btnText}
-          font={"titleSmall"}
-        />
+        <AppButton variant="general" text={btnText} font={"titleSmall"} />
       </Link>
     </div>
   );
@@ -47,7 +43,32 @@ export default function InfoMediaSection({
   const MediaColumn = (
     <div className="flex-1">
       <div className="bg-gray-300 rounded-lg flex items-center justify-center w-full min-h-[570px]">
-        <span className="text-xl text-gray-600">Videomontage</span>
+        <Swiper
+          loop
+          spaceBetween={30}
+          effect={"fade"}
+           autoplay={{
+              delay: 3000,
+              disableOnInteraction: false,
+            }}
+          pagination={{
+            clickable: true,
+          }}
+          modules={[Autoplay, EffectFade, Pagination]}
+        >
+          <SwiperSlide>
+            <img src="https://swiperjs.com/demos/images/nature-1.jpg" />
+          </SwiperSlide>
+          <SwiperSlide>
+            <img src="https://swiperjs.com/demos/images/nature-2.jpg" />
+          </SwiperSlide>
+          <SwiperSlide>
+            <img src="https://swiperjs.com/demos/images/nature-3.jpg" />
+          </SwiperSlide>
+          <SwiperSlide>
+            <img src="https://swiperjs.com/demos/images/nature-4.jpg" />
+          </SwiperSlide>
+        </Swiper>
       </div>
     </div>
   );

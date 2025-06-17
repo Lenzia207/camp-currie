@@ -1,4 +1,5 @@
 import CarouselSlider from "./SwiperTypes/CarouselSlider";
+import GallerySlider from "./SwiperTypes/GallerySlider";
 import ImageDiashow from "./SwiperTypes/ImageDiashow";
 
 type GallerySliderProps = {
@@ -24,7 +25,7 @@ export default function AppSwiper(props: ImageSwiperProps) {
     case "carousel":
       return <CarouselSlider {...props} />;
     case "gallery":
-      return <CarouselSlider {...props} />;
+      return <GallerySlider {...props} />;
     case "diashow":
       return <ImageDiashow {...props} />;
 

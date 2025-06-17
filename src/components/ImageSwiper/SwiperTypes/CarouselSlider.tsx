@@ -21,7 +21,7 @@ export default function CarouselSlider({ images }: CarouselSliderProps) {
         {images.map((image) => (
           <SwiperSlide key={image.length}>
             <Image
-              src={image}
+              src={image ?? ""}
               alt={image.toString()}
               height={1080}
               width={720}

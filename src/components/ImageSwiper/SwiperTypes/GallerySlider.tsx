@@ -64,7 +64,7 @@ export default function GallerySlider({ images }: GallerySliderProps) {
         onSwiper={setThumbsSwiper}
         loop={true}
         spaceBetween={12}
-        slidesPerView={4}
+        slidesPerView={7}
         freeMode={true}
         watchSlidesProgress={true}
         modules={[FreeMode, Navigation, Thumbs]}

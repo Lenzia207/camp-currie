@@ -1,5 +1,6 @@
 export interface AnimalsPageData {
   title: string;
+  headerImage: string;
   description: string;
   animalsSection: {
     animals: Animal[];

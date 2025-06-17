@@ -13,7 +13,7 @@ interface AnimalsScreenProps {
 export default function AnimalsScreen({ data, locale }: AnimalsScreenProps) {
   return (
     <div>
-      <HeaderBanner title={data.title} imageUrl={""} />
+      <HeaderBanner {...data}/>
 
       <div className="flex flex-col gap-20 px-20 py-20">
         <DescriptionOverview {...data} />

@@ -18,7 +18,7 @@ export default function JoinScreen({ data }: JoinScreenProps) {
   return (
     <div className="bg-white">
       <div className="flex flex-col items-center">
-        <HeaderBanner title={data.title} subTitle={data.subTitle} imageUrl="" />
+        <HeaderBanner {...data}/>
       </div>
 
       <DescriptionSection

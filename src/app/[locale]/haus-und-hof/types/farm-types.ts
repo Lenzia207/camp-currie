@@ -1,7 +1,7 @@
 export interface FarmPageData {
-  pageTitle: string;
-  pageDescription: string;
-  headerImage?: string;
+  title: string;
+  description: string;
+  headerImage: string;
   imageGallerySection: {
     farmArea: ImageGalleryFarmArea[];
   };

@@ -1,6 +1,7 @@
 export interface JoinPageData {
   title: string;
   subTitle: string;
+  headerImage: string;
   descriptionSection: DescriptionSection;
   joinOptionsSection: JoinOptionsSection;
   joinProcessSection: JoinProcessSection;

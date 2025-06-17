@@ -1,5 +1,4 @@
 import ImageSwiper from "@/components/ImageSwiper/AppSwiper";
-import { ImageAnimal } from "../types/animals-types";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 
 interface GallerySectionProps {

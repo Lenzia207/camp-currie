@@ -4,19 +4,25 @@ import BlobImage from "@/components/ui/BlobImage/BlobImage";
 import { theme } from "@/config/theme";
 import AppButton from "@/components/ui/Buttons/AppButton";
 import CurvedArrow from "@/components/ui/Arrows/CurvedArrow";
+import Link from "next/link";
+
 
 interface SponsorSectionProps {
   title: string;
   description: string;
+  image: string;
   callToActionText: string;
   buttonCallToAction: string;
+  href: string;
 }
 
 export default function SponsorSection({
   title,
   description,
+  image,
   callToActionText,
   buttonCallToAction,
+  href,
 }: SponsorSectionProps) {
   return (
     <div className="pt-20 bg-white">
@@ -29,7 +35,7 @@ export default function SponsorSection({
         </div>
 
         <div className="absolute right-7 top-10 w-[50%]">
-          <BlobImage src={"https://picsum.photos/1080/720"} alt="" />
+          <BlobImage src={image} alt="" />
         </div>
         <div className="absolute left-1/3 bottom-1/3 pl-20 pt-10">
           <CurvedArrow />
@@ -37,13 +43,15 @@ export default function SponsorSection({
       </div>
       <div className="bg-white px-20">
         <p style={theme.font.paragraphLight}>{callToActionText}</p>
+          <Link href={href}>
         <div className="py-20">
-          <AppButton
-            variant="general"
-            text={buttonCallToAction}
-            font={"titleSmall"}
-          />
+            <AppButton
+              variant="general"
+              text={buttonCallToAction}
+              font={"titleSmall"}
+            />
         </div>
+          </Link>
       </div>
       <div />
     </div>

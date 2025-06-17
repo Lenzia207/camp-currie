@@ -9,7 +9,8 @@
     "hofSection": {
       "title": "Unser Hof",
       "description": "Mit 26 Hektar wunderschön arrondierter Fläche – darunter 6 Hektar Wald, 14 Hektar Wiesen und 6 Hektar Ackerland – bietet unser Hof eine beeindruckende Vielfalt. Zwei Teiche, ein Sumpfgebiet, Wald, Wiesen und Felder laden dazu ein, die kleinen und großen Wunder der Natur zu entdecken. Unsere Gebäude umfassen ein gemütliches, bewohnbares Auszugshaus und einen größeren Dreiseithof mit Wirtschaftsgebäuden wie Heulager, Ställen und Maschinenhalle. Aktuell haben wir die Stallungen und das Wohnhaus liebevoll saniert – der perfekte Ort für neue Ideen und gemeinsames Leben.",
-      "btnText": "Mehr über Haus und Hof"
+      "btnText": "Mehr über Haus und Hof", 
+      "images":["/images/farm/farm-above-1.jpg", "/images/farm/farm-above-2.jpg", "/images/farm/farm-tractor.jpg", "/images/farm/farm-gardening-2.jpg","/images/farm/farm-barn.jpg","/images/farm/farm-nature-2.jpg","/images/farm/farm-gardening-3.jpg", "/images/farm/farm-above-3.jpg", "/images/farm/farm-gardening-1.jpg"]
     },
     "animalSection": {
       "title": "Unsere Tiere",
@@ -30,7 +31,7 @@
         {
           "categoryName": "Hof",
           "description": "Einblicke in unseren Hof",
-          "image": ""
+      "images":["/images/farm/farm-above-1.jpg", "/images/farm/farm-above-2.jpg", "/images/farm/farm-tractor.jpg", "/images/farm/farm-gardening-2.jpg","/images/farm/farm-barn.jpg","/images/farm/farm-nature-2.jpg","/images/farm/farm-gardening-3.jpg", "/images/farm/farm-above-3.jpg", "/images/farm/farm-gardening-1.jpg"]
         },
         {
           "categoryName": "Natur",

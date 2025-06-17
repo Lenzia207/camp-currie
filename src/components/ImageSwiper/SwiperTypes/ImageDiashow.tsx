@@ -19,7 +19,7 @@ export default function ImageDiashow({ images, className }: ImageDiashowProps) {
       effect={"fade"}
       fadeEffect={{ crossFade: true }}
       autoplay={{
-        delay: 2500,
+        delay: 3000,
         disableOnInteraction: false,
       }}
       modules={[Autoplay, EffectFade]}

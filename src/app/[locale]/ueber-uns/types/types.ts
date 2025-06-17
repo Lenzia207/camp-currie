@@ -4,6 +4,7 @@
 export interface AboutPageData {
   title: string;
   description: string;
+  headerImage: string;
   valueSection: ValueSectionData[];
 }
 

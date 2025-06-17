@@ -23,18 +23,16 @@ export default function HeaderBanner({
     : "";
   return (
     <header
-      className={`${heightClass} w-full bg-cover bg-center relative flex items-center justify-center`}
-      style={{ backgroundImage: `url(${imageUrl})` }}
+      className={`${heightClass} w-full relative flex items-center justify-center`}
     >
-      {/* Dunkle Overlay-Schicht */}
       <div
-        className="absolute inset-0"
-        style={{ backgroundColor: `rgba(0, 0, 0, ${overlayOpacity})` }}
+        className="absolute inset-0 blur-sm bg-cover bg-center"
+        style={{ backgroundImage: `url(${imageUrl})` }}
       />
       <div className={withSubTitle}>
         {/* Titel */}
         <h1
-          className={`relative md:text-6xl text-center text-black ${className}`}
+          className={`relative md:text-6xl text-center text-white ${className}`}
           style={theme.font.titleLarge}
         >
           {title}

@@ -2,7 +2,7 @@
   "FarmPage": {
     "pageTitle": "Unser Hof",
     "pageDescription": "Das Objekt besteht aus insgesamt 26 Hektar Arrondierter  Landwirtschaftsfläche, davon ca 6ha Wald, 6 Acker und 14 Wiese, sowie 3  Quellen und einer Sumpffläche.\n\nDie Gebäude bestehen aus  einem Wirtschaftstrakt, Maschinenhalle, Bergeraum 118m² inkl.  Seilwinde, Ställe 65+68+181m², Paddocks, Heulager 230m², sowie dem alten  Wohnhaus, das Auszugshaus ist 2023/24 saniert worden, inkl. Neuem  Heizsystem. Anliegender Hausgarten, Reitplatz, zwei Senkgruben  (Wirtschaft und Haus), Geräteschuppen, Pferde Unterstand, fertig  umzäunte Koppeln, Balkon, alter Baumbestand, sowie verschiedene schöne  Baumgruppen und Steinplätze runden das ganze ab.\n\nDieses Objekt liegt auf einem idyllischem Hügel, mit Rundumblick auf die Natur, 10 Minuten hinter Königswiesen, 1h von Linz Entfernt, es erstreckt sich auf über 260.000m². Das Grundstück besteht aus weiten Wiesen (Grünland) und einem ca 5.000m² großen Wald, bietet eine traumhafte ruhige und sonnige Lage mit unvergesslichem Blick ins Mühlviertel.",
-    "headerImage": "",
+    "headerImage": "/images/farm/farm-above-2.jpg",
     "imageGallerySection": {
       "farmArea": [
         {
@@ -10,15 +10,19 @@
           "description": "Auszugshaus 2023/24 saniert, inklusive neuem Heizsystems",
           "areaImages": [
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/main-house-front.jpg",
+              "description": "Haupthaus in Frontansicht"
+            },
+            {
+              "image": "/images/house/kitchen.jpg",
               "description": "Küche voll möbliert"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/house-diningroom.jpg",
               "description": "Essbereich, inkl. Holzofen"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/living-area-1.jpg",
               "description": "Wohnzimmer"
             },
             {
@@ -26,31 +30,23 @@
               "description": "Vorzimmer / Schmutzschleuse"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Vorzimmer / Schmutzschleuse"
-            },
-            {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Badezimmer, Dusche, Badewanne"
-            },
-            {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Toilette"
-            },
-            {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Heizraum (Stückgut, Heizkörper und Fußbodenheizung)"
-            },
-            {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/house-vorzimmer.jpg",
               "description": "Stiege und Vorzimmer"
+            },
+            {
+              "image": "/images/house/house-bathroom.jpg",
+              "description": "Badezimmer mit Dusche und Badewanne"
+            },
+            {
+              "image": "/images/house/house-heizungsanlage.jpg",
+              "description": "Heizraum (Stückgut, Heizkörper und Fußbodenheizung)"
             },
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "description": "Großes Zimmer, frisch Saniert, mit Holz Verkleidet und abgeteilt in eigenen Wohnbereich, Schlafzimmer, Wohnzimmer, Büro"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/house-guestroom.jpg",
               "description": "Gästezimmer"
             },
             {
@@ -72,7 +68,7 @@
           "description": "Das ältere Wohnhaus (7,9 × 20,5 m) verfügt laut Plan über zwei Vollgeschosse und ein ausbaufähiges Dachgeschoss. Im Erdgeschoss finden sich eine 43 m²-Stube, ein 8 m²-Vorraum mit Treppe, eine 20 m²-Küche, ein 10 m²-Bad/WC, ein 7,8 m²-Heizraum und ein 33 m²-Hackschnitzellager; im Obergeschoss drei Zimmer (28, 20, 40 m²), Vorraum, Abstellraum und weiteres Bad/WC. Abgerundet wird das Angebot durch einen Erdkeller.",
           "areaImages": [
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/old-house.jpg",
               "description": "7,9m * 20,5m Außenlänge, 2 Stockwerke, plus Dachgeschoss, siehe Pläne"
             },
             {
@@ -147,8 +143,8 @@
           "description": "Für unsere Kühe haben wir neben den Paddocks ein Winterquartier eingerichtet, mit Auslauf und selbst gebauter Heuraufe.",
           "areaImages": [
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
-              "description": "Für unsere Kühe haben wir neben den Paddocks ein Winterquartier eingerichtet, mit Auslauf und selbst gebauter Heuraufe."
+              "image": "/images/farm/farm-stall-cow-ouside.jpg",
+              "description": "Stall Kühe draußen"
             }
           ]
         }
@@ -184,7 +180,8 @@
       ]
     },
     "hofArealSection": {
-      "header": "Hof Areal"
+      "header": "Hof Areal",
+      "image":""
     }
   }
 }

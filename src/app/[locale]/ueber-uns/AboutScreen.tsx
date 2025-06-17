@@ -12,7 +12,7 @@ interface AboutScreenProps {
 export default function AboutScreen({ data }: AboutScreenProps) {
   return (
     <div className="bg-background">
-      <HeaderBanner title={data.title} imageUrl={""} />
+      <HeaderBanner title={data.title} imageUrl={data.headerImage} />
 
       <div className="px-10">
         <div className="my-20">

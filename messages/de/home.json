@@ -9,14 +9,32 @@
     "hofSection": {
       "title": "Unser Hof",
       "description": "Mit 26 Hektar wunderschön arrondierter Fläche – darunter 6 Hektar Wald, 14 Hektar Wiesen und 6 Hektar Ackerland – bietet unser Hof eine beeindruckende Vielfalt. Zwei Teiche, ein Sumpfgebiet, Wald, Wiesen und Felder laden dazu ein, die kleinen und großen Wunder der Natur zu entdecken. Unsere Gebäude umfassen ein gemütliches, bewohnbares Auszugshaus und einen größeren Dreiseithof mit Wirtschaftsgebäuden wie Heulager, Ställen und Maschinenhalle. Aktuell haben wir die Stallungen und das Wohnhaus liebevoll saniert – der perfekte Ort für neue Ideen und gemeinsames Leben.",
-      "btnText": "Mehr über Haus und Hof", 
-      "images":["/images/farm/farm-above-1.jpg", "/images/farm/farm-above-2.jpg", "/images/farm/farm-tractor.jpg", "/images/farm/farm-gardening-2.jpg","/images/farm/farm-barn.jpg","/images/farm/farm-nature-2.jpg","/images/farm/farm-gardening-3.jpg", "/images/farm/farm-above-3.jpg", "/images/farm/farm-gardening-1.jpg"]
+      "btnText": "Mehr über Haus und Hof",
+      "images": [
+        "/images/farm/farm-above-1.jpg",
+        "/images/farm/farm-above-2.jpg",
+        "/images/farm/farm-tractor.jpg",
+        "/images/farm/farm-gardening-2.jpg",
+        "/images/farm/farm-barn.jpg",
+        "/images/farm/farm-nature-2.jpg",
+        "/images/farm/farm-gardening-3.jpg",
+        "/images/farm/farm-above-3.jpg",
+        "/images/farm/farm-gardening-1.jpg"
+      ]
     },
     "animalSection": {
       "title": "Unsere Tiere",
       "description": "Unsere Tiere auf Camp Currie sind stille Helfer und treue Freunde auf unserem Hof. Mit ihrem Grasen und Wühlen bauen sie Humus auf, verwandeln Gras und Felder in wertvolles Fleisch und bereichern so unsere Böden und unsere Speisekarte. Gleichzeitig schenken sie uns Ruhe, sichern eine verlässliche Einnahmequelle und gestalten das Leben hier auf dem Hof lebendiger und bunter.\nWir setzen bewusst auf Artenvielfalt: Jede Tierart bringt ihre eigenen Stärken mit, und gemeinsam schaffen sie ein stabiles, naturverbundenes Ökosystem. Die Diversität schützt uns vor Ausfällen, fördert gesunde Kreisläufe und lässt unsere Weiden und Ställe harmonisch zusammenwirken.\nAktuell leben bei uns Kühe, Schafe, Pferde, Hühner, Puten, Enten, Gänse, Perlhühner und Hasen – und natürlich unsere Hauskatzen, die das Hofleben mit Streicheleinheiten und Mäusejagd bereichern.\n\nWas fehlt noch in dieser bunten Gemeinschaft? Mach uns einen Vorschlag und werde Pate eines unserer Tiere – wir freuen uns auf deine Ideen!",
       "btnText": "Mehr über unsere Tiere",
-      "images": ["/images/animals/cows/cow-group.jpg","/images/animals/sheeps/sheep-group.jpg","/images/animals/chickens/chickens-little.jpg","/images/animals/chicken-duck-pute-group.jpg","/images/animals/chickens/chicken-family.jpg","/images/animals/chickens/chickens-black-group.jpeg","/images/animals/cats/cat-group.jpg" ]
+      "images": [
+        "/images/animals/cows/cow-group.jpg",
+        "/images/animals/sheeps/sheep-group.jpg",
+        "/images/animals/chickens/chickens-little.jpg",
+        "/images/animals/chicken-duck-pute-group.jpg",
+        "/images/animals/chickens/chicken-family.jpg",
+        "/images/animals/chickens/chickens-black-group.jpeg",
+        "/images/animals/cats/cat-group.jpg"
+      ]
     },
     "communitySection": {
       "title": "Gemeinsam",
@@ -31,27 +49,52 @@
         {
           "categoryName": "Hof",
           "description": "Einblicke in unseren Hof",
-      "images":["/images/farm/farm-above-1.jpg", "/images/farm/farm-above-2.jpg", "/images/farm/farm-tractor.jpg", "/images/farm/farm-gardening-2.jpg","/images/farm/farm-barn.jpg","/images/farm/farm-nature-2.jpg","/images/farm/farm-gardening-3.jpg", "/images/farm/farm-above-3.jpg", "/images/farm/farm-gardening-1.jpg"]
+          "image": "/images/farm/farm-above-1.jpg"
+        },
+        {
+          "categoryName": "Hof",
+          "description": "Mit unserem Traktor am Feld",
+          "image":"/images/farm/farm-tractor.jpg"
         },
         {
           "categoryName": "Natur",
           "description": "Die Schönheit der Natur",
-          "image": ""
+          "image": "/images/farm/farm-nature-1.jpg"
+        },
+        {
+          "categoryName": "Natur",
+          "description": "Die Schönheit der Natur",
+          "image": "/images/farm/farm-gardening-2.jpg"
         },
         {
           "categoryName": "Gemeinschaft",
-          "description": "Gemeinsam leben und gestalten",
-          "image": ""
+          "description": "Gemeinsam bei den Hühnern",
+          "image": "/images/community/community-animal-people-1.jpg"
         },
         {
           "categoryName": "Tiere",
-          "description": "Unsere Tiere",
-          "image": ""
+          "description": "Unsere Schafe",
+          "image": "/images/animals/sheeps/sheep-group.jpg"
+        },
+        {
+          "categoryName": "Tiere",
+          "description": "Unsere Schafe",
+          "image": "/images/animals/cows/cow-group.jpg"
+        },
+        {
+          "categoryName": "Gemeinschaft",
+          "description": "Gemeinsam mit unseren Schafen",
+          "image": "/images/community/community-animal-people-2.jpg"
         },
         {
           "categoryName": "Tiere",
           "description": "Unsere Hühner",
-          "image": ""
+          "image": "/images/animals/chicken-duck-pute-group.jpg"
+        },
+        {
+          "categoryName": "Natur",
+          "description": "Claus beim Gärtnern",
+          "image": "/images/community/community-claus-gardening.jpg"
         }
       ]
     },

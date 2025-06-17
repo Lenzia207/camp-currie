@@ -25,9 +25,9 @@ export default function GallerySection({ title, categories }: GallerySectionProp
         {filteredCategories.map((category, idx) => (
           <div
             key={`${category.categoryName}-${idx}`}
-            className="bg-gray-300 rounded-lg aspect-square flex items-center justify-center"
+            className=" rounded-lg aspect-square flex items-center justify-center"
           >
-            {/* Später: <img src={category.image} alt={category.description} className="object-cover w-full h-full rounded-lg" /> */}
+            <img src={category.image} alt={category.description} className="object-cover w-full h-full rounded-lg" />
           </div>
         ))}
       </div>

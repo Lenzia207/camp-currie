@@ -3,13 +3,7 @@ import AppButton from "@/components/ui/Buttons/AppButton";
 import { theme } from "@/config/theme";
 import React from "react";
 import Link from "next/link";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, EffectFade } from "swiper/modules";
-import Image from "next/image";
-import "swiper/css";
-import "swiper/css/pagination";
-import "swiper/css/effect-fade";
-import ImageSwiper from "@/components/ImageSwiper/AppSwiper";
+import AppSwiper from "@/components/ImageSwiper/AppSwiper";
 
 interface InfoMediaSectionProps {
   reversed?: boolean;
@@ -50,7 +44,7 @@ export default function InfoMediaSection({
 
   const MediaColumn = (
     <div className="flex-1 lg:w-1/2 sm:w-1/3">
-      <ImageSwiper variant={"diashow"} images={images} />
+      <AppSwiper variant={"diashow"} images={images} />
     </div>
   );
 

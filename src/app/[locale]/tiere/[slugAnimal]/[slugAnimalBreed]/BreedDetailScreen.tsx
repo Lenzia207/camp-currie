@@ -29,7 +29,7 @@ export default function BreedDetailScreen({
 
   return (
     <div>
-      <HeaderBanner title={data.name} imageUrl={""} />
+      <HeaderBanner title={data.name} headerImage={data.image} />
       <DescriptionOverview description={data.description ?? ""} />
 
       <div className="px-20">

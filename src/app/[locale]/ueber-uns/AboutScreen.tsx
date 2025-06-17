@@ -12,7 +12,7 @@ interface AboutScreenProps {
 export default function AboutScreen({ data }: AboutScreenProps) {
   return (
     <div className="bg-background">
-      <HeaderBanner title={data.title} imageUrl={data.headerImage} />
+      <HeaderBanner {...data}/>
 
       <div className="px-10">
         <div className="my-20">
@@ -24,6 +24,7 @@ export default function AboutScreen({ data }: AboutScreenProps) {
           title={data.valueSection[0].title}
           description={data.valueSection[0].description}
           iconName={data.valueSection[0].icon}
+          image={data.valueSection[0].image}
         />
         <CurvedPath variant={"curve1"} />
 
@@ -32,6 +33,8 @@ export default function AboutScreen({ data }: AboutScreenProps) {
           title={data.valueSection[1].title}
           description={data.valueSection[1].description}
           iconName={data.valueSection[1].icon}
+          image={data.valueSection[1].image}
+
           reversed
         />
         <CurvedPath variant={"curve2"} />

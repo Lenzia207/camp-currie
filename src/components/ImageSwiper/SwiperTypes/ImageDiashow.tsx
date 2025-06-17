@@ -8,7 +8,7 @@ import "swiper/css/pagination";
 import "swiper/css/effect-fade";
 
 interface ImageDiashowProps {
-  images: string[];
+  images: string[] | null;
   className?: string | null;
 }
 

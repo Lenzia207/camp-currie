@@ -1,4 +1,5 @@
 import { getIconByName } from "@/app/utils/utils";
+import AppSwiper from "@/components/ImageSwiper/AppSwiper";
 import { theme } from "@/config/theme";
 import React from "react";
 
@@ -7,6 +8,7 @@ interface InfoSectionProps {
   descriptionType: "paragraph" | "list";
   description: string | string[]; // Can be either a string or array of strings
   iconName: string;
+  image?: string;
   reversed?: boolean;
 }
 
@@ -15,6 +17,7 @@ export default function InfoSection({
   descriptionType,
   description,
   iconName,
+  image,
   reversed,
 }: InfoSectionProps) {
   const Icon = getIconByName(iconName);
@@ -55,18 +58,23 @@ export default function InfoSection({
         </h3>
       </div>
 
-      <div className="text-black text-justify leading-relaxed whitespace-pre-line" style={theme.font.paragraph}>
+      <div
+        className="text-black text-justify leading-relaxed whitespace-pre-line"
+        style={theme.font.paragraph}
+      >
         {renderDescription()}
       </div>
     </div>
   );
 
   const imageSection = (
-    <div
-      className={`w-full md:w-1/2 bg-gray-300 ${
+    <img src={image ?? undefined} alt={image}
+      className={`w-full md:w-1/2 object-cover bg-gray-300 ${
         reversed ? "rounded-l-2xl" : "rounded-r-2xl"
       }`}
-    />
+    >
+      
+    </img>
   );
 
   return (

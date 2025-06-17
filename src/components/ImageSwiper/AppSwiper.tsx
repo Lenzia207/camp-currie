@@ -14,7 +14,7 @@ type CarouselSliderProps = {
 
 type DiashowProps = {
   variant: "diashow";
-  images: string[];
+  images: string[] | null;
   className?: string;
 };
 

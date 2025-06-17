@@ -1,12 +1,12 @@
 import { getIconByName } from "@/app/utils/utils";
-import AppSwiper from "@/components/ImageSwiper/AppSwiper";
 import { theme } from "@/config/theme";
+import Image from "next/image";
 import React from "react";
 
 interface InfoSectionProps {
   title: string;
   descriptionType: "paragraph" | "list";
-  description: string | string[]; // Can be either a string or array of strings
+  description: string | string[];
   iconName: string;
   image?: string;
   reversed?: boolean;
@@ -44,7 +44,7 @@ export default function InfoSection({
 
   const textSection = (
     <div
-      className={` md:w-1/2 bg-white px-8 py-20 ${
+      className={`md:w-1/2 bg-white px-8 py-20 ${
         reversed ? "rounded-r-2xl" : "rounded-l-2xl"
       }`}
     >
@@ -67,22 +67,25 @@ export default function InfoSection({
     </div>
   );
 
-  const imageSection = (
-    <img src={image ?? undefined} alt={image}
-      className={`w-full md:w-1/2 object-cover bg-gray-300 ${
+  const imageSection = image ? (
+    <div className={`relative w-full md:w-1/2 h-[30em] md:h-auto overflow-hidden ${
         reversed ? "rounded-l-2xl" : "rounded-r-2xl"
       }`}
     >
-      
-    </img>
-  );
+      <Image
+        src={image}
+        alt={title}
+        fill
+        sizes="(max-width: 768px) 100vw, 50vw"
+        className="object-cover"
+      />
+    </div>
+  ) : null;
 
   return (
-    <section className="min-h-[30em] flex flex-col md:flex-row">
-      <div className="flex flex-col md:flex-row w-full">
-        {reversed ? imageSection : textSection}
-        {reversed ? textSection : imageSection}
-      </div>
+    <section className="min-h-[30em] flex flex-col md:flex-row w-full">
+      {reversed ? imageSection : textSection}
+      {reversed ? textSection : imageSection}
     </section>
   );
 }

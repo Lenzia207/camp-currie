@@ -25,8 +25,8 @@ export default function ImageDiashow({ images, className }: ImageDiashowProps) {
       modules={[Autoplay, EffectFade]}
       className={`w-full h-full relative items-center justify-center ${className}`}
     >
-      {images?.map((image: string) => (
-        <SwiperSlide>
+      {images?.map((image: string, index) => (
+        <SwiperSlide key={index}>
           <div className="mb-14">
             <Image
               src={image}

@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import NewsItem from "./ui/NewsItem";
 import { NewsBlogs } from "../../news/types/news-types";
 import { formatDate } from "../../news/utils/date-formatter";
@@ -45,7 +44,7 @@ export default function NewsSection({
       swiper.navigation.init();
       swiper.navigation.update();
     }
-  }, [swiper, prevRef.current, nextRef.current]);
+  }, [swiper]);
 
   return (
     <SectionWrapper title={title} subTitle={subTitle}>

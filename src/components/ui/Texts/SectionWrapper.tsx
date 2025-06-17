@@ -1,4 +1,3 @@
-import { theme } from "@/config/theme";
 import TitleHeader from "../TitleHeader/TitleHeader";
 
 interface SectionWrapperProps {

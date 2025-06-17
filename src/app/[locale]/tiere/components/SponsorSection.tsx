@@ -1,11 +1,9 @@
-import { AnimalsPageData } from "../types/animals-types";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import BlobImage from "@/components/ui/BlobImage/BlobImage";
 import { theme } from "@/config/theme";
 import AppButton from "@/components/ui/Buttons/AppButton";
 import CurvedArrow from "@/components/ui/Arrows/CurvedArrow";
 import Link from "next/link";
-
 
 interface SponsorSectionProps {
   title: string;
@@ -43,15 +41,15 @@ export default function SponsorSection({
       </div>
       <div className="bg-white px-20">
         <p style={theme.font.paragraphLight}>{callToActionText}</p>
-          <Link href={href}>
-        <div className="py-20">
+        <Link href={href}>
+          <div className="py-20">
             <AppButton
               variant="general"
               text={buttonCallToAction}
               font={"titleSmall"}
             />
-        </div>
-          </Link>
+          </div>
+        </Link>
       </div>
       <div />
     </div>

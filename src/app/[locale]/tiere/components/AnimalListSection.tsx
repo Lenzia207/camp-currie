@@ -1,5 +1,5 @@
 import AppCard from "@/components/Cards/AppCards";
-import { Animal, AnimalsPageData } from "../types/animals-types";
+import { Animal } from "../types/animals-types";
 
 interface AnimalListSectionProps {
   animals: Animal[];

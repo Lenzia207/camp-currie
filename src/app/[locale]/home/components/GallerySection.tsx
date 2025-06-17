@@ -3,14 +3,19 @@ import React, { useState } from "react";
 import type { ImageGalleryCategory } from "../types/home-types";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 import CategoryFilter from "@/components/Filters/CategoryFilter";
+import Image from "next/image";
 
 interface GallerySectionProps {
   title: string;
   categories: ImageGalleryCategory[];
 }
 
-export default function GallerySection({ title, categories }: GallerySectionProps) {
-  const [filteredCategories, setFilteredCategories] = useState<ImageGalleryCategory[]>(categories);
+export default function GallerySection({
+  title,
+  categories,
+}: GallerySectionProps) {
+  const [filteredCategories, setFilteredCategories] =
+    useState<ImageGalleryCategory[]>(categories);
 
   return (
     <SectionWrapper title={title}>
@@ -25,9 +30,15 @@ export default function GallerySection({ title, categories }: GallerySectionProp
         {filteredCategories.map((category, idx) => (
           <div
             key={`${category.categoryName}-${idx}`}
-            className=" rounded-lg aspect-square flex items-center justify-center"
+            className="relative rounded-lg aspect-square overflow-hidden"
           >
-            <img src={category.image} alt={category.description} className="object-cover w-full h-full rounded-lg" />
+            <Image
+              src={category.image}
+              alt={category.description}
+              fill
+              sizes="(max-width: 640px) 100vw, 25vw"
+              className="object-cover w-full h-full rounded-lg"
+            />
           </div>
         ))}
       </div>

@@ -9,7 +9,7 @@ export default function Divider({
 }: DividerProps) {
   return (
     <div className={className}>
-      <div className={`w-full h-0.5 ${color}`} />
+      <div className={`w-full h-0.5 ${color} opacity-40`} />
     </div>
   );
 }

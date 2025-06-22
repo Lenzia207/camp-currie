@@ -3,30 +3,58 @@ import { theme } from "@/config/theme";
 import AppButton from "../ui/Buttons/AppButton";
 import { submitContactForm } from "@/app/[locale]/kontakt-formular/action/contact-action";
 import { useState } from "react";
+import { getSubjectOptions } from "./config/subject-options";
 
 // Define FormState type for better maintainability
 type FormState = {
   email: string;
   name: string;
-  subject: string;
+  subjectId: string;
   message: string;
 };
 
 // Define props interface for the component
-interface ContactFormProps {
+export interface ContactFormProps {
+  emailLabel: string;
+  nameLabel: string;
+  subjectLabel: string;
+  messageLabel: string;
+  submitButtonLabel: string;
+  loadingButtonLabel: string;
+  locale?: string; // Add locale prop
   onSubmit?: (data: FormData) => Promise<void>;
 }
 
-export default function ContactForm({ onSubmit }: ContactFormProps) {
+export default function ContactForm({
+  emailLabel,
+  nameLabel,
+  subjectLabel,
+  messageLabel,
+  submitButtonLabel,
+  loadingButtonLabel,
+  locale = "en", // Default to English if no locale provided
+  onSubmit,
+}: ContactFormProps) {
   // Local state for form submission status
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
   const [formValues, setFormValues] = useState<FormState>({
     email: "",
     name: "",
-    subject: "",
+    subjectId: "general",
     message: "",
   });
+
+  // Get localized subject options based on the provided locale
+  const subjectOptions = getSubjectOptions(locale);
+
+  // Get the actual email subject based on selected subject ID
+  const getEmailSubject = (subjectId: string): string => {
+    const selectedOption = subjectOptions.find(
+      (option) => option.id === subjectId
+    );
+    return selectedOption?.emailSubject || "Contact Form Submission";
+  };
 
   // Handle form submission
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
@@ -36,6 +64,12 @@ export default function ContactForm({ onSubmit }: ContactFormProps) {
 
     try {
       const formData = new FormData(event.currentTarget);
+
+      // Replace subject ID with actual email subject
+      const subjectId = formValues.subjectId;
+      formData.set("subject", getEmailSubject(subjectId));
+      // Save original subject ID for reference
+      formData.set("subjectId", subjectId);
 
       if (onSubmit) {
         // Use the prop if provided
@@ -50,7 +84,7 @@ export default function ContactForm({ onSubmit }: ContactFormProps) {
           setFormValues({
             email: "",
             name: "",
-            subject: "",
+            subjectId: "general",
             message: "",
           });
         }
@@ -65,7 +99,9 @@ export default function ContactForm({ onSubmit }: ContactFormProps) {
 
   // Handle form input changes
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<
+      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+    >
   ) => {
     const { name, value } = e.target;
     setFormValues((prev) => ({
@@ -87,7 +123,7 @@ export default function ContactForm({ onSubmit }: ContactFormProps) {
 
       <div className="space-y-2 flex flex-col">
         <label htmlFor="email" style={theme.font.titleSmall}>
-          Email
+          {emailLabel}
         </label>
         <input
           required
@@ -97,12 +133,13 @@ export default function ContactForm({ onSubmit }: ContactFormProps) {
           value={formValues.email}
           onChange={handleChange}
           className="p-2 border rounded-md"
+          style={theme.font.paragraph}
         />
       </div>
 
       <div className="space-y-2 flex flex-col">
         <label htmlFor="name" style={theme.font.titleSmall}>
-          Name
+          {nameLabel}
         </label>
         <input
           required
@@ -112,27 +149,34 @@ export default function ContactForm({ onSubmit }: ContactFormProps) {
           value={formValues.name}
           onChange={handleChange}
           className="p-2 border rounded-md"
+          style={theme.font.paragraph}
         />
       </div>
 
       <div className="space-y-2 flex flex-col">
-        <label htmlFor="subject" style={theme.font.titleSmall}>
-          Subject
+        <label htmlFor="subjectId" style={theme.font.titleSmall}>
+          {subjectLabel}
         </label>
-        <input
+        <select
           required
-          id="subject"
-          name="subject"
-          type="text"
-          value={formValues.subject}
+          id="subjectId"
+          name="subjectId"
+          value={formValues.subjectId}
           onChange={handleChange}
-          className="p-2 border rounded-md"
-        />
+          className="p-2 border rounded-md bg-white"
+          style={theme.font.paragraph}
+        >
+          {subjectOptions.map((option) => (
+            <option key={option.id} value={option.id}>
+              {option.display}
+            </option>
+          ))}
+        </select>
       </div>
 
       <div className="space-y-2 flex flex-col">
         <label htmlFor="message" style={theme.font.titleSmall}>
-          Message
+        {messageLabel}
         </label>
         <textarea
           required
@@ -140,8 +184,9 @@ export default function ContactForm({ onSubmit }: ContactFormProps) {
           name="message"
           value={formValues.message}
           onChange={handleChange}
-          className="w-full p-3 border rounded-md"
           rows={5}
+          className="w-full p-3 border rounded-md"
+          style={theme.font.paragraph}
         />
       </div>
 
@@ -149,7 +194,7 @@ export default function ContactForm({ onSubmit }: ContactFormProps) {
         variant="general"
         type="submit"
         value="Submit"
-        text={isSubmitting ? "Sending..." : "Send"}
+        text={isSubmitting ? loadingButtonLabel : submitButtonLabel}
         font="titleSmall"
         disabled={isSubmitting}
       />

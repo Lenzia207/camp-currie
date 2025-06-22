@@ -4,6 +4,7 @@ type ContactFormData = {
   email: string;
   name: string;
   subject: string;
+  subjectId?: string;
   message: string;
 };
 
@@ -16,6 +17,7 @@ export async function submitContactForm(
     const email = formData.get("email");
     const name = formData.get("name");
     const subject = formData.get("subject");
+    const subjectId = formData.get("subjectId"); // Get the selected subject ID
     const message = formData.get("message");
 
     // Check if all required fields are present
@@ -28,6 +30,7 @@ export async function submitContactForm(
       email: String(email),
       name: String(name),
       subject: String(subject),
+      subjectId: subjectId ? String(subjectId) : undefined,
       message: String(message),
     };
 
@@ -42,6 +45,9 @@ export async function submitContactForm(
 
     // Log the form data for debugging
     console.log("Form submission:", formValues);
+    console.log(
+      `Subject selected: ${formValues.subjectId}, Email subject: ${formValues.subject}`
+    );
 
     // Here you would typically send an email or save to database
     // For example: await sendEmail(formValues);

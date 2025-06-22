@@ -5,7 +5,7 @@ import AppCard from "@/components/Cards/AppCards";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
 import dynamic from "next/dynamic";
-import { ContactCard, VisitUsSectionData } from "./types/types";
+import { ContactCard, VisitUsSectionData } from "./types/contact-types";
 import FAQSection from "../home/components/FaqSection";
 import React from "react";
 import { processLinksInText } from "@/app/utils/processText/process-links-in-text";

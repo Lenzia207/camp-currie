@@ -1,4 +1,4 @@
-import { ContactPageData } from "../types/types";
+import { ContactPageData } from "../types/contact-types";
 
 /*
  * Fetches the translation data for the contact page.

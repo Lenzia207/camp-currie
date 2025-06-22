@@ -1,6 +1,6 @@
 import React from "react";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
-import { SocialMediaGroup } from "../types/types";
+import { SocialMediaGroup } from "../types/contact-types";
 import LogoImages from "@/components/ui/Images/LogoImages";
 
 interface VisitUsSectionProps {

@@ -15,6 +15,7 @@ type GeneralButtonProps = {
   [key: string]: unknown;
   variant: "general";
   type?: "button" | "submit" | "reset";
+  value?: string;
   onClick?: () => void;
   text: ReactNode;
   disabled?: boolean;

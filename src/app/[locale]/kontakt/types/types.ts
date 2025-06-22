@@ -9,7 +9,7 @@ export interface ContactPageData {
   contactCards: ContactCard[];
   locationTitle: string;
   locationDescription: string;
-  visitUsSection: VisitUsSection;
+  visitUsSection: VisitUsSectionData;
   faqSection: FAQSectionData;
 }
 
@@ -27,7 +27,7 @@ export interface ContactCard {
   iconHover?: string;
 }
 
-export interface VisitUsSection {
+export interface VisitUsSectionData {
   title: string;
   socialMedia: SocialMediaGroup;
 }

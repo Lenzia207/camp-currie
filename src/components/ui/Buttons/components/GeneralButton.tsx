@@ -5,6 +5,7 @@ import { ReactNode } from "react";
 interface GeneralButtonProps {
   [key: string]: unknown;
   type?: "button" | "submit" | "reset";
+  value?: string;
   onClick?: () => void;
   text: ReactNode;
   disabled?: boolean;
@@ -14,6 +15,7 @@ interface GeneralButtonProps {
 export default function GeneralButton({
   onClick,
   type = "button",
+  value,
   text,
   disabled,
   font = "titleSmall",
@@ -26,6 +28,7 @@ export default function GeneralButton({
       style={theme.font[font]}
       disabled={disabled}
       type={type}
+      value={value}
       {...props}
     >
       {text}

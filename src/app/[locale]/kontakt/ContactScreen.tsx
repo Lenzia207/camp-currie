@@ -5,11 +5,12 @@ import AppCard from "@/components/Cards/AppCards";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { theme } from "@/config/theme";
 import dynamic from "next/dynamic";
-import { ContactCard, ContactPageData } from "./types/types";
+import { ContactCard, VisitUsSectionData } from "./types/types";
 import FAQSection from "../home/components/FaqSection";
-import VisitUsSection from "./components/VisitUsSection";
 import React from "react";
 import { processLinksInText } from "@/app/utils/processText/process-links-in-text";
+import { FAQSectionData } from "../home/types/home-types";
+import VisitUsSection from "./components/VisitUsSection";
 
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/google-maps" title="google maps Icons">Google maps Icons erstellt von Freepik - Flaticon</a>
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/kopieren" title="kopieren Icons">Kopieren Icons erstellt von Pixel perfect - Flaticon</a>
@@ -21,16 +22,30 @@ const StreetMapNoSSR = dynamic(
 );
 
 interface KontaktScreenProps {
-  data: ContactPageData;
+  title: string;
+  description: string;
+  contactCards: ContactCard[];
+  locationTitle: string;
+  locationDescription: string;
+  visitUsSection: VisitUsSectionData;
+  faqSection: FAQSectionData;
 }
 
-export default function ContactScreen({ data }: KontaktScreenProps) {
+export default function ContactScreen({
+  title,
+  description,
+  contactCards,
+  locationTitle,
+  locationDescription,
+  visitUsSection,
+  faqSection,
+}: KontaktScreenProps) {
   return (
     <div>
-      <TitleHeader title={data.title} paragraph={data.description} centred />
+      <TitleHeader title={title} paragraph={description} centred />
 
       <div className="flex gap-10 justify-center items-stretch flex-wrap py-20">
-        {data.contactCards.map((card: ContactCard, id) => (
+        {contactCards.map((card: ContactCard, id) => (
           <AppCard
             key={id}
             variant="icon"
@@ -47,9 +62,9 @@ export default function ContactScreen({ data }: KontaktScreenProps) {
         ))}
       </div>
       <div className="flex flex-col px-20 mb-10">
-        <TitleHeader title={data.locationTitle} fontSize={"medium"} />
+        <TitleHeader title={locationTitle} fontSize={"medium"} />
         <div className="whitespace-pre-line" style={theme.font.paragraph}>
-          {processLinksInText(data.locationDescription, {
+          {processLinksInText(locationDescription, {
             manualLink: {
               searchText: "Ottenschlag 16, 4372 Sankt Georgen am Walde",
               href: "https://www.google.com/maps/place/Ottenschlag+16,+4372+Ottenschlag/@48.3924642,14.8856346,17z",
@@ -62,8 +77,8 @@ export default function ContactScreen({ data }: KontaktScreenProps) {
       <CookieGate>
         <StreetMapNoSSR />
       </CookieGate>
-      <VisitUsSection {...data.visitUsSection} />
-      <FAQSection {...data.faqSection} />
+      <VisitUsSection {...visitUsSection} />
+      <FAQSection {...faqSection} />
     </div>
   );
 }

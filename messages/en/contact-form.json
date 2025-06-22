@@ -1,0 +1,41 @@
+{
+  "ContactForm": {
+    "title": "Contact Form",
+    "description": "Please fill out the form below to contact us.",
+    "nameLabel": "Your Name",
+    "emailLabel": "Your Email Address",
+    "subjectLabel": "Subject",
+    "messageLabel": "Your Message",
+    "submitButtonLabel": "Submit",
+    "loadingButtonLabel": "Sending...",
+    "successMessage": "Thank you for your message! We will get back to you as soon as possible.",
+    "errorMessage": "There was a problem sending your message. Please try again later.",
+    "subjectOptions": [
+      {
+        "id": "general",
+        "display": "General Inquiry",
+        "emailSubject": "General Inquiry about Camp Currie"
+      },
+      {
+        "id": "join",
+        "display": "Join Camp Currie",
+        "emailSubject": "Membership Request | Camp Currie"
+      },
+      {
+        "id": "volunteer",
+        "display": "Volunteer Work",
+        "emailSubject": "Volunteer Work | Camp Currie"
+      },
+      {
+        "id": "farm",
+        "display": "Purchase Farm Products",
+        "emailSubject": "Inquiry about Farm Products | Camp Currie"
+      },
+      {
+        "id": "animals",
+        "display": "Animal Sponsorship",
+        "emailSubject": "Inquiry about Animal Sponsorship | Camp Currie"
+      }
+    ]
+  }
+}

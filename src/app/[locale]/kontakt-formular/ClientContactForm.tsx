@@ -85,11 +85,7 @@ export default function ClientContactForm({
         </div>
       )}
 
-      <ContactFormNoSSR
-        onSubmit={onSubmit}
-        locale={locale}
-        {...props}
-      />
+      <ContactFormNoSSR onSubmit={onSubmit} locale={locale} {...props} />
     </div>
   );
 }

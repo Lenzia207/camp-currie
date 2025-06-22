@@ -1,3 +1,4 @@
+"use client";
 import { theme } from "@/config/theme";
 import DescriptionSection from "./components/DescriptionSection";
 import JoinOptionsSection from "./components/JoinOptionsSection";
@@ -8,9 +9,9 @@ import AppButton from "@/components/ui/Buttons/AppButton";
 
 interface JoinScreenProps {
   data: JoinPageData;
-  locale?: string;
+  locale: string;
 }
-export default function JoinScreen({ data }: JoinScreenProps) {
+export default function JoinScreen({ data, locale }: JoinScreenProps) {
   const dataDescriptionSection = data.descriptionSection;
   const dataJoinOptionsSection = data.joinOptionsSection;
   const dataJoinProcessSection = data.joinProcessSection;
@@ -18,7 +19,7 @@ export default function JoinScreen({ data }: JoinScreenProps) {
   return (
     <div className="bg-white">
       <div className="flex flex-col items-center">
-        <HeaderBanner {...data}/>
+        <HeaderBanner {...data} />
       </div>
 
       <DescriptionSection
@@ -45,6 +46,9 @@ export default function JoinScreen({ data }: JoinScreenProps) {
           type={"button"}
           text={data.callToActionButton}
           font={"titleSmall"}
+          onClick={() => {
+            window.location.href = `/${locale}/kontakt-formular`;
+          }}
         />
       </div>
     </div>

@@ -3,7 +3,7 @@ import { theme } from "@/config/theme";
 import AppButton from "../ui/Buttons/AppButton";
 import { submitContactForm } from "@/app/[locale]/kontakt-formular/action/contact-action";
 import { useState } from "react";
-import { getSubjectOptions } from "./config/subject-options";
+import { SubjectOptions } from "@/app/[locale]/kontakt-formular/types/contact-form-types";
 
 // Define FormState type for better maintainability
 type FormState = {
@@ -21,7 +21,8 @@ export interface ContactFormProps {
   messageLabel: string;
   submitButtonLabel: string;
   loadingButtonLabel: string;
-  locale?: string; // Add locale prop
+  locale?: string;
+  subjectOptions: SubjectOptions[];
   onSubmit?: (data: FormData) => Promise<void>;
 }
 
@@ -32,7 +33,7 @@ export default function ContactForm({
   messageLabel,
   submitButtonLabel,
   loadingButtonLabel,
-  locale = "en", // Default to English if no locale provided
+  subjectOptions,
   onSubmit,
 }: ContactFormProps) {
   // Local state for form submission status
@@ -41,12 +42,10 @@ export default function ContactForm({
   const [formValues, setFormValues] = useState<FormState>({
     email: "",
     name: "",
-    subjectId: "general",
+    subjectId:
+      subjectOptions.length > 0 ? subjectOptions[0].id : "general", // Set default based on available options
     message: "",
   });
-
-  // Get localized subject options based on the provided locale
-  const subjectOptions = getSubjectOptions(locale);
 
   // Get the actual email subject based on selected subject ID
   const getEmailSubject = (subjectId: string): string => {
@@ -122,7 +121,7 @@ export default function ContactForm({
       )}
 
       <div className="space-y-2 flex flex-col">
-        <label htmlFor="email" style={theme.font.titleSmall}>
+        <label htmlFor="email" className="text-black" style={theme.font.titleSmall}>
           {emailLabel}
         </label>
         <input
@@ -132,13 +131,13 @@ export default function ContactForm({
           type="email"
           value={formValues.email}
           onChange={handleChange}
-          className="p-2 border rounded-md"
+          className="p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-yellow"
           style={theme.font.paragraph}
         />
       </div>
 
       <div className="space-y-2 flex flex-col">
-        <label htmlFor="name" style={theme.font.titleSmall}>
+        <label htmlFor="name" className="text-black" style={theme.font.titleSmall}>
           {nameLabel}
         </label>
         <input
@@ -148,13 +147,14 @@ export default function ContactForm({
           type="text"
           value={formValues.name}
           onChange={handleChange}
-          className="p-2 border rounded-md"
+          className="p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-yellow"
           style={theme.font.paragraph}
+          
         />
       </div>
 
       <div className="space-y-2 flex flex-col">
-        <label htmlFor="subjectId" style={theme.font.titleSmall}>
+        <label htmlFor="subjectId" className="text-black" style={theme.font.titleSmall}>
           {subjectLabel}
         </label>
         <select
@@ -163,7 +163,7 @@ export default function ContactForm({
           name="subjectId"
           value={formValues.subjectId}
           onChange={handleChange}
-          className="p-2 border rounded-md bg-white"
+          className="p-2 border rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-yellow"
           style={theme.font.paragraph}
         >
           {subjectOptions.map((option) => (
@@ -175,8 +175,8 @@ export default function ContactForm({
       </div>
 
       <div className="space-y-2 flex flex-col">
-        <label htmlFor="message" style={theme.font.titleSmall}>
-        {messageLabel}
+        <label htmlFor="message" className="text-black" style={theme.font.titleSmall}>
+          {messageLabel}
         </label>
         <textarea
           required
@@ -185,7 +185,7 @@ export default function ContactForm({
           value={formValues.message}
           onChange={handleChange}
           rows={5}
-          className="w-full p-3 border rounded-md"
+          className="w-full p-3 text-black border rounded-md focus:outline-none focus:ring-2 focus:ring-yellow"
           style={theme.font.paragraph}
         />
       </div>

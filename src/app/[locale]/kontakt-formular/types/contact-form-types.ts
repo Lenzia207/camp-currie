@@ -12,4 +12,11 @@ export interface ContactFormData {
   loadingButtonLabel: string;
   successMessage: string;
   errorMessage: string;
+  subjectOptions: SubjectOptions[];
+}
+
+export interface SubjectOptions {
+  id: string;
+  display: string;
+  emailSubject: string;
 }

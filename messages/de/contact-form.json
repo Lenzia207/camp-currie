@@ -1,14 +1,41 @@
 {
-    "ContactForm": {
-        "title": "Kontaktformular",
-        "description": "Bitte füllen Sie das folgende Formular aus, um uns zu kontaktieren.",
-        "nameLabel": "Ihr Name",
-        "emailLabel": "Ihre E-Mail-Adresse",
-        "subjectLabel": "Betreff",
-        "messageLabel": "Ihre Nachricht",
-        "submitButtonLabel": "Absenden",
-        "loadingButtonLabel": "Wird gesendet...",
-        "successMessage": "Vielen Dank für Ihre Nachricht! Wir werden uns so schnell wie möglich bei Ihnen melden.",
-        "errorMessage": "Es gab ein Problem beim Senden Ihrer Nachricht. Bitte versuchen Sie es später erneut."
-    }
+  "ContactForm": {
+    "title": "Kontaktformular",
+    "description": "Bitte füllen Sie das folgende Formular aus, um uns zu kontaktieren.",
+    "nameLabel": "Ihr Name",
+    "emailLabel": "Ihre E-Mail-Adresse",
+    "subjectLabel": "Betreff",
+    "messageLabel": "Ihre Nachricht",
+    "submitButtonLabel": "Absenden",
+    "loadingButtonLabel": "Wird gesendet...",
+    "successMessage": "Vielen Dank für Ihre Nachricht! Wir werden uns so schnell wie möglich bei Ihnen melden.",
+    "errorMessage": "Es gab ein Problem beim Senden Ihrer Nachricht. Bitte versuchen Sie es später erneut.",
+    "subjectOptions": [
+      {
+        "id": "general",
+        "display": "Allgemeine Anfrage",
+        "emailSubject": "Allgemeine Anfrage zu Camp Currie"
+      },
+      {
+        "id": "join",
+        "display": "Mitglied werden",
+        "emailSubject": "Mitgliedschaftsanfrage | Camp Currie"
+      },
+      {
+        "id": "volunteer",
+        "display": "Freiwilligenarbeit",
+        "emailSubject": "Freiwilligenarbeit | Camp Currie"
+      },
+      {
+        "id": "farm",
+        "display": "Kauf von Bauernhofprodukten",
+        "emailSubject": "Anfrage zu Bauernhofprodukten | Camp Currie"
+      },
+      {
+        "id": "animals",
+        "display": "Tierpatenschaft",
+        "emailSubject": "Anfrage zu einer Tierpatenschaft | Camp Currie"
+      }
+    ]
+  }
 }

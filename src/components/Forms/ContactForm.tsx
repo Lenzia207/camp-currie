@@ -4,6 +4,10 @@ import AppButton from "../ui/Buttons/AppButton";
 import { submitContactForm } from "@/app/[locale]/kontakt-formular/action/contact-action";
 import { useState } from "react";
 import { SubjectOptions } from "@/app/[locale]/kontakt-formular/types/contact-form-types";
+import AppLabel from "./components/AppLabel";
+import AppInput from "./components/AppInput";
+import AppSelection from "./components/AppSelection";
+import AppTextarea from "./components/AppTextarea";
 
 // Define FormState type for better maintainability
 type FormState = {
@@ -42,8 +46,7 @@ export default function ContactForm({
   const [formValues, setFormValues] = useState<FormState>({
     email: "",
     name: "",
-    subjectId:
-      subjectOptions.length > 0 ? subjectOptions[0].id : "general", // Set default based on available options
+    subjectId: subjectOptions.length > 0 ? subjectOptions[0].id : "general", // Set default based on available options
     message: "",
   });
 
@@ -121,72 +124,47 @@ export default function ContactForm({
       )}
 
       <div className="space-y-2 flex flex-col">
-        <label htmlFor="email" className="text-black" style={theme.font.titleSmall}>
-          {emailLabel}
-        </label>
-        <input
+        <AppLabel htmlFor="email" messageLabel={emailLabel} />
+        <AppInput
           required
-          id="email"
-          name="email"
-          type="email"
+          inputName="email"
           value={formValues.email}
           onChange={handleChange}
-          className="p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-yellow"
-          style={theme.font.paragraph}
         />
       </div>
 
       <div className="space-y-2 flex flex-col">
-        <label htmlFor="name" className="text-black" style={theme.font.titleSmall}>
-          {nameLabel}
-        </label>
-        <input
+        <AppLabel htmlFor="name" messageLabel={nameLabel} />
+        <AppInput
           required
-          id="name"
-          name="name"
-          type="text"
+          inputName="name"
           value={formValues.name}
           onChange={handleChange}
-          className="p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-yellow"
-          style={theme.font.paragraph}
-          
         />
       </div>
 
       <div className="space-y-2 flex flex-col">
-        <label htmlFor="subjectId" className="text-black" style={theme.font.titleSmall}>
-          {subjectLabel}
-        </label>
-        <select
-          required
-          id="subjectId"
-          name="subjectId"
+        <AppLabel htmlFor="subjectId" messageLabel={subjectLabel} />
+        <AppSelection
+          inputName="subjectId"
           value={formValues.subjectId}
           onChange={handleChange}
-          className="p-2 border rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-yellow"
-          style={theme.font.paragraph}
         >
           {subjectOptions.map((option) => (
             <option key={option.id} value={option.id}>
               {option.display}
             </option>
           ))}
-        </select>
+        </AppSelection>
       </div>
 
       <div className="space-y-2 flex flex-col">
-        <label htmlFor="message" className="text-black" style={theme.font.titleSmall}>
-          {messageLabel}
-        </label>
-        <textarea
+        <AppLabel htmlFor="message" messageLabel={messageLabel} />
+        <AppTextarea
           required
-          id="message"
-          name="message"
+          inputName={"message"}
           value={formValues.message}
           onChange={handleChange}
-          rows={5}
-          className="w-full p-3 text-black border rounded-md focus:outline-none focus:ring-2 focus:ring-yellow"
-          style={theme.font.paragraph}
         />
       </div>
 

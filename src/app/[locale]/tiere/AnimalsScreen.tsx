@@ -21,7 +21,7 @@ export default function AnimalsScreen({ data, locale }: AnimalsScreenProps) {
         <GallerySection {...data.gallerySection} />
       </div>
 
-      <SponsorSection {...data.sponsorSection} />
+      <SponsorSection {...data.sponsorSection} locale={locale} />
     </div>
   );
 }

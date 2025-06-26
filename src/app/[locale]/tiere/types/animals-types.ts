@@ -49,17 +49,11 @@ export interface GallerySection {
   imageAnimals: string[];
 }
 
-// export interface ImageAnimal {
-//   image: string;
-//   description: string;
-// }
-
 // Sponsor section for the animals page
 export interface SponsorSection {
   title: string;
   description: string;
   image: string;
-  href: string;
   callToActionText: string;
   buttonCallToAction: string;
 }

@@ -1,3 +1,5 @@
+"use client";
+
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import BlobImage from "@/components/ui/BlobImage/BlobImage";
 import { theme } from "@/config/theme";
@@ -11,7 +13,7 @@ interface SponsorSectionProps {
   image: string;
   callToActionText: string;
   buttonCallToAction: string;
-  href: string;
+  locale: string;
 }
 
 export default function SponsorSection({
@@ -20,8 +22,10 @@ export default function SponsorSection({
   image,
   callToActionText,
   buttonCallToAction,
-  href,
+  locale,
 }: SponsorSectionProps) {
+  const navContactForm = `/${locale}/kontakt-formular`;
+
   return (
     <div className="pt-20 bg-white">
       <div className="relative flex justify-between px-20">
@@ -41,15 +45,17 @@ export default function SponsorSection({
       </div>
       <div className="bg-white px-20">
         <p style={theme.font.paragraphLight}>{callToActionText}</p>
-        <Link href={href}>
-          <div className="py-20">
-            <AppButton
-              variant="general"
-              text={buttonCallToAction}
-              font={"titleSmall"}
-            />
-          </div>
-        </Link>
+
+        <div className="py-20">
+          <AppButton
+            variant="general"
+            text={buttonCallToAction}
+            font={"titleSmall"}
+            onClick={() => {
+              window.open(navContactForm, "_blank", "noopener,noreferrer");
+            }}
+          />
+        </div>
       </div>
       <div />
     </div>

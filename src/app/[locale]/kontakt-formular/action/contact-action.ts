@@ -21,7 +21,7 @@ export async function submitContactForm(
     const message = formData.get("message");
 
     // Check if all required fields are present
-    if (!email || !name || !subject || !message) {
+    if (!email || !name || !message) {
       return "Error: All fields are required";
     }
 
@@ -42,15 +42,6 @@ export async function submitContactForm(
 
     // Simulate a delay for the action (as in your original code)
     await new Promise((resolve) => setTimeout(resolve, 1000));
-
-    // Log the form data for debugging
-    console.log("Form submission:", formValues);
-    console.log(
-      `Subject selected: ${formValues.subjectId}, Email subject: ${formValues.subject}`
-    );
-
-    // Here you would typically send an email or save to database
-    // For example: await sendEmail(formValues);
 
     return "Success: Your message has been sent. We'll get back to you soon!";
   } catch (error) {

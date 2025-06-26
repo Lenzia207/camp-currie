@@ -47,7 +47,7 @@ inside the .json file add the new content
 
 For new pages which will lead to ad a new locale file its important to add the new file to the request.ts
 ``
- messages: {
+messages: {
       ...(await import(`../../messages/${locale}/common.json`)).default,
       ...(await import(`../../messages/${locale}/home.json`)).default,
       ...(await import(`../../messages/${locale}/about.json`)).default,
@@ -63,3 +63,7 @@ For new pages which will lead to ad a new locale file its important to add the n
 - Create new folder with the corresponding language (like "fr") and apply the files to it.
 - Apply changes in routing.ts for navigation
 - Add new langugae in middleware.ts
+
+## Contact Form
+
+Contact form is used by [Formspree](https://formspree.io/)

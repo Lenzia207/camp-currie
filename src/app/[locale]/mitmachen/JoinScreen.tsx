@@ -16,6 +16,8 @@ export default function JoinScreen({ data, locale }: JoinScreenProps) {
   const dataJoinOptionsSection = data.joinOptionsSection;
   const dataJoinProcessSection = data.joinProcessSection;
 
+  const navContactForm = `/${locale}/kontakt-formular`;
+
   return (
     <div className="bg-white">
       <div className="flex flex-col items-center">
@@ -47,7 +49,7 @@ export default function JoinScreen({ data, locale }: JoinScreenProps) {
           text={data.callToActionButton}
           font={"titleSmall"}
           onClick={() => {
-            window.location.href = `/${locale}/kontakt-formular`;
+            window.open(navContactForm, "_blank", "noopener,noreferrer");
           }}
         />
       </div>

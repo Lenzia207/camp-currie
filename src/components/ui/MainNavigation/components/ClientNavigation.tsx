@@ -1,6 +1,5 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import { navigationClass } from "../MainNavigationUI";
 import NavItems from "../components/NavItems";
 import HamburgerMenu from "../components/HamburgerMenu";
 import AppLogo from "../components/AppLogo";
@@ -8,9 +7,9 @@ import { routing } from "@/i18n/routing";
 
 interface ClientNavigationProps {
   navItems: ReadonlyArray<{
-      href: keyof typeof routing.pathnames;
-      label: string;
-    }>;
+    href: keyof typeof routing.pathnames;
+    label: string;
+  }>;
 }
 
 export default function ClientNavigation({ navItems }: ClientNavigationProps) {
@@ -36,7 +35,7 @@ export default function ClientNavigation({ navItems }: ClientNavigationProps) {
 
   return (
     <nav
-      className={`${navigationClass} sticky top-0 z-50 transition-all duration-300 ${
+      className={`flex items-center justify-between h-18 px-5 bg-white bg-opacity-50relative sticky top-0 z-50 transition-all duration-300 ${
         isSticky ? "bg-white shadow-md" : "bg-transparent"
       }`}
       id="content"

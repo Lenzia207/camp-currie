@@ -20,8 +20,7 @@ export default function AppTextarea({
       value={value}
       onChange={onChange}
       rows={5}
-      className="w-full p-3 text-black border rounded-md focus:outline-none focus:ring-2 focus:ring-yellow"
-      style={theme.font.paragraph}
+      className="w-full p-3 paragraph text-black border rounded-md focus:outline-none focus:ring-2 focus:ring-yellow"
     />
   );
 }

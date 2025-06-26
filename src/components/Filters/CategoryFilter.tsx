@@ -8,6 +8,7 @@ interface CategoryFilterProps<T> {
   onFilterChange: (filtered: T[]) => void;
   defaultCategory?: string;
   allCategoryLabel?: string;
+  bgTag?: string;
 }
 
 export default function CategoryFilter<T>({
@@ -16,6 +17,7 @@ export default function CategoryFilter<T>({
   onFilterChange,
   defaultCategory = "Alle",
   allCategoryLabel = "Alle",
+  bgTag= "bg-white"
 }: CategoryFilterProps<T>) {
   const [selected, setSelected] = useState<string>(defaultCategory);
 
@@ -44,7 +46,7 @@ export default function CategoryFilter<T>({
             ${
               selected === category
                 ? "bg-primary text-white hover:bg-primary/80"
-                : "bg-white text-primary hover:bg-primary/10"
+                : `${bgTag} text-primary hover:bg-primary/10`
             } transition-colors duration-200`}
         >
           {category}

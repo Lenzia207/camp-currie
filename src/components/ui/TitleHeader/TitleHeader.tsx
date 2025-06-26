@@ -4,7 +4,7 @@ interface TitleHeaderProps {
   title: React.ReactNode;
   subTitle?: React.ReactNode;
   paragraph?: React.ReactNode;
-  fontSize?: "large" | "medium" | "small";
+  textColor?: string;
   centred?: boolean;
 }
 
@@ -12,39 +12,28 @@ export default function TitleHeader({
   title,
   subTitle,
   paragraph,
-  fontSize = "large",
+  textColor = "text-black",
   centred = false,
 }: Readonly<TitleHeaderProps>) {
-  const getTitleStyle = () => {
-    switch (fontSize) {
-      case "small":
-        return theme.font.titleMediumSmall;
-      case "large":
-        return theme.font.titleLarge;
-      default:
-        return theme.font.titleMedium;
-    }
-  };
-
-  const getSubtitleStyle = () => {
-    switch (fontSize) {
-      case "small":
-        return theme.font.titleAnnie;
-      case "large":
-        return theme.font.titleLargeAnnie;
-      default:
-        return theme.font.titleLargeAnnie;
-    }
-  };
-
   return (
-    <div className={`flex flex-col ${centred ? "items-center" : ""} py-10  gap-10`}>
-      <div className={`pb-4 text-black ${centred ? "text-center" : ""}`}>
-        <h1 style={getTitleStyle()}>{title}</h1>
-        {subTitle && <p style={getSubtitleStyle()}>{subTitle}</p>}
+    <div
+      className={`flex flex-col mb-8 lg:mb-10 gap-6 lg:gap-10 
+        ${centred ? "items-center" : ""}`}
+    >
+      <div className={`${textColor} ${centred ? "text-center" : ""}`}>
+        <h1 className={"title-md lg:title-lg"}>{title}</h1>
+        {subTitle && (
+          <p className={"title-annie-md lg:title-annie-lg"}>{subTitle}</p>
+        )}
       </div>
 
-      {paragraph && <p className="px-20" style={theme.font.paragraph}>{paragraph}</p>}
+      {paragraph && (
+        <p
+          className={`paragraph ${textColor} leading-relaxed whitespace-pre-line text-justify`}
+        >
+          {paragraph}
+        </p>
+      )}
     </div>
   );
 }

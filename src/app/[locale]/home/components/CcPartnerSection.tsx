@@ -15,7 +15,7 @@ export default function CcPartnerSection({
   if (!ccPartners) return null;
 
   return (
-    <div className="bg-white pb-10">
+    <div className="bg-white py-10">
       <TitleHeader title={title} centred />
       <AppBanner data={ccPartners} type={"image"} />
     </div>

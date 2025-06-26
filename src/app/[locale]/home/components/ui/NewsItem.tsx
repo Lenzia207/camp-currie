@@ -22,7 +22,7 @@ export default function NewsItem({ image, date, title, href }: NewsItemProps) {
             height={1080}
             className="rounded-t-2xl"
           />
-          <div className="p-8">
+          <div className="p-4 lg:p-8">
             <p className="text-black mb-5" style={theme.font.paragraphLight}>
               {date}
             </p>

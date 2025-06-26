@@ -2,6 +2,7 @@
 import { theme } from "@/config/theme";
 import AppButton from "@/components/ui/Buttons/AppButton";
 import Link from "next/link";
+import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 
 interface CommunitySectionProps {
   title: string;
@@ -21,34 +22,20 @@ export default function CommunitySection({
   locale,
 }: CommunitySectionProps) {
   return (
-    <header className="flex flex-col bg-background text-center p-16 space-y-16">
-      <header>
-        <h1 className="text-black" style={theme.font.titleLarge}>
-          {title}
-        </h1>
+    <header className="flex flex-col bg-background text-center p-4 lg:p-16 space-y-8 lg:space-y-16">
+      <TitleHeader title={title} subTitle={subTitle} />
 
-        <span className=" text-black" style={theme.font.titleLargeAnnie}>
-          {subTitle}
-        </span>
-      </header>
-
-      <div className="flex flex-row gap-10 px-20">
-        <p
-          className="flex-1 text-black text-justify"
-          style={theme.font.paragraph}
-        >
+      <div className="flex flex-col lg:flex-row gap-10 p-2 lg:px-20">
+        <p className="flex-1 paragraph text-black text-justify">
           {description}
         </p>
 
-        <div className="flex-1 bg-gray-300 rounded-lg flex items-center justify-center w-full min-h-[570px]">
+        <div className="flex flex-1 bg-gray-300 rounded-lg  items-center justify-center w-full min-h-[570px]">
           <span className="text-xl text-gray-600">Animation</span>
         </div>
       </div>
 
-      <p
-        className="mt-4 text-xl px-20 md text-black"
-        style={theme.font.paragraph}
-      >
+      <p className="mt-4 px-2 lg:text-center lg:px-20 paragraph text-justify text-black">
         {callToActionText}
       </p>
 

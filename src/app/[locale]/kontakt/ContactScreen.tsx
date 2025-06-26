@@ -62,8 +62,8 @@ export default function ContactScreen({
         ))}
       </div>
       <div className="flex flex-col px-20 mb-10">
-        <TitleHeader title={locationTitle} fontSize={"medium"} />
-        <div className="whitespace-pre-line" style={theme.font.paragraph}>
+        <TitleHeader title={locationTitle}/>
+        <div className="paragraph whitespace-pre-line">
           {processLinksInText(locationDescription, {
             manualLink: {
               searchText: "Ottenschlag 16, 4372 Sankt Georgen am Walde",

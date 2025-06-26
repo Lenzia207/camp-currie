@@ -30,8 +30,7 @@ export default function CardGridSection({
             {title}
           </h3>
           <p
-            className="text-black leading-relaxed whitespace-pre-line"
-            style={theme.font.paragraph}
+            className="paragraph text-black leading-relaxed whitespace-pre-line"
           >
             {processLinksInText(description, { autoDetectUrls: true })}
           </p>

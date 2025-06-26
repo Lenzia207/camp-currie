@@ -50,10 +50,7 @@ export default function BlogItem({
           >
             {title}
           </h2>
-          <p
-            className="text-black mb-6 line-clamp-3"
-            style={theme.font.paragraph}
-          >
+          <p className="mb-6 line-clamp-3 paragraph text-black">
             {description}
           </p>
         </div>

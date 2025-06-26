@@ -9,12 +9,11 @@ interface InfoRowProps {
 export default function InfoRow({ title, description, reverse }: InfoRowProps) {
   return (
     <div
-      className={`flex md:flex-row w-full gap-8   ${
+      className={`flex md:flex-row w-full gap-8 paragraph ${
         reverse
           ? "flex-col-reverse md:flex-row-reverse"
           : "flex-col md:flex-row"
       }`}
-      style={theme.font.paragraph}
     >
       {/* Title */}
       <div className="flex-grow basis-1/3 flex items-center justify-center">

@@ -1,6 +1,7 @@
 import AppCard from "@/components/Cards/AppCards";
 import { theme } from "@/config/theme";
 import { ValueCard } from "../../ueber-uns/types/types";
+import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 
 interface AboutSectionProps {
   title: string;
@@ -16,21 +17,14 @@ export default function AboutSection({
   locale,
 }: AboutSectionProps) {
   return (
-    <header className="flex flex-col bg-primary text-center p-16 space-y-16">
-      {title && (
-        <h1
-          className="font-anton text-7xl text-white"
-          style={theme.font.titleLarge}
-        >
-          {title}
-        </h1>
+    <header className="flex flex-col bg-primary text-center py-10  px-4 sm:px-8 md:px-12 lg:px-16 space-y-8 lg:space-y-16">
+      {title && description && (
+        <TitleHeader
+          title={title}
+          textColor="text-white"
+          paragraph={description}
+        />
       )}
-      {description && (
-        <p className="mt-4 px-20 md text-white" style={theme.font.paragraph}>
-          {description}
-        </p>
-      )}
-
       {valueSection.length > 0 && locale && (
         <div className="flex gap-10 justify-center items-stretch flex-wrap">
           {valueSection.map((card, id) => (

@@ -43,10 +43,7 @@ export default function BreedDetailScreen({
           <div>
             <div className="flex flex-col items-center justify-center pt-10 pb-20">
               <TitleHeader title={data.shop.orderTitle} />
-              <p
-                className="text-black text-center"
-                style={theme.font.paragraph}
-              >
+              <p className="paragraph text-black text-center">
                 {data.shop.orderDescription}
               </p>
             </div>
@@ -69,10 +66,7 @@ export default function BreedDetailScreen({
             <Divider />
           </div>
         )}
-        <TitleHeader
-          title={`Weitere ${animalData.name}-Rassen`}
-          fontSize="medium"
-        />
+        <TitleHeader title={`Weitere ${animalData.name}-Rassen`} />
 
         <AppBanner data={otherBreeds} href={hrefOtherBreed} />
       </div>

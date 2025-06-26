@@ -27,7 +27,7 @@ export default async function HomeScreen({ data, locale }: HomeScreenProps) {
         {...data?.hofSection}
         btnHref={`/${locale}/haus-und-hof`}
       />
-      <Divider className="px-20 bg-white" />
+      <Divider className="px-8 lg:px-20 bg-white" />
       <InfoMediaSection
         {...data?.animalSection}
         btnHref={`/${locale}/tiere`}

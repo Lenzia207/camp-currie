@@ -25,7 +25,7 @@ export default function InfoSection({
   const renderDescription = () => {
     if (descriptionType === "list" && Array.isArray(description)) {
       return (
-        <ul className="list-disc pl-4 space-y-2" style={theme.font.paragraph}>
+        <ul className="list-disc pl-4 space-y-2 paragraph">
           {description.map((item, index) => (
             <li key={index} className="text-black">
               {item}
@@ -36,7 +36,7 @@ export default function InfoSection({
     }
 
     return (
-      <div className="text-black leading-relaxed" style={theme.font.paragraph}>
+      <div className="paragraph text-black leading-relaxed">
         {description as string}
       </div>
     );
@@ -58,17 +58,15 @@ export default function InfoSection({
         </h3>
       </div>
 
-      <div
-        className="text-black text-justify leading-relaxed whitespace-pre-line"
-        style={theme.font.paragraph}
-      >
+      <div className="paragraph text-black text-justify leading-relaxed whitespace-pre-line">
         {renderDescription()}
       </div>
     </div>
   );
 
   const imageSection = image ? (
-    <div className={`relative w-full md:w-1/2 h-[30em] md:h-auto overflow-hidden ${
+    <div
+      className={`relative w-full md:w-1/2 h-[30em] md:h-auto overflow-hidden ${
         reversed ? "rounded-l-2xl" : "rounded-r-2xl"
       }`}
     >

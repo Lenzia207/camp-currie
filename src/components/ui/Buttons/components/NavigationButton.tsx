@@ -23,7 +23,7 @@ export default function NavigationButton({
       <button
         ref={ref}
         onClick={onClick}
-        className="px-2 py-2 rounded-full transition-colors"
+        className="p-0 lg:p-2 rounded-full transition-colors"
         style={theme.font.paragraphSemiBold}
       >
         {Icon && <Icon size={50} className="text-black mb-4" />}

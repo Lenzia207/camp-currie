@@ -1,9 +1,9 @@
 "use client";
 import AppButton from "@/components/ui/Buttons/AppButton";
 import { theme } from "@/config/theme";
-import React from "react";
 import Link from "next/link";
 import AppSwiper from "@/components/ImageSwiper/AppSwiper";
+import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 
 interface InfoMediaSectionProps {
   reversed?: boolean;
@@ -13,6 +13,7 @@ interface InfoMediaSectionProps {
   btnHref: string;
   btnText: string;
 }
+
 export default function InfoMediaSection({
   title,
   description,
@@ -21,37 +22,48 @@ export default function InfoMediaSection({
   images,
   reversed,
 }: InfoMediaSectionProps) {
-  const TextColumn = (
-    <div className="flex-1 flex flex-col justify-between">
-      <div>
-        <h2 className="text-black" style={theme.font.titleLarge}>
-          {title}
-        </h2>
-        <div className="w-16 border-b-2 border-gray-800 mt-1 mb-6"></div>
-        <p
-          className="text-black mb-6 leading-relaxed whitespace-pre-line text-justify"
-          style={theme.font.paragraph}
-        >
-          {description}
-        </p>
-      </div>
-
-      <Link href={btnHref}>
-        <AppButton variant="general" text={btnText} font={"titleSmall"} />
-      </Link>
-    </div>
-  );
+  // Create sections as variables for cleaner JSX
+  const TextContent = <TitleHeader title={title} paragraph={description} />;
 
   const MediaColumn = (
-    <div className="flex-1 lg:w-1/2 sm:w-1/3">
+    <div className="w-full lg:w-1/2">
       <AppSwiper variant={"diashow"} images={images} />
     </div>
   );
-
   return (
-    <section className="flex py-28 px-20 gap-10 bg-white lg:flex-row sm:flex-col">
-      {reversed ? MediaColumn : TextColumn}
-      {reversed ? TextColumn : MediaColumn}
+    <section className="py-10 px-4 sm:px-8 lg:py-20 lg:px-20 bg-white">
+      {/* Mobile Layout */}
+      <div className="block lg:hidden">
+        <div className="flex flex-col gap-6">
+          {TextContent}
+          {MediaColumn}
+
+          <Link href={btnHref}>
+            <AppButton variant="general" text={btnText} font={"titleSmall"} />
+          </Link>
+        </div>
+      </div>
+
+      {/* Desktop Layout: */}
+      <div className="hidden lg:block">
+        <div className="flex flex-row gap-10">
+          {reversed ? (
+            <>
+              {MediaColumn}
+              {TextContent}
+            </>
+          ) : (
+            <>
+              {TextContent}
+              {MediaColumn}
+            </>
+          )}
+        </div>
+
+        <Link href={btnHref}>
+          <AppButton variant="general" text={btnText} font={"titleSmall"} />
+        </Link>
+      </div>
     </section>
   );
 }

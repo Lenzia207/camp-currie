@@ -30,7 +30,7 @@ export default function SponsorSection({
     <div className="pt-20 bg-white">
       <div className="relative flex justify-between px-20">
         <div className="flex flex-col max-w-[45%] z-10 mb-10">
-          <TitleHeader title={title} fontSize="medium" />
+          <TitleHeader title={title} />
           <p className="whitespace-pre-line " style={theme.font.paragraphLight}>
             {description}
           </p>

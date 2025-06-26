@@ -18,12 +18,13 @@ export default function GallerySection({
     useState<ImageGalleryCategory[]>(categories);
 
   return (
-    <SectionWrapper title={title}>
+    <SectionWrapper title={title} bg="bg-white">
       <CategoryFilter
         items={categories}
         getCategory={(cat) => cat.categoryName}
         onFilterChange={setFilteredCategories}
         defaultCategory="Alle"
+        bgTag="bg-background"
       />
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4 px-4">

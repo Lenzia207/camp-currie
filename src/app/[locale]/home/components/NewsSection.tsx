@@ -34,6 +34,7 @@ export default function NewsSection({
   const prevRef = useRef<HTMLButtonElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
   const [swiper, setSwiper] = useState<SwiperCore>();
+  const isMobile = typeof window !== "undefined" && window.innerWidth < 768;
 
   useEffect(() => {
     if (swiper && prevRef.current && nextRef.current) {
@@ -49,7 +50,7 @@ export default function NewsSection({
   return (
     <SectionWrapper title={title} subTitle={subTitle}>
       <div className="max-w-7xl mx-auto">
-        <div className="flex gap-5 items-center">
+        <div className="flex gap-2 lg:gap-5 items-center">
           {/* The AppButton to create navigation outside the slides for the previous Slide */}
           <AppButton
             ref={prevRef}
@@ -59,11 +60,11 @@ export default function NewsSection({
           />
 
           <Swiper
-            slidesPerView={4}
-            spaceBetween={20}
+            slidesPerView={isMobile ? 1 : 4}
+            spaceBetween={isMobile ? 0 : 20}
             loop
             autoplay={{
-              delay: 3000,
+              delay: isMobile ? 4000 :3000,
               disableOnInteraction: false,
             }}
             pagination={{

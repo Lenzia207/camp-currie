@@ -20,7 +20,7 @@ export default function DescriptionSection({
       </div>
 
       <div className="flex gap-10 mt-10">
-        <p className="flex-1 text-justify" style={theme.font.paragraph}>
+        <p className="flex-1 text-justify paragraph">
           {description}
         </p>
         <div className="flex-1">

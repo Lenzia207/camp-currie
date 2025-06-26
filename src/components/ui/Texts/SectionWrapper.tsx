@@ -14,7 +14,7 @@ export default function SectionWrapper({
   children,
 }: SectionWrapperProps) {
   return (
-    <section className={`py-12 px-4 md:px-8 lg:px-16 ${bg}`}>
+    <section className={`py-8 lg:py-12 px-4 md:px-8 lg:px-16 ${bg}`}>
       <TitleHeader title={title} subTitle={subTitle ?? null} centred />
 
       {children}

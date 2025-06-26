@@ -57,10 +57,7 @@ export function IconCard({
         <h2 className="pb-8 pt-7 text-black" style={theme.font.titleMedium}>
           {title}
         </h2>
-        <p
-          className="mt-2 text-black line-clamp-3 text-center whitespace-pre-line"
-          style={theme.font.paragraph}
-        >
+        <p className="mt-2 line-clamp-3 paragraph text-black text-center whitespace-pre-line">
           {description}
         </p>
 

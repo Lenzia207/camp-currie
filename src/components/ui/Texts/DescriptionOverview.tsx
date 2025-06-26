@@ -8,7 +8,7 @@ export default function DescriptionOverview({
   description,
 }: DescriptionOverviewProps) {
   return (
-    <p className="text-black text-justify whitespace-pre-line " style={theme.font.paragraph}>
+    <p className="paragraph text-black text-justify whitespace-pre-line">
       {description}
     </p>
   );

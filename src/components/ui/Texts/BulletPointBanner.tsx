@@ -33,7 +33,7 @@ export default function BulletPointBanner({
             <li key={colIndex} className="flex">
               {/* Bullet */}
               <span className="inline-block w-4 h-4 mr-4 bg-yellow rounded-full flex-shrink-0" />
-              <span className="leading-relaxed" style={theme.font.paragraph}>
+              <span className="paragraph leading-relaxed">
                 {column.bulletPoint}
               </span>
             </li>

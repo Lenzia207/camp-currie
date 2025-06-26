@@ -26,13 +26,15 @@ export default function ImageDiashow({ images, className }: ImageDiashowProps) {
       className={`w-full h-full relative items-center justify-center ${className}`}
     >
       {images?.map((image: string, index) => (
-        <SwiperSlide key={index}>
-          <div className="mb-14">
+        <SwiperSlide key={index} className="w-full">
+          <div className="relative w-full h-0 pb-[75%] sm:pb-[66%] md:pb-[75%] ">
             <Image
               src={image}
               alt={image.toString()}
               fill
-              className="rounded-3xl w-full h-full object-cover"
+              sizes="(max-width: 640px) 100vw, (max-width: 768px) 80vw, (max-width: 1024px) 50vw, 40vw"
+              priority={index === 0}
+              className="rounded-xl sm:rounded-2xl md:rounded-3xl w-full h-full object-cover"
             />
           </div>
         </SwiperSlide>

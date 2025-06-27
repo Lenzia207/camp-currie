@@ -18,10 +18,12 @@ export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
 
   return (
     <article>
-      <div className="max-w-7xl mx-auto px-10 pt-8 bg-background">
-        <TitleHeader title={blog.title} />
+      <div className="max-w-7xl mx-auto px-6 lg:px-10 pt-8 bg-background">
+        <div className="lg:px-10">
+          <TitleHeader title={blog.title} />
+        </div>
 
-        <div className="relative w-10/12 aspect-video mx-auto">
+        <div className="relative lg:w-11/12 aspect-video mx-auto">
           <Image
             src={blog.image}
             alt={blog.title}
@@ -32,9 +34,9 @@ export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
           />
         </div>
       </div>
-      <div className="py-20 bg-white">
-        <div className="flex mx-auto px-20 ">
-          <header className="flex-1 mb-8">
+      <div className="py-8 lg:py-20 bg-white">
+        <div className="flex flex-col mx-auto px-6 lg:px-20 gap-2 lg:gap-8 ">
+          <header className="flex-1 ">
             <div className="flex flex-col gap-2 mb-4">
               <span className="text-black" style={theme.font.paragraphLight}>
                 {formatReadingTime(readingTime, locale)}
@@ -48,7 +50,7 @@ export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
           {/* Main Article Section */}
           <div className="flex flex-1 flex-col gap-10">
             {blog.header && (
-              <div className="paragraph text-black text-justify">
+              <div className="paragraph text-black lg:text-justify">
                 {blog.header}
               </div>
             )}

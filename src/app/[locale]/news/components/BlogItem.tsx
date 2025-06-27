@@ -11,6 +11,7 @@ interface BlogItemProps {
   description: string;
   imagePath: string;
   slug: string;
+  buttonText: string;
   locale: string;
 }
 
@@ -20,6 +21,7 @@ export default function BlogItem({
   description,
   imagePath,
   slug,
+  buttonText,
   locale,
 }: BlogItemProps) {
   return (
@@ -57,7 +59,7 @@ export default function BlogItem({
         <Link href={`/${locale}/news/${slug}`}>
           <AppButton
             variant="general"
-            text="ARTIKEL LESEN"
+            text={buttonText}
             font="paragraphLight"
           />
         </Link>

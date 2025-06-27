@@ -4,6 +4,7 @@ import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import CategoryFilter from "@/components/Filters/CategoryFilter";
 import { NewsBlogs, NewsPageData } from "./types/news-types";
 import BlogItem from "./components/BlogItem";
+import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 
 interface NewsScreenProps {
   data: NewsPageData;
@@ -16,10 +17,7 @@ export default function NewsScreen({ data, locale }: NewsScreenProps) {
   );
 
   return (
-    <div>
-      <div className="flex flex-col items-center">
-        <TitleHeader title={data.title + data.subTitle} />
-      </div>
+    <SectionWrapper title={data.title + " " + data.subTitle}>
 
       <CategoryFilter
         items={data.blogs}
@@ -28,7 +26,7 @@ export default function NewsScreen({ data, locale }: NewsScreenProps) {
         defaultCategory="Alle"
       />
 
-      <div className="flex flex-col gap-10 px-20 pb-10">
+      <div className="flex flex-col gap-10 px-2 lg:px-20 pb-4 lg:pb-10">
         {filteredCategories.map((item, idx) => (
           <BlogItem
             key={idx}
@@ -37,10 +35,11 @@ export default function NewsScreen({ data, locale }: NewsScreenProps) {
             description={(item.header || item.mainText) ?? ""}
             imagePath={item.image}
             slug={item.slug}
+            buttonText={data.buttonText}
             locale={locale}
           />
         ))}
       </div>
-    </div>
+    </SectionWrapper>
   );
 }

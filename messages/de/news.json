@@ -2,6 +2,7 @@
   "NewsPage": {
     "title": "Aktuelles",
     "subTitle": "auf Camp Currie",
+    "buttonText":"ARTIKEL LESEN",
     "blogs": [
       {
         "title": "Geführter Hofrundgang",

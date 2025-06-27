@@ -17,7 +17,7 @@ export default function TitleHeader({
 }: Readonly<TitleHeaderProps>) {
   return (
     <div
-      className={`flex flex-col mb-8 lg:mb-10 gap-6 lg:gap-10 
+      className={`flex flex-col my-8 lg:mb-10 gap-6 lg:gap-10 
         ${centred ? "items-center" : ""}`}
     >
       <div className={`${textColor} ${centred ? "text-center" : ""}`}>
@@ -29,7 +29,7 @@ export default function TitleHeader({
 
       {paragraph && (
         <p
-          className={`paragraph ${textColor} leading-relaxed whitespace-pre-line text-justify`}
+          className={`paragraph ${textColor} leading-relaxed whitespace-pre-line text-justify px-6 lg:px-20`}
         >
           {paragraph}
         </p>

@@ -16,9 +16,9 @@ export default function VisitUsSection({
 
   return (
     <SectionWrapper title={title} bg={"bg-white"}>
-      <div className="flex flex-wrap justify-between mt-20 px-20">
+      <div className="flex flex-wrap justify-center lg:justify-between gap-8 lg:gap-0 lg:mt-20 px-6 lg:px-20">
         {/* Left */}
-        <div className="grid grid-cols-2 justify-items-center gap-x-8">
+        <div className="grid grid-cols-2 lg:justify-items-center gap-8 lg:gap-x-8">
           {socialMedia.ccSocialMedia?.map((item, index) => {
             const isThirdItem = index === 2;
 
@@ -41,7 +41,7 @@ export default function VisitUsSection({
         </div>
 
         {/* Middle */}
-        <div className="grid grid-cols-1 justify-items-center">
+        <div className="grid grid-cols-1 justify-items-center gap-8 lg:gap-0">
           {socialMedia.ccGeneralSocialMedia?.map((item, index) => {
             const isThirdItem = index === 1;
 
@@ -52,7 +52,7 @@ export default function VisitUsSection({
                 image={item.image}
                 alt={item.name}
                 width={isThirdItem ? 400 : 250}
-                height={ 80}
+                height={80}
               />
             );
           })}

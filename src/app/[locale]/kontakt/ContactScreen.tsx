@@ -11,6 +11,7 @@ import React from "react";
 import { processLinksInText } from "@/app/utils/processText/process-links-in-text";
 import { FAQSectionData } from "../home/types/home-types";
 import VisitUsSection from "./components/VisitUsSection";
+import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/google-maps" title="google maps Icons">Google maps Icons erstellt von Freepik - Flaticon</a>
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/kopieren" title="kopieren Icons">Kopieren Icons erstellt von Pixel perfect - Flaticon</a>
@@ -41,10 +42,9 @@ export default function ContactScreen({
   faqSection,
 }: KontaktScreenProps) {
   return (
-    <div>
+    <>
       <TitleHeader title={title} paragraph={description} centred />
-
-      <div className="flex gap-10 justify-center items-stretch flex-wrap py-20">
+      <div className="flex gap-10 justify-center items-stretch flex-wrap lg:py-20">
         {contactCards.map((card: ContactCard, id) => (
           <AppCard
             key={id}
@@ -61,9 +61,9 @@ export default function ContactScreen({
           />
         ))}
       </div>
-      <div className="flex flex-col px-20 mb-10">
-        <TitleHeader title={locationTitle}/>
-        <div className="paragraph whitespace-pre-line">
+      {/* Directions Section */}
+      <SectionWrapper title={locationTitle}>
+        <div className="paragraph whitespace-pre-line px-4">
           {processLinksInText(locationDescription, {
             manualLink: {
               searchText: "Ottenschlag 16, 4372 Sankt Georgen am Walde",
@@ -73,12 +73,12 @@ export default function ContactScreen({
             autoDetectUrls: true,
           })}
         </div>
-      </div>
+      </SectionWrapper>
       <CookieGate>
         <StreetMapNoSSR />
       </CookieGate>
       <VisitUsSection {...visitUsSection} />
       <FAQSection {...faqSection} />
-    </div>
+    </>
   );
 }

@@ -12,10 +12,10 @@ interface FAQSectionProps {
 export default function FAQSection({ title, questions }: FAQSectionProps) {
   return (
     <SectionWrapper title={title}>
-      <div className="max-w-4xl mx-auto">
-      {questions?.map((item: FAQItem, index) => (
+      <div className=" ">
+        {questions?.map((item: FAQItem, index) => (
           <div key={index} className="mb-8">
-            <h3 className="text-black" style={theme.font.titleMedium}>
+            <h3 className="text-black title-md-sm lg:title-md">
               {item.question}
             </h3>
 

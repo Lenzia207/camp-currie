@@ -1,5 +1,4 @@
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
-import { theme } from "@/config/theme";
 import Image from "next/image";
 
 interface DescriptionSectionProps {
@@ -14,15 +13,11 @@ export default function DescriptionSection({
   image,
 }: DescriptionSectionProps) {
   return (
-    <div className="py-20 px-10">
-      <div className="flex justify-center">
-        <TitleHeader title={title} />
-      </div>
+    <div className="py-6 lg:py-20 px-6 lg:px-10">
+      <TitleHeader title={title} centred />
 
-      <div className="flex gap-10 mt-10">
-        <p className="flex-1 text-justify paragraph">
-          {description}
-        </p>
+      <div className="flex flex-col lg:flex-row gap-10 mt-10">
+        <p className="flex-1 text-justify paragraph">{description}</p>
         <div className="flex-1">
           <Image
             src={image}

@@ -39,10 +39,10 @@ export default function JoinScreen({ data, locale }: JoinScreenProps) {
         steps={dataJoinProcessSection.steps}
       />
 
-      <p className="flex justify-center paragraph">
+      <p className="flex justify-center text-center paragraph">
         {data.callToActionText}
       </p>
-      <div className="flex justify-center px-20 py-20">
+      <div className="flex justify-center px-6 lg:px-20 py-20">
         <AppButton
           variant={"general"}
           type={"button"}

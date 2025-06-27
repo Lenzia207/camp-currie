@@ -10,25 +10,25 @@ interface ProcessStepsProps {
 
 export default function ProcessSteps({ items }: ProcessStepsProps) {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-16 max-w-6xl mx-auto relative">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:gap-x-8 gap-y-10 lg:gap-y-16 pt-10 lg:pt-20 mx-auto relative">
       {items.map((item, index) => (
         <div
           key={index}
           // looks for even/odd index to adjust position to give a staggered layout
-          className={`relative ${index % 2 === 1 ? "md:translate-y-24" : ""} ${
-            index >= 1 && index <= 2 ? "mb-28" : ""
+          className={`relative ${index % 2 === 1 ? "lg:translate-y-24" : ""} ${
+            index >= 1 && index <= 2 ? "mb-0 lg:mb-28" : ""
           }`}
         >
           {/* Step number badge */}
           <div
-            className="absolute -top-6 left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center"
+            className="absolute flex -top-6 left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-primary text-white  items-center justify-center"
             style={theme.font.titleMediumSmall}
           >
             {item.stepNumber}
           </div>
 
           {/* Content card */}
-          <div className="p-8">
+          <div className="p-8 pt-12">
             <h3
               className="mb-4 text-center"
               style={theme.font.titleMediumSmall}
@@ -36,7 +36,7 @@ export default function ProcessSteps({ items }: ProcessStepsProps) {
               {item.title}
             </h3>
             <p
-              className="text-black text-justify px-16 "
+              className="text-black text-justify lg:px-16"
               style={theme.font.paragraphLight}
             >
               {item.description}

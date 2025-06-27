@@ -1,6 +1,7 @@
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { JoinProcessSteps } from "../types/join-types";
 import ProcessSteps from "./ui/ProcessSteps";
+import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 
 interface JoinProcessSectionProps {
   title: string;
@@ -12,12 +13,8 @@ export default function JoinProcessSection({
   steps,
 }: JoinProcessSectionProps) {
   return (
-    <div className="py-10 px-10">
-      <div className="flex justify-center mb-20">
-        <TitleHeader title={title} />
-      </div>
-
+    <SectionWrapper title={title} bg="bg-white">
       <ProcessSteps items={steps} />
-    </div>
+    </SectionWrapper>
   );
 }

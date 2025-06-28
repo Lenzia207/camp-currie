@@ -13,14 +13,13 @@ interface AnimalsScreenProps {
 export default function AnimalsScreen({ data, locale }: AnimalsScreenProps) {
   return (
     <div>
-      <HeaderBanner {...data}/>
+      <HeaderBanner {...data} />
 
-      <div className="flex flex-col gap-20 px-20 py-20">
+      <div className="flex flex-col gap-y-8 bg-white py-6 lg:pb-20">
         <DescriptionOverview {...data} />
         <AnimalListSection {...data.animalsSection} locale={locale} />
-        <GallerySection {...data.gallerySection} />
       </div>
-
+      <GallerySection {...data.gallerySection} />
       <SponsorSection {...data.sponsorSection} locale={locale} />
     </div>
   );

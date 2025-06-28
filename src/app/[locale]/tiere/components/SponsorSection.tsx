@@ -5,7 +5,6 @@ import BlobImage from "@/components/ui/BlobImage/BlobImage";
 import { theme } from "@/config/theme";
 import AppButton from "@/components/ui/Buttons/AppButton";
 import CurvedArrow from "@/components/ui/Arrows/CurvedArrow";
-import Link from "next/link";
 
 interface SponsorSectionProps {
   title: string;
@@ -25,28 +24,32 @@ export default function SponsorSection({
   locale,
 }: SponsorSectionProps) {
   const navContactForm = `/${locale}/kontakt-formular`;
-
   return (
-    <div className="pt-20 bg-white">
-      <div className="relative flex justify-between px-20">
-        <div className="flex flex-col max-w-[45%] z-10 mb-10">
+    <div className="bg-white py-6 lg:py-0">
+      {/* Main Content Section */}
+      <div className="relative px-6 lg:px-20 flex flex-col lg:flex-row lg:items-start lg:gap-12 xl:gap-20 space-y-8 lg:space-y-0">
+        <div className="flex-1 lg:max-w-[45%] z-10">
           <TitleHeader title={title} />
-          <p className="whitespace-pre-line " style={theme.font.paragraphLight}>
+          <p
+            className="whitespace-pre-line mt-4"
+            style={theme.font.paragraphLight}
+          >
             {description}
           </p>
         </div>
 
-        <div className="absolute right-7 top-10 w-[50%]">
+        <div className="flex-1 lg:max-w-[50%] lg:pt-10 relative">
           <BlobImage src={image} alt="" />
-        </div>
-        <div className="absolute left-1/3 bottom-1/3 pl-20 pt-10">
-          <CurvedArrow />
+          <div className="hidden lg:block absolute -left-20 top-2/3">
+            <CurvedArrow />
+          </div>
         </div>
       </div>
-      <div className="bg-white px-20">
+      {/* Call to Action Section */}
+      <div className="bg-white px-6 lg:px-20 pt-4 lg:pt-8">
         <p style={theme.font.paragraphLight}>{callToActionText}</p>
 
-        <div className="py-20">
+        <div className="py-6 lg:py-20">
           <AppButton
             variant="general"
             text={buttonCallToAction}
@@ -57,7 +60,6 @@ export default function SponsorSection({
           />
         </div>
       </div>
-      <div />
     </div>
   );
 }

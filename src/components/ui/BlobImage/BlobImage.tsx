@@ -9,7 +9,7 @@ interface BlobImageProps {
 export default function BlobImage({ src, alt, className }: BlobImageProps) {
   return (
     <div className={`relative ${className}`}>
-      <div className="relative aspect-square overflow-hidden">
+      <div className="lg:aspect-[4/3] overflow-hidden">
         <Image
           src={src}
           alt={alt}

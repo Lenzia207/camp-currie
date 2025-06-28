@@ -2,7 +2,7 @@ export default function CurvedArrow({}) {
   return (
     <svg
       viewBox="0 0 600 80"
-      className="min-w-64 text-black"
+      className="min-w-96 text-black"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       transform="rotate(20)"

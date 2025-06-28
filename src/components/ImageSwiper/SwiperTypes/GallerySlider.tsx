@@ -17,7 +17,7 @@ import Image from "next/image";
 import { useState } from "react";
 
 interface GallerySliderProps {
- images: string[];
+  images: string[];
 }
 export default function GallerySlider({ images }: GallerySliderProps) {
   const [thumbsSwiper, setThumbsSwiper] = useState<SwiperCore | null>(null);
@@ -29,7 +29,6 @@ export default function GallerySlider({ images }: GallerySliderProps) {
         navigation
         spaceBetween={30}
         effect={"fade"}
-        pagination={{ type: "bullets" }}
         thumbs={{
           swiper: thumbsSwiper && !thumbsSwiper.destroyed ? thumbsSwiper : null,
         }}
@@ -43,7 +42,7 @@ export default function GallerySlider({ images }: GallerySliderProps) {
         ]}
         autoplay={{ delay: 3500 }}
         // Main slider
-        className="h-[600px] rounded-lg"
+        className="h-80 lg:h-[600px] rounded-lg"
       >
         {images.map((image, index) => (
           <SwiperSlide key={index}>
@@ -60,31 +59,33 @@ export default function GallerySlider({ images }: GallerySliderProps) {
       </Swiper>
 
       {/* Thumbnail */}
-      <Swiper
-        onSwiper={setThumbsSwiper}
-        loop={true}
-        spaceBetween={12}
-        slidesPerView={7}
-        freeMode={true}
-        watchSlidesProgress={true}
-        modules={[FreeMode, Navigation, Thumbs]}
-        // Thumbnail
-        className="thumbs mt-3 h-16 w-full rounded-lg"
-      >
-        {images.map((image, index) => (
-          <SwiperSlide key={index}>
-            <button className="flex h-full w-full items-center justify-center">
-              <Image
-                src={image}
-                alt={image.toString()}
-                height={1080}
-                width={720}
-                className="block h-full w-full object-cover rounded-lg"
-              />
-            </button>
-          </SwiperSlide>
-        ))}
-      </Swiper>
+      <div className="hidden lg:block">
+        <Swiper
+          onSwiper={setThumbsSwiper}
+          loop={true}
+          spaceBetween={12}
+          slidesPerView={7}
+          freeMode={true}
+          watchSlidesProgress={true}
+          modules={[FreeMode, Navigation, Thumbs]}
+          // Thumbnail
+          className="thumbs mt-3 h-16 w-full rounded-lg"
+        >
+          {images.map((image, index) => (
+            <SwiperSlide key={index}>
+              <button className="flex h-full w-full items-center justify-center">
+                <Image
+                  src={image}
+                  alt={image.toString()}
+                  height={1080}
+                  width={720}
+                  className="block h-full w-full object-cover rounded-lg"
+                />
+              </button>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
     </section>
   );
 }

@@ -22,44 +22,23 @@ export default function InfoMediaSection({
   images,
   reversed,
 }: InfoMediaSectionProps) {
-  // Create sections as variables for cleaner JSX
   const TextContent = <TitleHeader title={title} paragraph={description} />;
-
   const MediaColumn = (
     <div className="w-full lg:w-1/2">
       <AppSwiper variant={"diashow"} images={images} />
     </div>
   );
+
   return (
-    <section className="py-10 px-4 sm:px-8 lg:py-20 lg:px-20 bg-white">
-      {/* Mobile Layout */}
-      <div className="block lg:hidden">
-        <div className="flex flex-col gap-6">
+    <section className="py-10 px-6 sm:px-8 lg:py-20 lg:px-20 bg-white">
+      <div className={`flex flex-col lg:flex-row gap-6 lg:gap-10 ${reversed ? 'lg:flex-row-reverse' : ''}`}>
+        <div className="w-full lg:w-1/2">
           {TextContent}
-          {MediaColumn}
-
-          <Link href={btnHref}>
-            <AppButton variant="general" text={btnText} font={"titleSmall"} />
-          </Link>
         </div>
+        {MediaColumn}
       </div>
-
-      {/* Desktop Layout: */}
-      <div className="hidden lg:block">
-        <div className="flex flex-row gap-10">
-          {reversed ? (
-            <>
-              {MediaColumn}
-              {TextContent}
-            </>
-          ) : (
-            <>
-              {TextContent}
-              {MediaColumn}
-            </>
-          )}
-        </div>
-
+      
+      <div className="mt-6 lg:mt-10">
         <Link href={btnHref}>
           <AppButton variant="general" text={btnText} font={"titleSmall"} />
         </Link>

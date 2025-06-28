@@ -29,7 +29,7 @@ export default function TitleHeader({
 
       {paragraph && (
         <p
-          className={`paragraph ${textColor} leading-relaxed whitespace-pre-line text-justify px-6 lg:px-20`}
+          className={`paragraph ${textColor} leading-relaxed whitespace-pre-line text-justify`}
         >
           {paragraph}
         </p>

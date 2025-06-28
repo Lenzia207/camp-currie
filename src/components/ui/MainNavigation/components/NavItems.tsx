@@ -12,7 +12,7 @@ interface NavItemsProps {
 const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {
   return (    <ul
       className={`
-        fixed top-[21rem] left-0 right-0 w-full text-center bg-white lg:shadow-lg border-t border-gray-200 z-10 
+        fixed top-72 left-0 right-0 w-full text-center bg-white lg:shadow-lg border-t border-gray-200 z-10 
         transform transition-all duration-300 ease-in-out
         ${isMenuOpen 
           ? "translate-y-0 " 

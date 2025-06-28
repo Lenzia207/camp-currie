@@ -10,19 +10,28 @@ interface NavItemsProps {
 }
 
 const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {
-  return (
-    <ul
-      className={`absolute top-[4.2rem] right-0 w-full text-center bg-white shadow color-white z-10 transform transition-transform duration-1000 
-      lg:static lg:translate-x-0 lg:flex-row lg:w-auto
-      lg:h-auto lg:shadow-none lg:flex ${
-        isMenuOpen ? "translate-x-0" : "translate-x-full hidden"
-      }`}
+  return (    <ul
+      className={`
+        fixed top-[21rem] left-0 right-0 w-full text-center bg-white lg:shadow-lg border-t border-gray-200 z-10 
+        transform transition-all duration-300 ease-in-out
+        ${isMenuOpen 
+          ? "translate-y-0 " 
+          : "translate-y-full opacity-0 pointer-events-none"
+        }
+        lg:static lg:bottom-auto lg:left-auto lg:right-auto lg:translate-y-0 lg:opacity-100 lg:pointer-events-auto lg:flex-row lg:w-auto
+        lg:h-auto lg:shadow-none lg:border-t-0 lg:flex lg:bg-transparent
+      `}
     >
       {navItems.map((item) => (
-        <li key={item.href.toString()} className={"lg:mx-2 lg:bg-white"}>
+        <li
+          key={item.href.toString()}
+          className={"lg:mx-2 lg:bg-white lg:rounded"}
+        >
           <Link
             href={item.href}
-            className={"block px-4 py-4 text-black hover:text-primary"}
+            className={
+              "block px-6 py-4 text-black hover:text-primary hover:bg-gray-50 lg:hover:bg-white transition-colors duration-200"
+            }
           >
             {item.label}
           </Link>

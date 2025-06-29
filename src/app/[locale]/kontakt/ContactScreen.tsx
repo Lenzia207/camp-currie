@@ -3,7 +3,6 @@
 import CookieGate from "@/components/Cookies/CookieGate";
 import AppCard from "@/components/Cards/AppCards";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
-import { theme } from "@/config/theme";
 import dynamic from "next/dynamic";
 import { ContactCard, VisitUsSectionData } from "./types/contact-types";
 import FAQSection from "../home/components/FaqSection";

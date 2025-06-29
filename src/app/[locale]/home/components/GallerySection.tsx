@@ -6,7 +6,7 @@ import CategoryFilter from "@/components/Filters/CategoryFilter";
 import Image from "next/image";
 import { useFullScreenModal } from "@/components/ImageSwiper/FullScreenModal/hooks/useFullScreenModal";
 import FullScreenModal from "@/components/ImageSwiper/FullScreenModal/FullScreenModal";
-import HoverOverlayImage from "@/components/ImageSwiper/FullScreenModal/ui/HoverOverlayImage";
+import HoverOverlayImage from "@/components/ui/Images/HoverOverlayImage";
 
 interface GallerySectionProps {
   title: string;

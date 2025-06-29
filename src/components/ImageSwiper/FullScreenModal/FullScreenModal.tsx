@@ -58,6 +58,22 @@ export default function FullScreenModal({
       className="fixed inset-0 z-50 bg-black bg-opacity-95 flex items-center justify-center"
       onClick={onClose}
     >
+
+      {/* Main Image Container */}
+      <div
+        className="relative max-w-[95vw] max-h-[95vh] flex items-center justify-center"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <Image
+          src={images[currentIndex]}
+          alt={`Image ${currentIndex + 1}`}
+          width={1200}
+          height={800}
+          className="max-w-full max-h-full object-contain"
+          priority
+        />
+      </div>
+      
       {/* Close Button */}
       <CloseButton onClose={onClose} />
 
@@ -83,20 +99,7 @@ export default function FullScreenModal({
         />
       )}
 
-      {/* Main Image Container */}
-      <div
-        className="relative max-w-[95vw] max-h-[95vh] flex items-center justify-center"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <Image
-          src={images[currentIndex]}
-          alt={`Image ${currentIndex + 1}`}
-          width={1200}
-          height={800}
-          className="max-w-full max-h-full object-contain"
-          priority
-        />
-      </div>
+      
 
       {/* Image Counter */}
       {images.length > 1 && (

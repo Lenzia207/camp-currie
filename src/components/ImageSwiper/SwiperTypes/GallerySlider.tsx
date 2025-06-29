@@ -17,7 +17,7 @@ import Image from "next/image";
 import { useState } from "react";
 import FullScreenModal from "../FullScreenModal/FullScreenModal";
 import { useFullScreenModal } from "../FullScreenModal/hooks/useFullScreenModal";
-import HoverOverlayImage from "../FullScreenModal/ui/HoverOverlayImage";
+import HoverOverlayImage from "../../ui/Images/HoverOverlayImage";
 
 interface GallerySliderProps {
   images: string[];

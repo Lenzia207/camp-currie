@@ -17,7 +17,7 @@ export default function AboutSection({
   locale,
 }: AboutSectionProps) {
   return (
-    <header className="flex flex-col bg-primary text-center py-10  px-4 sm:px-8 md:px-12 lg:px-16 space-y-8 lg:space-y-16">
+    <header id="content" className="flex flex-col bg-primary text-center pb-10 lg:py-10 px-6 sm:px-8 md:px-12 lg:px-16 space-y-8 lg:space-y-16 scroll-mt-0 lg:scroll-mt-[50px]">
       {title && description && (
         <TitleHeader
           title={title}

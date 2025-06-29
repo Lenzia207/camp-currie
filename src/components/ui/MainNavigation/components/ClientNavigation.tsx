@@ -39,7 +39,6 @@ export default function ClientNavigation({ navItems }: ClientNavigationProps) {
         lg:sticky lg:top-0 lg:bottom-auto lg:border-t-0 
         ${isSticky ? "lg:bg-white lg:shadow-md" : ""}
       `}
-      id="content"
     >
       <AppLogo logoImage="/logos/camp_currie_logo_big.png" />
       <HamburgerMenu toggleMenuHandler={toggleMenuHandler} />

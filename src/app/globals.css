@@ -92,23 +92,32 @@ body {
 
 /* Font Themes */
 @layer components {
-  .landing-title {
+  .landing-title-lg {
     font-family: "Anton SC";
     font-size: 4.5rem;
-    line-height: 1.1;
-    letter-spacing: 0.05rem;
+  }
+  .landing-title-sm {
+    font-family: "Anton SC";
+    font-size: 2.5rem;
   }
   
-  .title-annie-md {
-    font-family: "Annie Use Your Telescope";
-    font-size: 2rem;
-    line-height: 1.2;
-  }
   
   .title-annie-lg {
     font-family: "Annie Use Your Telescope";
     font-size: 3.5rem;
     line-height: 1.1;
+  }
+
+  .title-annie-md {
+    font-family: "Annie Use Your Telescope";
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+
+  .title-annie-sm {
+    font-family: "Annie Use Your Telescope";
+    font-size: 2rem;
+    line-height: 1.2;
   }
   
   .title-lg {

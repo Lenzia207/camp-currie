@@ -14,8 +14,8 @@ export default function AboutScreen({ data }: AboutScreenProps) {
     <div className="bg-background">
       <HeaderBanner {...data}/>
 
-      <div className="px-10">
-        <div className="my-20">
+      <div className="lg:px-10">
+        <div className="py-6 lg:py-20">
           <DescriptionOverview description={data.description} />
         </div>
 
@@ -34,7 +34,6 @@ export default function AboutScreen({ data }: AboutScreenProps) {
           description={data.valueSection[1].description}
           iconName={data.valueSection[1].icon}
           image={data.valueSection[1].image}
-
           reversed
         />
         <CurvedPath variant={"curve2"} />

@@ -11,7 +11,6 @@ interface InfoSectionProps {
   image?: string;
   reversed?: boolean;
 }
-
 export default function InfoSection({
   title,
   descriptionType,
@@ -44,9 +43,11 @@ export default function InfoSection({
 
   const textSection = (
     <div
-      className={`md:w-1/2 bg-white px-8 py-20 ${
-        reversed ? "rounded-r-2xl" : "rounded-l-2xl"
-      }`}
+      className={`md:w-1/2 bg-white justify-items-center px-8 py-10 lg:py-20 
+        ${reversed 
+          ? "rounded-t-2xl md:rounded-t-none md:rounded-r-2xl lg:rounded-r-2xl" 
+          : "rounded-t-2xl md:rounded-t-none md:rounded-l-2xl lg:rounded-l-2xl"
+        }`}
     >
       <div className="max-w-max flex flex-col mb-10">
         <div className="flex flex-col items-center">
@@ -66,9 +67,11 @@ export default function InfoSection({
 
   const imageSection = image ? (
     <div
-      className={`relative w-full md:w-1/2 h-[30em] md:h-auto overflow-hidden ${
-        reversed ? "rounded-l-2xl" : "rounded-r-2xl"
-      }`}
+      className={`relative w-full md:w-1/2 h-[30em] md:h-auto overflow-hidden 
+        ${reversed 
+          ? "rounded-b-2xl md:rounded-b-none md:rounded-l-2xl lg:rounded-l-2xl" 
+          : "rounded-b-2xl md:rounded-b-none md:rounded-r-2xl lg:rounded-r-2xl"
+        }`}
     >
       <Image
         src={image}
@@ -81,9 +84,13 @@ export default function InfoSection({
   ) : null;
 
   return (
-    <section className="min-h-[30em] flex flex-col md:flex-row w-full">
-      {reversed ? imageSection : textSection}
-      {reversed ? textSection : imageSection}
+    <section
+      className={`min-h-[30em] flex flex-col w-full overflow-hidden ${
+        reversed ? "lg:flex-row-reverse" : "lg:flex-row"
+      }`}
+    >
+      {textSection}
+      {imageSection}
     </section>
   );
 }

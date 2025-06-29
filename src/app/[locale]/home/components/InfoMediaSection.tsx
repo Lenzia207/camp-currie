@@ -30,14 +30,16 @@ export default function InfoMediaSection({
   );
 
   return (
-    <section className="py-10 px-6 sm:px-8 lg:py-20 lg:px-20 bg-white">
-      <div className={`flex flex-col lg:flex-row gap-6 lg:gap-10 ${reversed ? 'lg:flex-row-reverse' : ''}`}>
-        <div className="w-full lg:w-1/2">
-          {TextContent}
-        </div>
+    <section className="py-6 px-6 sm:px-8 lg:py-20 lg:px-20 bg-white">
+      <div
+        className={`flex flex-col lg:flex-row gap-6 lg:gap-10 ${
+          reversed ? "lg:flex-row-reverse" : ""
+        }`}
+      >
+        {TextContent}
         {MediaColumn}
       </div>
-      
+
       <div className="mt-6 lg:mt-10">
         <Link href={btnHref}>
           <AppButton variant="general" text={btnText} font={"titleSmall"} />

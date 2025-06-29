@@ -9,6 +9,8 @@ const color = {
 
 export const theme = {
   color,
+
+  // TODO DELETE AT THE END
   font: {
     landingTitle: {
       fontFamily: "Anton SC",

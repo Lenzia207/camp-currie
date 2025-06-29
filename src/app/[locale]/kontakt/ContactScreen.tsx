@@ -43,7 +43,7 @@ export default function ContactScreen({
 }: KontaktScreenProps) {
   return (
     <>
-      <div className="px-6">
+      <div className="px-6 lg:px-20">
         <TitleHeader title={title} paragraph={description} centred />
       </div>
       <div className="flex gap-10 justify-center items-stretch flex-wrap lg:py-20">

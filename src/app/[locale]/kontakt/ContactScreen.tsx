@@ -43,7 +43,9 @@ export default function ContactScreen({
 }: KontaktScreenProps) {
   return (
     <>
-      <TitleHeader title={title} paragraph={description} centred />
+      <div className="px-6">
+        <TitleHeader title={title} paragraph={description} centred />
+      </div>
       <div className="flex gap-10 justify-center items-stretch flex-wrap lg:py-20">
         {contactCards.map((card: ContactCard, id) => (
           <AppCard

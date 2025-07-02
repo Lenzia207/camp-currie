@@ -31,7 +31,7 @@ export default function CommunitySection({
           {description}
         </p>
 
-        <div className="flex flex-1 bg-gray-300 rounded-lg  items-center justify-center w-full min-h-[570px]">
+        <div className="flex flex-1 bg-gray-300 rounded-lg items-center justify-center w-full min-h-[570px]">
           <span className="text-xl text-gray-600">Animation</span>
         </div>
       </div>

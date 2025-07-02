@@ -12,13 +12,10 @@ interface AboutScreenProps {
 export default function AboutScreen({ data }: AboutScreenProps) {
   return (
     <div className="bg-background">
-      <HeaderBanner {...data}/>
+      <HeaderBanner {...data} />
 
-      <div className="lg:px-10">
-        <div className="py-6 lg:py-20">
-          <DescriptionOverview description={data.description} />
-        </div>
-
+      <DescriptionOverview description={data.description} />
+      <div className="lg:px-20">
         <InfoSection
           descriptionType="paragraph"
           title={data.valueSection[0].title}

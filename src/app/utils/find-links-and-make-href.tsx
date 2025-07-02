@@ -11,7 +11,7 @@ interface AutoLinkOptions {
  */
 export function findLinksAndMakeHref({
   text,
-  className = "text-blue-500 hover:underline",
+  className = "text-blue-500 break-all hover:underline",
 }: AutoLinkOptions): string | React.ReactNode[] {
   // simpelster URL‐Regex (gleiche wie vorher)
   const urlRegex = /(https?:\/\/[^\s]+)|(www\.[^\s]+)/g;

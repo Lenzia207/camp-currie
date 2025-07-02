@@ -19,7 +19,7 @@ export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
   return (
     <article>
       <div className="max-w-7xl mx-auto px-6 lg:px-10 pt-8 bg-background">
-        <div className="lg:px-10">
+        <div className="pb-8 lg:px-10">
           <TitleHeader title={blog.title} />
         </div>
 

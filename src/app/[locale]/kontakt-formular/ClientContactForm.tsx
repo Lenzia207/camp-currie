@@ -3,6 +3,7 @@ import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { useState } from "react";
 import dynamic from "next/dynamic";
 import { ContactFormData } from "./types/contact-form-types";
+import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 
 interface ClientContactFormProps extends ContactFormData {
   locale: string; // Add locale prop
@@ -70,22 +71,22 @@ export default function ClientContactForm({
   };
 
   return (
-    <div>
-      <TitleHeader title={title} paragraph={description} centred />
+    <div className="pt-4 pb-10">
+      <SectionWrapper title={title} paragraph={description}>
+        {formStatus.message && (
+          <div
+            className={`max-w-lg mx-auto mb-6 p-4 rounded-md ${
+              formStatus.success
+                ? "bg-green-50 text-green-800"
+                : "bg-yellow-50 text-yellow-800"
+            }`}
+          >
+            {formStatus.message}
+          </div>
+        )}
 
-      {formStatus.message && (
-        <div
-          className={`max-w-lg mx-auto mb-6 p-4 rounded-md ${
-            formStatus.success
-              ? "bg-green-50 text-green-800"
-              : "bg-yellow-50 text-yellow-800"
-          }`}
-        >
-          {formStatus.message}
-        </div>
-      )}
-
-      <ContactFormNoSSR onSubmit={onSubmit} locale={locale} {...props} />
+        <ContactFormNoSSR onSubmit={onSubmit} locale={locale} {...props} />
+      </SectionWrapper>
     </div>
   );
 }

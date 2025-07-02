@@ -14,7 +14,7 @@ export default function AnimalsScreen({ data, locale }: AnimalsScreenProps) {
   return (
     <div>
       <HeaderBanner {...data} />
-      <div className="flex flex-col gap-y-6 bg-white lg:pb-20">
+      <div className="flex flex-col gap-y-6 bg-white pb-10 lg:pb-20">
         <DescriptionOverview {...data} />
         <AnimalListSection {...data.animalsSection} locale={locale} />
       </div>

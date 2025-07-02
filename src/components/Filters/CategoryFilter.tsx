@@ -35,7 +35,7 @@ export default function CategoryFilter<T>({
   };
 
   return (
-    <div className="flex justify-center flex-wrap gap-5 mb-8">
+    <div className="flex justify-center flex-wrap gap-5 my-10">
       {allCategories.map((category) => (
         <AppButton
           variant="tag"

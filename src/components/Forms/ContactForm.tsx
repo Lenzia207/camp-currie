@@ -114,7 +114,7 @@ export default function ContactForm({
   return (
     <form
       onSubmit={handleSubmit}
-      className="flex flex-col gap-4 max-w-3xl mx-auto p-8"
+      className="flex flex-col gap-4 max-w-3xl mx-auto lg:p-8"
     >
       {formError && (
         <div className="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded mb-4">
@@ -167,14 +167,16 @@ export default function ContactForm({
         />
       </div>
 
-      <AppButton
-        variant="general"
-        type="submit"
-        value="Submit"
-        text={isSubmitting ? loadingButtonLabel : submitButtonLabel}
-        font="titleSmall"
-        disabled={isSubmitting}
-      />
+      <div className="pt-10">
+        <AppButton
+          variant="general"
+          type="submit"
+          value="Submit"
+          text={isSubmitting ? loadingButtonLabel : submitButtonLabel}
+          font="titleSmall"
+          disabled={isSubmitting}
+        />
+      </div>
     </form>
   );
 }

@@ -22,8 +22,8 @@ export default function CardGridSection({
     cards.length < 3 ? "justify-items-center lg:grid-cols-2" : "";
 
   return (
-    <section className="px-10 mb-20">
-      <div className="w-full h-auto bg-white rounded-2xl p-20">
+    <section className="lg:px-10 lg:mb-20">
+      <div className="w-full h-auto bg-white lg:rounded-2xl p-6 lg:p-20">
         <div className="flex flex-col items-center mb-14 ">
           {Icon && <Icon size={50} className="text-yellow mb-4" />}
           <h3 className="text-black mb-10" style={theme.font.titleMedium}>

@@ -17,7 +17,7 @@ export default function TitleHeader({
 }: Readonly<TitleHeaderProps>) {
   return (
     <div
-      className={`flex flex-col my-8 lg:mb-10 gap-6 lg:gap-10 
+      className={`flex flex-col my-4 lg:mb-10 gap-6 lg:gap-10 
         ${centred ? "items-center" : ""}`}
     >
       <div className={`${textColor} ${centred ? "text-center" : ""}`}>

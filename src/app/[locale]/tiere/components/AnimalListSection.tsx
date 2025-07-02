@@ -12,7 +12,7 @@ export default function AnimalListSection({
   locale,
 }: AnimalListSectionProps) {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 justify-items-center lg:justify-items-stretch gap-6 px-20 ">
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 justify-items-center lg:justify-items-stretch gap-6 px-6 lg:px-20 ">
       {animals.map((animal, id) => {
         const breedList = (
           <div className="flex flex-col items-center gap-2">
@@ -28,6 +28,7 @@ export default function AnimalListSection({
           locale,
           animal.animalNameSlug
         );
+
         return (
           <AppCard
             variant="image"

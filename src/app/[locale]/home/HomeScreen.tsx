@@ -7,6 +7,7 @@ import GallerySection from "./components/GallerySection";
 import FAQSection from "./components/FaqSection";
 import NewsSection from "./components/NewsSection";
 import CcPartnerSection from "./components/CcPartnerSection";
+import { pageRoutes } from "@/config/page-routes";
 
 interface HomeScreenProps {
   data: HomePageData;
@@ -25,12 +26,12 @@ export default async function HomeScreen({ data, locale }: HomeScreenProps) {
       />
       <InfoMediaSection
         {...data?.hofSection}
-        btnHref={`/${locale}/haus-und-hof`}
+        btnHref={pageRoutes.farm(locale)}
       />
       <Divider className="px-8 lg:px-20 bg-white" />
       <InfoMediaSection
         {...data?.animalSection}
-        btnHref={`/${locale}/tiere`}
+        btnHref={pageRoutes.animals(locale)}
         reversed
       />
       <CommunitySection {...data.communitySection} locale={locale} />

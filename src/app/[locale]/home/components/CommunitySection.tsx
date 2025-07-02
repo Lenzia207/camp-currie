@@ -3,6 +3,7 @@ import { theme } from "@/config/theme";
 import AppButton from "@/components/ui/Buttons/AppButton";
 import Link from "next/link";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
+import { pageRoutes } from "@/config/page-routes";
 
 interface CommunitySectionProps {
   title: string;
@@ -39,7 +40,7 @@ export default function CommunitySection({
         {callToActionText}
       </p>
 
-      <Link href={`/${locale}/mitmachen`}>
+      <Link href={pageRoutes.join(locale)}>
         <AppButton
           variant="general"
           text={callToActionButton}

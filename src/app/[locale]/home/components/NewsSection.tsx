@@ -18,6 +18,7 @@ import "./NewsSection.css";
 import { useState } from "react";
 import { NavigationOptions } from "swiper/types";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
+import { pageRoutes } from "@/config/page-routes";
 interface NewsSectionProps {
   title: string;
   subTitle: string;
@@ -102,7 +103,7 @@ export default function NewsSection({
         </div>
 
         <div className="mt-10">
-          <Link href={`/${locale}/mitmachen`}>
+          <Link href={pageRoutes.join(locale)}>
             <AppButton
               variant={"general"}
               text={"Mehr Anzeigen"}

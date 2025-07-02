@@ -4,16 +4,14 @@ import OverlayScreen from "@/components/Overlay/OverlayScreen";
 import { Animal } from "../types/animals-types";
 import { useRouter } from "next/navigation";
 import BreedsOverlayPage from "./BreedsOverlayPage";
+import { pageRoutes } from "@/config/page-routes";
 
 interface AnimalScreenProps {
   locale: string;
   data: Animal;
 }
 
-export default function AnimalScreen({
-  locale,
-  data,
-}: AnimalScreenProps) {
+export default function AnimalScreen({ locale, data }: AnimalScreenProps) {
   const [isOpen, setIsOpen] = useState(true);
   const router = useRouter();
 
@@ -25,14 +23,15 @@ export default function AnimalScreen({
       router.back();
     }, 300);
   };
-  const hrefSlug = `/${locale}/tiere/${data.animalNameSlug}/`;
+
+  const slugBreedDetailPage = pageRoutes.animal(
+    locale,
+    data.animalNameSlug
+  );
 
   return (
     <OverlayScreen isOpen={isOpen} onClose={handleClose}>
-      <BreedsOverlayPage
-       {...data}
-        slugBreedDetail={hrefSlug}
-      />
+      <BreedsOverlayPage {...data} slugBreedDetail={slugBreedDetailPage} />
     </OverlayScreen>
   );
 }

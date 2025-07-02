@@ -86,7 +86,7 @@ export default function NewsSection({
                     image={blog.image}
                     date={formatDate(blog.date, locale)}
                     title={blog.title}
-                    href={`/${locale}/news/${blog.slug}`}
+                    href={pageRoutes.newsDetail(locale, blog.slug)}
                   />
                 </div>
               </SwiperSlide>

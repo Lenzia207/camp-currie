@@ -4,6 +4,9 @@ export const pageRoutes = {
   contact: (locale: string) => `/${locale}/kontakt`,
   aboutUs: (locale: string) => `/${locale}/ueber-uns`,
   animals: (locale: string) => `/${locale}/tiere`,
+  animal: (locale: string, animalNameSlug: string) =>
+    `/${locale}/tiere/${animalNameSlug}/`,
+  newsDetail: (locale: string, slug: string) => `/${locale}/news/${slug}`,
   join: (locale: string) => `/${locale}/mitmachen`,
   farm: (locale: string) => `/${locale}/haus-und-hof`,
 } as const;

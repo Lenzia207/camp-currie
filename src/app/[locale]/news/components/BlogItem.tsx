@@ -1,6 +1,7 @@
 "use client";
 
 import AppButton from "@/components/ui/Buttons/AppButton";
+import { pageRoutes } from "@/config/page-routes";
 import { theme } from "@/config/theme";
 import Image from "next/image";
 import Link from "next/link";
@@ -56,7 +57,7 @@ export default function BlogItem({
             {description}
           </p>
         </div>
-        <Link href={`/${locale}/news/${slug}`}>
+        <Link href={pageRoutes.newsDetail(locale, slug)}>
           <AppButton
             variant="general"
             text={buttonText}

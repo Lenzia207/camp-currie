@@ -14,7 +14,7 @@ const BreedDetailPage = async (props: LocaleAnimalBreedParams) => {
     animal.breeds.some((breed) => breed.slug === slugAnimalBreed)
   );
   const breed = animal?.breeds.find((breed) => breed.slug === slugAnimalBreed);
-  const hrefOtherBreed = `/${locale}/tiere/${animal?.animalNameSlug}/`;
+  const hrefOtherBreed = animal ?  pageRoutes.animal( locale, animal!.animalNameSlug) : "";
 
   if (!breed || !animal) {
     return <div>Animal-Breed Details Data not found</div>;

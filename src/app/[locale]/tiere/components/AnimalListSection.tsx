@@ -1,5 +1,6 @@
 import AppCard from "@/components/Cards/AppCards";
 import { Animal } from "../types/animals-types";
+import { pageRoutes } from "@/config/page-routes";
 
 interface AnimalListSectionProps {
   animals: Animal[];
@@ -23,10 +24,14 @@ export default function AnimalListSection({
           </div>
         );
 
+        const slugBreedDetailPage = pageRoutes.animal(
+          locale,
+          animal.animalNameSlug
+        );
         return (
           <AppCard
             variant="image"
-            href={`/${locale}/tiere/${animal.animalNameSlug}`}
+            href={slugBreedDetailPage}
             key={id}
             image={animal.image}
             title={animal.name}

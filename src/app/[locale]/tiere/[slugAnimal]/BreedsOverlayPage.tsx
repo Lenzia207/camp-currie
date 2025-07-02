@@ -22,12 +22,12 @@ export default function BreedsOverlayPage({
       {/* Grid Layout */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 w-full max-w-none">
         {breeds.map((card, index) => {
-          console.log("LEZY" + slugBreedDetail + card.slug);
-          
+          const naviagteBreedDetailPage = slugBreedDetail + card.slug;
+
           return (
             <AppCard
               key={index}
-              href={slugBreedDetail + card.slug}
+              href={naviagteBreedDetailPage}
               variant="image"
               image={card.image}
               title={card.name}

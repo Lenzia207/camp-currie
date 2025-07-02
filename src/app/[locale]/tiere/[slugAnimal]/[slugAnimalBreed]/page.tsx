@@ -3,6 +3,7 @@ import { fetchAnimalsPageData } from "../../data/fetch-data-animals";
 import BreedDetailScreen from "./BreedDetailScreen";
 import { withStaticGeneration } from "@/config/static-config";
 import { LocaleAnimalBreedParams } from "@/i18n/local-params";
+import { pageRoutes } from "@/config/page-routes";
 
 const BreedDetailPage = async (props: LocaleAnimalBreedParams) => {
   const { locale, slugAnimalBreed } = await props.params;
@@ -27,6 +28,7 @@ const BreedDetailPage = async (props: LocaleAnimalBreedParams) => {
           data={breed}
           animalData={animal}
           hrefOtherBreed={hrefOtherBreed}
+          navigateContactForm={pageRoutes.contactForm(locale)}
         />
       }
     />

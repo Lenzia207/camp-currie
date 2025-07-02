@@ -1,7 +1,5 @@
-import { theme } from "@/config/theme";
 import { Breed } from "../types/animals-types";
 import AppCard from "@/components/Cards/AppCards";
-import { log } from "console";
 
 interface BreedsOverlayPageProps {
   name: string;
@@ -15,16 +13,16 @@ export default function BreedsOverlayPage({
   slugBreedDetail,
 }: BreedsOverlayPageProps) {
   return (
-    <div className="py-20 px-10">
+    <div className="py-20 lg:py-20 px-6 lg:px-10">
       {/* Title */}
-      <div className="text-center mb-20">
-        <h1 style={theme.font.titleLarge}>Unsere {name}</h1>
+      <div className="title-md lg:title-lg text-center mb-10 lg:mb-20">
+        <h1>Unsere {name}</h1>
       </div>
 
       {/* Grid Layout */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 justify-items-center gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 w-full max-w-none">
         {breeds.map((card, index) => {
-          console.log("Link:", slugBreedDetail + card.slug);
+          console.log("LEZY" + slugBreedDetail + card.slug);
           
           return (
             <AppCard

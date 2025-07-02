@@ -85,7 +85,7 @@ export default function InfoSection({
 
   return (
     <section
-      className={`min-h-[30em] flex flex-col w-full overflow-hidden ${
+      className={`flex flex-col w-full overflow-hidden ${
         reversed ? "lg:flex-row-reverse" : "lg:flex-row"
       }`}
     >

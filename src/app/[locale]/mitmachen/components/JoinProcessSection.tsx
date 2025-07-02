@@ -1,4 +1,3 @@
-import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { JoinProcessSteps } from "../types/join-types";
 import ProcessSteps from "./ui/ProcessSteps";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";

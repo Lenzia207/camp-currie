@@ -10,7 +10,7 @@ interface ProcessStepsProps {
 
 export default function ProcessSteps({ items }: ProcessStepsProps) {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:gap-x-8 gap-y-10 lg:gap-y-16 pt-10 lg:pt-20 mx-auto relative">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:gap-x-8 gap-y-20 lg:gap-y-16 pb-10 lg:pb-0 pt-10 lg:pt-20 mx-auto relative">
       {items.map((item, index) => (
         <div
           key={index}
@@ -28,7 +28,7 @@ export default function ProcessSteps({ items }: ProcessStepsProps) {
           </div>
 
           {/* Content card */}
-          <div className="p-8 pt-12">
+          <div className="lg:p-8 pt-12">
             <h3
               className="mb-4 text-center"
               style={theme.font.titleMediumSmall}

@@ -1,5 +1,5 @@
 "use client";
-import { theme } from "@/config/theme";
+import { pageRoutes } from "@/config/page-routes";
 import DescriptionSection from "./components/DescriptionSection";
 import JoinOptionsSection from "./components/JoinOptionsSection";
 import JoinProcessSection from "./components/JoinProcessSection";
@@ -16,13 +16,11 @@ export default function JoinScreen({ data, locale }: JoinScreenProps) {
   const dataJoinOptionsSection = data.joinOptionsSection;
   const dataJoinProcessSection = data.joinProcessSection;
 
-  const navContactForm = `/${locale}/kontakt-formular`;
+  const navigateContactForm = pageRoutes.contactForm(locale);
 
   return (
     <div className="bg-white">
-      <div className="flex flex-col items-center">
-        <HeaderBanner {...data} />
-      </div>
+      <HeaderBanner {...data} />
 
       <DescriptionSection
         title={dataDescriptionSection.title}
@@ -39,7 +37,7 @@ export default function JoinScreen({ data, locale }: JoinScreenProps) {
         steps={dataJoinProcessSection.steps}
       />
 
-      <p className="flex justify-center text-center paragraph">
+      <p className="flex justify-center text-center paragraph px-6">
         {data.callToActionText}
       </p>
       <div className="flex justify-center px-6 lg:px-20 py-20">
@@ -49,7 +47,7 @@ export default function JoinScreen({ data, locale }: JoinScreenProps) {
           text={data.callToActionButton}
           font={"titleSmall"}
           onClick={() => {
-            window.open(navContactForm, "_blank", "noopener,noreferrer");
+            window.open(navigateContactForm, "_blank", "noopener,noreferrer");
           }}
         />
       </div>

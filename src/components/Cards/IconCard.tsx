@@ -45,7 +45,7 @@ export function IconCard({
   const CardContent = (
     <div className="relative group">
       <div
-        className={` min-w-[350px] max-w-[350px] h-full bg-white rounded-2xl shadow-2xl p-10 text-center ${
+        className={`max-w-[300px] lg:min-w-[350px] lg:max-w-[350px] h-full bg-white rounded-2xl shadow-2xl p-10 text-center ${
           href || action
             ? "duration-300 hover:-translate-y-5 inline-block cursor-pointer"
             : ""

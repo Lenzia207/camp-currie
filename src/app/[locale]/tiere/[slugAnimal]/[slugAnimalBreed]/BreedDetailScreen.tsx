@@ -13,12 +13,14 @@ interface BreedDetailScreenProps {
   data: Breed;
   animalData: Animal;
   hrefOtherBreed: string;
+  navigateContactForm: string;
 }
 
 export default function BreedDetailScreen({
   data,
   animalData,
   hrefOtherBreed,
+  navigateContactForm
 }: BreedDetailScreenProps) {
   const attributesList = data.attributes.list.map((item) => item);
 
@@ -30,27 +32,27 @@ export default function BreedDetailScreen({
   return (
     <div>
       <HeaderBanner title={data.name} headerImage={data.image} />
-      <DescriptionOverview description={data.description ?? ""} />
+      <DescriptionOverview description={data.description ?? "No Description"} />
 
-      <div className="px-20">
+      <div className="px-6 lg:px-20">
         <InfoSection
+          iconName={"Heart"}
           title={data.attributes.title}
           descriptionType="list"
           description={attributesList}
-          iconName={"Heart"}
         />
         {data.shop && (
           <div>
-            <div className="flex flex-col items-center justify-center pt-10 pb-20">
+            <div className="flex flex-col items-center justify-center lg:pt-10 pb-10 lg:pb-20">
               <TitleHeader title={data.shop.orderTitle} />
               <p className="paragraph text-black text-center">
                 {data.shop.orderDescription}
               </p>
             </div>
 
-            <div className="flex items-center justify-center gap-10 mb-20">
+            <div className="flex items-center justify-center gap-10 pb-10 lg:pb-20">
               {data.shop.products.map((product, index) => (
-                <Link href={""} key={index}>
+                <Link href={navigateContactForm} key={index}>
                   <AppCard
                     key={index}
                     variant="shop"
@@ -67,8 +69,10 @@ export default function BreedDetailScreen({
           </div>
         )}
         <TitleHeader title={`Weitere ${animalData.name}-Rassen`} />
+      </div>
+      <div className="py-6 lg:py-20">
 
-        <AppBanner data={otherBreeds} href={hrefOtherBreed} />
+      <AppBanner data={otherBreeds} href={hrefOtherBreed} />
       </div>
     </div>
   );

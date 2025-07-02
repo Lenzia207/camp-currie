@@ -1,6 +1,3 @@
-import { theme } from "@/config/theme";
-import React from "react";
-
 interface HeaderBannerProps {
   title: string;
   subTitle?: string;
@@ -48,8 +45,7 @@ export default function HeaderBanner({
       <div className={withSubTitle}>
         {/* Titel */}
         <h1
-          className={`relative md:text-6xl text-center text-white ${className}`}
-          style={theme.font.titleLarge}
+          className={`relative title-md lg:title-lg text-center text-white ${className}`}
         >
           {title}
         </h1>
@@ -57,8 +53,7 @@ export default function HeaderBanner({
         {/* Sub-Titel */}
         {subTitle && (
           <h2
-            className={`relative md:text-3xl text-center text-white ${className}`}
-            style={theme.font.titleAnnie}
+            className={`relative title-annie-md text-center text-white ${className}`}
           >
             {subTitle}
           </h2>

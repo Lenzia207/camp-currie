@@ -1,4 +1,3 @@
-import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { InfoCards } from "../types/join-types";
 import AppCard from "@/components/Cards/AppCards";
 import { processLinksInText } from "@/app/utils/processText/process-links-in-text";

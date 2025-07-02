@@ -1,5 +1,4 @@
 "use client";
-import { theme } from "@/config/theme";
 import AppButton from "../ui/Buttons/AppButton";
 import { submitContactForm } from "@/app/[locale]/kontakt-formular/action/contact-action";
 import { useState } from "react";

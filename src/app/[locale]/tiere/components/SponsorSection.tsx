@@ -5,6 +5,7 @@ import BlobImage from "@/components/ui/BlobImage/BlobImage";
 import { theme } from "@/config/theme";
 import AppButton from "@/components/ui/Buttons/AppButton";
 import CurvedArrow from "@/components/ui/Arrows/CurvedArrow";
+import { pageRoutes } from "@/config/page-routes";
 
 interface SponsorSectionProps {
   title: string;
@@ -23,7 +24,8 @@ export default function SponsorSection({
   buttonCallToAction,
   locale,
 }: SponsorSectionProps) {
-  const navContactForm = `/${locale}/kontakt-formular`;
+  const navContactForm = pageRoutes.contactForm(locale);
+  
   return (
     <div className="bg-white py-6 lg:py-0">
       {/* Main Content Section */}

@@ -52,7 +52,7 @@ export default function AppBanner({
       window.addEventListener("resize", updateDuplicateCount);
       return () => window.removeEventListener("resize", updateDuplicateCount);
     }
-  }, [data?.length]);
+  }, [data]); // Include the full data dependency
 
   const renderCards = (prefix: string): JSX.Element[] => {
     // Early return if no data

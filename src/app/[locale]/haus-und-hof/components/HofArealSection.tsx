@@ -1,4 +1,6 @@
+import InteractiveMap from "@/components/InteractiveMap/InteractiveMap";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
+import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 
 interface HofArealSectionProps {
   pageTitle: string;
@@ -7,11 +9,9 @@ interface HofArealSectionProps {
 export default function HofArealSection({ pageTitle }: HofArealSectionProps) {
   return (
     <div>
-      <SectionWrapper title={pageTitle}>
-        <div>
-            
-        </div>
-      </SectionWrapper>
+      <TitleHeader title={pageTitle} centred />
+
+      <InteractiveMap />
     </div>
   );
 }

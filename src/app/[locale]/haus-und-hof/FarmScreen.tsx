@@ -3,6 +3,7 @@ import { FarmPageData } from "./types/farm-types";
 import DescriptionOverview from "@/components/ui/Texts/DescriptionOverview";
 import ImageGalleryList from "./components/ImageGalleryList";
 import BulletPointBanner from "@/components/ui/Texts/BulletPointBanner";
+import HofArealSection from "./components/HofArealSection";
 
 interface FarmScreenProps {
   data: FarmPageData;
@@ -10,7 +11,7 @@ interface FarmScreenProps {
 
 export default async function FarmScreen({ data }: FarmScreenProps) {
   return (
-    <div className="mb-40">
+    <div className="mb-10 lg:mb-40">
       <HeaderBanner {...data}/>
       <div className="flex flex-col gap-6 lg:gap-20">
         <DescriptionOverview description={data.description} />
@@ -22,7 +23,7 @@ export default async function FarmScreen({ data }: FarmScreenProps) {
       />
 
       {/* Still in Process */}
-      {/* <HofArealSection pageTitle={data.hofArealSection?.header ?? ""} /> */}
+      <HofArealSection pageTitle={data.hofArealSection?.header ?? ""} />
     </div>
   );
 }

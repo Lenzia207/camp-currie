@@ -64,7 +64,7 @@ export default function ContactScreen({
       </div>
       {/* Directions Section */}
       <SectionWrapper title={locationTitle}>
-        <div className="paragraph whitespace-pre-line px-4">
+        <div className="paragraph-sm lg:paragraph whitespace-pre-line px-4">
           {processLinksInText(locationDescription, {
             manualLink: {
               searchText: "Ottenschlag 16, 4372 Sankt Georgen am Walde",

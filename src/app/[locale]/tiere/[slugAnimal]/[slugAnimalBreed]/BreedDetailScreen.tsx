@@ -45,7 +45,7 @@ export default function BreedDetailScreen({
           <div>
             <div className="flex flex-col items-center justify-center lg:pt-10 pb-10 lg:pb-20">
               <TitleHeader title={data.shop.orderTitle} />
-              <p className="paragraph text-black text-center">
+              <p className="paragraph-sm lg:paragraph text-black text-center">
                 {data.shop.orderDescription}
               </p>
             </div>

@@ -14,7 +14,7 @@ export function InfoCard({ title, description }: InfoCardProps) {
       >
         {title}
       </h2>
-      <p className="paragraph text-black text-justify whitespace-pre-line">
+      <p className="paragraph-sm lg:paragraph text-black text-justify whitespace-pre-line">
         {description}
       </p>
     </div>

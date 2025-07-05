@@ -153,6 +153,11 @@ body {
     font-size: 1.1rem;
     line-height: 1.6rem;
   }
+  .paragraph-sm {
+    font-family: "Roboto Flex";
+    font-size: .8rem;
+    line-height: 1.6rem;
+  }
   
   .paragraph-semibold {
     font-family: "Roboto Flex";

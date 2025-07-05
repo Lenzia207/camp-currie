@@ -57,7 +57,7 @@ export function ShopCard({
         </div>
 
         {/* Preis */}
-        <div className="paragraph text-black">{price}</div>
+        <div className="paragraph-sm lg:paragraph text-black">{price}</div>
       </div>
     </div>
   );

@@ -35,7 +35,7 @@ export default function InfoSection({
     }
 
     return (
-      <div className="paragraph text-black leading-relaxed">
+      <div className="paragraph-sm lg:paragraph text-black leading-relaxed">
         {description as string}
       </div>
     );
@@ -59,7 +59,7 @@ export default function InfoSection({
         </h3>
       </div>
 
-      <div className="paragraph text-black text-justify leading-relaxed whitespace-pre-line">
+      <div className="paragraph-sm lg:paragraph text-black text-justify leading-relaxed whitespace-pre-line">
         {renderDescription()}
       </div>
     </div>

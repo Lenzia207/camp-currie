@@ -50,7 +50,7 @@ export default function FAQSection({ title, questions }: FAQSectionProps) {
                 : 'max-h-0 opacity-0'
             }`}>
               <div className="pt-4 pb-2 px-2">
-                <p className="paragraph text-black text-justify whitespace-pre-line">
+                <p className="paragraph-sm lg:paragraph text-black text-justify whitespace-pre-line">
                   {item.answer}
                 </p>
               </div>

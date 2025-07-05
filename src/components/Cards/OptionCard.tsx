@@ -16,7 +16,7 @@ export function OptionCard({
       </h2>
 
       <div className="px-2 py-6 lg:px-6 lg:py-10 flex flex-col h-full">
-        <p className="paragraph px-2 lg:px-0 text-black text-start lg:text-justify mb-8 lg:mb-14 whitespace-pre-line">
+        <p className="paragraph-sm lg:paragraph px-2 lg:px-0 text-black text-start lg:text-justify mb-8 lg:mb-14 whitespace-pre-line">
           {description}
         </p>
         {bulletList && bulletList.length > 0 && (
@@ -24,7 +24,7 @@ export function OptionCard({
             {bulletList.map((item, index) => (
               <li
                 key={index}
-                className="paragraph text-black [&>*]:mt-3 relative pl-2 mb-4 w-full"
+                className="paragraph-sm lg:paragraph text-black [&>*]:mt-3 relative pl-2 mb-4 w-full"
               >
                 <span className="break-normal w-full">{item}</span>
               </li>

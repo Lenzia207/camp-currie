@@ -50,11 +50,11 @@ export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
           {/* Main Article Section */}
           <div className="flex flex-1 flex-col gap-10">
             {blog.header && (
-              <div className="paragraph text-black lg:text-justify">
+              <div className="paragraph-sm lg:paragraph text-black lg:text-justify">
                 {blog.header}
               </div>
             )}
-            <div className="paragraph text-black text-justify whitespace-pre-line">
+            <div className="paragraph-sm lg:paragraph text-black text-justify whitespace-pre-line">
               {findLinksAndMakeHref({
                 text: blog.mainText,
               })}

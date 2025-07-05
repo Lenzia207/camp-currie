@@ -22,18 +22,20 @@ export default function BulletPointBanner({
   return (
     <section className="bg-primary text-white py-16 px-4">
       {/* Title */}
-      <h2 className="text-center mb-12" style={theme.font.titleLarge}>
+      <h2 className="text-center mb-12 title-md-sm lg:title-lg">
         {title}
       </h2>
 
       {/* Two Columns */}
       <div className="flex justify-center w-full">
-        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-x-80 gap-y-8">
+        <div className="max-w-5xl lg:mx-auto grid grid-cols-1 md:grid-cols-2 lg:gap-x-80 gap-y-8">
           {bulletList.map((column, colIndex) => (
             <li key={colIndex} className="flex">
               {/* Bullet */}
-              <span className="inline-block w-4 h-4 mr-4 bg-yellow rounded-full flex-shrink-0" />
-              <span className="paragraph leading-relaxed">
+              <span className="inline-block w-2 lg:w-4 h-2 lg:h-4 mr-2 mt-1.5 lg:mr-4 bg-yellow rounded-full flex-shrink-0" />
+             
+             {/* Text */}
+              <span className="paragraph-sm lg:paragraph-sm lg:paragraph leading-relaxed">
                 {column.bulletPoint}
               </span>
             </li>

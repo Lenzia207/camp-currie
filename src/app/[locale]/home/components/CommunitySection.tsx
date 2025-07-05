@@ -27,7 +27,7 @@ export default function CommunitySection({
       <TitleHeader title={title} subTitle={subTitle} />
 
       <div className="flex flex-col lg:flex-row gap-10 p-2 lg:px-20">
-        <p className="flex-1 paragraph text-black text-justify">
+        <p className="flex-1 paragraph-sm lg:paragraph text-black text-justify">
           {description}
         </p>
 
@@ -36,7 +36,7 @@ export default function CommunitySection({
         </div>
       </div>
 
-      <p className="mt-4 px-2 lg:text-center lg:px-20 paragraph text-justify text-black">
+      <p className="mt-4 px-2 lg:text-center lg:px-20 paragraph-sm lg:paragraph text-justify text-black">
         {callToActionText}
       </p>
 

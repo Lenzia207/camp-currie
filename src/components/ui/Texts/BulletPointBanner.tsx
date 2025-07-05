@@ -35,7 +35,7 @@ export default function BulletPointBanner({
               <span className="inline-block w-2 lg:w-4 h-2 lg:h-4 mr-2 mt-1.5 lg:mr-4 bg-yellow rounded-full flex-shrink-0" />
              
              {/* Text */}
-              <span className="paragraph-sm lg:paragraph-sm lg:paragraph leading-relaxed">
+              <span className="paragraph-sm lg:paragraph leading-relaxed">
                 {column.bulletPoint}
               </span>
             </li>

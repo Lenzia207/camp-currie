@@ -24,7 +24,7 @@ export default function InfoSection({
   const renderDescription = () => {
     if (descriptionType === "list" && Array.isArray(description)) {
       return (
-        <ul className="list-disc pl-4 space-y-2 paragraph">
+        <ul className="list-disc pl-4 space-y-2 paragraph-sm lg:paragraph">
           {description.map((item, index) => (
             <li key={index} className="text-black">
               {item}

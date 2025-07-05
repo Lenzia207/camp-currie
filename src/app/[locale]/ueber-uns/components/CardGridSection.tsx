@@ -30,7 +30,7 @@ export default function CardGridSection({
             {title}
           </h3>
           <p
-            className="paragraph-sm lg:paragraph text-black leading-relaxed whitespace-pre-line"
+            className="paragraph-sm lg:paragraph-sm lg:paragraph-sm lg:paragraph text-black leading-relaxed whitespace-pre-line"
           >
             {processLinksInText(description, { autoDetectUrls: true })}
           </p>

@@ -17,7 +17,7 @@ export default function AboutScreen({ data }: AboutScreenProps) {
       <DescriptionOverview description={data.description} />
       <div className="lg:px-20">
         <InfoSection
-          descriptionType="paragraph-sm lg:paragraph"
+          descriptionType="paragraph"
           title={data.valueSection[0].title}
           description={data.valueSection[0].description}
           iconName={data.valueSection[0].icon}
@@ -26,7 +26,7 @@ export default function AboutScreen({ data }: AboutScreenProps) {
         <CurvedPath variant={"curve1"} />
 
         <InfoSection
-          descriptionType="paragraph-sm lg:paragraph"
+          descriptionType="paragraph"
           title={data.valueSection[1].title}
           description={data.valueSection[1].description}
           iconName={data.valueSection[1].icon}

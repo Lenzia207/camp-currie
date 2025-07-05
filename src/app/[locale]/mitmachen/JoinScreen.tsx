@@ -37,7 +37,7 @@ export default function JoinScreen({ data, locale }: JoinScreenProps) {
         steps={dataJoinProcessSection.steps}
       />
 
-      <p className="flex justify-center text-center paragraph px-6">
+      <p className="flex justify-center text-center paragraph-sm lg:paragraph px-6">
         {data.callToActionText}
       </p>
       <div className="flex justify-center px-6 lg:px-20 py-20">

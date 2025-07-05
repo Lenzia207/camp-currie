@@ -17,7 +17,7 @@ export default function DescriptionSection({
       <TitleHeader title={title} centred />
 
       <div className="flex flex-col lg:flex-row gap-10 mt-10">
-        <p className="flex-1 text-justify paragraph">{description}</p>
+        <p className="flex-1 text-justify paragraph-sm lg:paragraph">{description}</p>
         <div className="flex-1">
           <Image
             src={image}

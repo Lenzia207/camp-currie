@@ -21,7 +21,7 @@ export default function AppSelection({
       name={inputName}
       value={value}
       onChange={onChange}
-      className="p-2 paragraph border rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-yellow"
+      className="p-2 paragraph-sm lg:paragraph border rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-yellow"
     >
       {children}
     </select>

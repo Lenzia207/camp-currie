@@ -53,7 +53,7 @@ export default function BlogItem({
           >
             {title}
           </h2>
-          <p className="mb-6 line-clamp-3 paragraph text-black">
+          <p className="mb-6 line-clamp-3 paragraph-sm lg:paragraph text-black">
             {description}
           </p>
         </div>

@@ -1,5 +1,3 @@
-import { theme } from "@/config/theme";
-
 interface AppSelectionProps {
   required?: boolean;
   children: React.ReactNode;

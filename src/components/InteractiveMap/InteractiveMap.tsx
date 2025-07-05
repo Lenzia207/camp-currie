@@ -3,6 +3,7 @@ import React, { useRef, useState, useEffect, MouseEvent } from "react";
 import { Area } from "@/app/[locale]/haus-und-hof/data/mapType";
 import InfoChip from "./InfoChip";
 import coordsToPoints from "./utils/utils";
+import Image from "next/image";
 
 interface InteractiveMapProps {
   mapImage: string;
@@ -53,7 +54,7 @@ export default function InteractiveMap({
   return (
     <div className="relative w-full">
       {/* Camp Currie Map */}
-      <img
+      <Image
         ref={imgRef}
         src={mapImage}
         alt="Grundstück"

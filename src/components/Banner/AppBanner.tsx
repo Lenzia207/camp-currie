@@ -23,14 +23,20 @@ export default function AppBanner({
   type,
   classNameImage,
 }: AppBannerProps) {
+  // Always call hooks in the same order - move to top of component
   const containerRef = useRef<HTMLDivElement>(null);
   const [duplicateCount, setDuplicateCount] = useState(2);
 
   // Calculate how many duplicates we need based on screen width
   useEffect(() => {
+    // Early return if no data to prevent errors
+    if (!data || data.length === 0) {
+      return;
+    }
+
     const updateDuplicateCount = () => {
       const container = containerRef.current;
-      if (container) {
+      if (container && typeof window !== 'undefined') {
         // We need at least enough items to fill the screen twice (for seamless loop)
         const minDuplicates = Math.ceil(
           (window.innerWidth * 2) / (data.length * 200)
@@ -41,11 +47,19 @@ export default function AppBanner({
 
     // Update initially and on resize
     updateDuplicateCount();
-    window.addEventListener("resize", updateDuplicateCount);
-    return () => window.removeEventListener("resize", updateDuplicateCount);
-  }, [data.length]);
+    
+    if (typeof window !== 'undefined') {
+      window.addEventListener("resize", updateDuplicateCount);
+      return () => window.removeEventListener("resize", updateDuplicateCount);
+    }
+  }, [data?.length]);
 
   const renderCards = (prefix: string): JSX.Element[] => {
+    // Early return if no data
+    if (!data || data.length === 0) {
+      return [];
+    }
+
     // Typ 1: Bild-Banner
     if (type === "image") {
       return data.map((item, idx) => (
@@ -94,8 +108,23 @@ export default function AppBanner({
 
   // Create enough duplicates of the items to ensure seamless scrolling
   const allCards: JSX.Element[] = [];
-  for (let i = 0; i < duplicateCount; i++) {
-    allCards.push(...renderCards(`round-${i}`));
+  
+  // Only create duplicates if we have data
+  if (data && data.length > 0) {
+    for (let i = 0; i < duplicateCount; i++) {
+      allCards.push(...renderCards(`round-${i}`));
+    }
+  }
+
+  // Early return if no data
+  if (!data || data.length === 0) {
+    return (
+      <div className="relative overflow-hidden" ref={containerRef}>
+        <div className="flex gap-6 p-4">
+          <p className="text-gray-500">No items to display</p>
+        </div>
+      </div>
+    );
   }
 
   return (

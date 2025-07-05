@@ -1,6 +1,5 @@
 "use client";
 import { useState } from "react";
-import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import CategoryFilter from "@/components/Filters/CategoryFilter";
 import { NewsBlogs, NewsPageData } from "./types/news-types";
 import BlogItem from "./components/BlogItem";

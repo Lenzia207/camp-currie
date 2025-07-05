@@ -1,5 +1,4 @@
 "use client";
-import { theme } from "@/config/theme";
 import AppButton from "@/components/ui/Buttons/AppButton";
 import Link from "next/link";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";

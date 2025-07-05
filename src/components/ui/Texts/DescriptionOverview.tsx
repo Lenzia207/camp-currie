@@ -1,5 +1,3 @@
-import { theme } from "@/config/theme";
-
 interface DescriptionOverviewProps {
   description: string;
 }

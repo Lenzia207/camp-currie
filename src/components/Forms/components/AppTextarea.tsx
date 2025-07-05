@@ -1,5 +1,3 @@
-import { theme } from "@/config/theme";
-
 interface AppTextareaProps {
   inputName: string;
   value: string;

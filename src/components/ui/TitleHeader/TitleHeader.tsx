@@ -1,5 +1,3 @@
-import { theme } from "@/config/theme";
-
 interface TitleHeaderProps {
   title: React.ReactNode;
   subTitle?: React.ReactNode;

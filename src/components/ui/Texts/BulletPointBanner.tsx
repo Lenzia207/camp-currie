@@ -1,4 +1,3 @@
-import { theme } from "@/config/theme";
 import React from "react";
 
 interface DetailsOverviewProps {

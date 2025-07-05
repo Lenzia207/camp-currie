@@ -4,7 +4,6 @@ import DescriptionOverview from "@/components/ui/Texts/DescriptionOverview";
 import InfoSection from "@/app/[locale]/ueber-uns/components/InfoSection";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import Divider from "@/components/ui/Divider/Divider";
-import { theme } from "@/config/theme";
 import AppCard from "@/components/Cards/AppCards";
 import Link from "next/link";
 import AppBanner from "../../../../../components/Banner/AppBanner";

@@ -1,5 +1,4 @@
 import AppCard from "@/components/Cards/AppCards";
-import { theme } from "@/config/theme";
 import { ValueCard } from "../../ueber-uns/types/types";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { pageRoutes } from "@/config/page-routes";

@@ -1,6 +1,5 @@
 "use client";
 import AppButton from "@/components/ui/Buttons/AppButton";
-import { theme } from "@/config/theme";
 import Link from "next/link";
 import AppSwiper from "@/components/ImageSwiper/AppSwiper";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";

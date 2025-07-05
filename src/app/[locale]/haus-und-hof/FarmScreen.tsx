@@ -11,7 +11,7 @@ interface FarmScreenProps {
 
 export default async function FarmScreen({ data }: FarmScreenProps) {
   return (
-    <div className="mb-10 lg:mb-40">
+    <div>
       <HeaderBanner {...data}/>
       <div className="flex flex-col gap-6 lg:gap-20">
         <DescriptionOverview description={data.description} />

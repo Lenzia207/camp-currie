@@ -4,7 +4,7 @@ export type Area = {
   coords: string;
 };
 
-const areas: Area[] = [
+const polygonAreas: Area[] = [
   {
     id: "hasen",
     
@@ -26,4 +26,4 @@ const areas: Area[] = [
   },
 ];
 
-export default areas;
+export default polygonAreas;

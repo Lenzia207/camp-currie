@@ -1,8 +1,18 @@
 "use client";
 import React, { useRef, useState, useEffect, MouseEvent } from "react";
-import areas, { Area } from "./data/mapType";
+import { Area } from "@/app/[locale]/haus-und-hof/data/mapType";
+import InfoChip from "./InfoChip";
+import coordsToPoints from "./utils/utils";
 
-export default function InteractiveMap() {
+interface InteractiveMapProps {
+  mapImage: string;
+  polygonAreas: Area[];
+}
+
+export default function InteractiveMap({
+  mapImage,
+  polygonAreas,
+}: InteractiveMapProps) {
   const imgRef = useRef<HTMLImageElement>(null);
   const [dims, setDims] = useState<{ width: number; height: number } | null>(
     null
@@ -13,7 +23,7 @@ export default function InteractiveMap() {
     y: 0,
   });
 
-  // Wenn das Bild geladen ist, seine nativen Abmessungen in den State schreiben
+  // when Image is loaded,  write its natural dimensions to state
   const onImgLoad = () => {
     if (imgRef.current) {
       setDims({
@@ -23,76 +33,56 @@ export default function InteractiveMap() {
     }
   };
 
-  // Falls das Bild schon im Cache liegt, beim ersten Render prüfen
+  // if the image is already cached, check on first render
   useEffect(() => {
     if (imgRef.current?.complete) onImgLoad();
   }, []);
 
-  // Hilfsfunktion: "x1,y1,x2,y2,..." → "x1,y1 x2,y2 ..."
-  const coordsToPoints = (coords: string) =>
-    coords
-      .split(",")
-      .map((c) => c.trim())
-      .reduce<string[]>((acc, cur, i) => {
-        if (i % 2 === 0) acc.push(cur + ",");
-        else acc[acc.length - 1] += cur;
-        return acc;
-      }, [])
-      .join(" ");
+  function onHover(area: Area) {
+    return (e: MouseEvent<SVGPolygonElement>) => {
+      setHovered(area);
+      // tooltip position relative to the SVG
+      const rect = e.currentTarget.ownerSVGElement!.getBoundingClientRect();
+      setTooltipPos({
+        x: e.clientX - rect.left + 5,
+        y: e.clientY - rect.top + 5,
+      });
+    };
+  }
 
   return (
     <div className="relative w-full">
       {/* Camp Currie Map */}
       <img
         ref={imgRef}
-        src="/images/map/cc-google-map.png"
+        src={mapImage}
         alt="Grundstück"
         className="block w-full h-auto"
         onLoad={onImgLoad}
       />
 
-      {/* Erst SVG-Overlay rendern, wenn wir Width/Height kennen */}
+      {/* Render SVG overlay only when we know width/height */}
       {dims && (
         <svg
           viewBox={`0 0 ${dims.width} ${dims.height}`}
           className="absolute top-0 left-0 w-full h-full pointer-events-none"
         >
-          {areas.map((area) => (
+          {polygonAreas.map((area) => (
             <polygon
               key={area.id}
               points={coordsToPoints(area.coords)}
               fill="rgba(255,255,255,0.5)"
-              stroke="rgba(255,0,0,0.5)"
-              strokeWidth={2}
-              // Marker, dass wir Pointer‐Events im SVG haben wollen
+              // Pointer events enabled for hover and click
               style={{ pointerEvents: "all", cursor: "pointer" }}
-              onMouseEnter={(e: MouseEvent<SVGPolygonElement>) => {
-                setHovered(area);
-                // Tooltip‐Position relativ zum SVG
-                const rect =
-                  e.currentTarget.ownerSVGElement!.getBoundingClientRect();
-                setTooltipPos({
-                  x: e.clientX - rect.left + 5,
-                  y: e.clientY - rect.top + 5,
-                });
-              }}
+              onMouseEnter={onHover(area)}
               onMouseLeave={() => setHovered(null)}
-              onClick={() => alert(`Du hast ${area.title} geklickt!`)}
+              onClick={() => {}}
             />
           ))}
 
-          {/* Tooltip via foreignObject */}
+          {/* Render Info when hovered */}
           {hovered && (
-            <foreignObject
-              x={tooltipPos.x}
-              y={tooltipPos.y}
-              width={100}
-              height={30}
-            >
-              <div className="bg-white text-black text-xs p-1 rounded border">
-                {hovered.title}
-              </div>
-            </foreignObject>
+            <InfoChip x={tooltipPos.x} y={tooltipPos.y} title={hovered.title} />
           )}
         </svg>
       )}

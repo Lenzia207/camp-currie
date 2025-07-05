@@ -1,6 +1,6 @@
 import InteractiveMap from "@/components/InteractiveMap/InteractiveMap";
+import polygonAreas from "../data/mapType";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
-import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 
 interface HofArealSectionProps {
   pageTitle: string;
@@ -8,10 +8,11 @@ interface HofArealSectionProps {
 
 export default function HofArealSection({ pageTitle }: HofArealSectionProps) {
   return (
-    <div>
-      <TitleHeader title={pageTitle} centred />
-
-      <InteractiveMap />
-    </div>
+    <SectionWrapper title={pageTitle}>
+      <InteractiveMap
+        mapImage="/images/map/cc-google-map.png"
+        polygonAreas={polygonAreas}
+      />
+    </SectionWrapper>
   );
 }

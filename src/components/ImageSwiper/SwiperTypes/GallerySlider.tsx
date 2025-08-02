@@ -21,9 +21,13 @@ import HoverOverlayImage from "../../ui/Images/HoverOverlayImage";
 
 interface GallerySliderProps {
   images: string[];
+  showThumbnails?: boolean;
 }
 
-export default function GallerySlider({ images }: GallerySliderProps) {
+export default function GallerySlider({
+  images,
+  showThumbnails = true,
+}: GallerySliderProps) {
   const [thumbsSwiper, setThumbsSwiper] = useState<SwiperCore | null>(null);
   const [mainSwiper, setMainSwiper] = useState<SwiperCore | null>(null);
 
@@ -82,32 +86,34 @@ export default function GallerySlider({ images }: GallerySliderProps) {
         ))}
       </Swiper>
       {/* Thumbnail */}
-      <div className="hidden lg:block">
-        <Swiper
-          onSwiper={setThumbsSwiper}
-          loop={true}
-          spaceBetween={12}
-          slidesPerView={7}
-          freeMode={true}
-          watchSlidesProgress={true}
-          modules={[FreeMode, Navigation, Thumbs]}
-          className="thumbs mt-3 h-16 w-full rounded-lg"
-        >
-          {images.map((image, index) => (
-            <SwiperSlide key={index}>
-              <button className="flex h-full w-full items-center justify-center hover:opacity-80 transition-opacity">
-                <Image
-                  src={image}
-                  alt={image.toString()}
-                  height={1080}
-                  width={720}
-                  className="block h-full w-full object-cover rounded-lg"
-                />
-              </button>
-            </SwiperSlide>
-          ))}
-        </Swiper>
-      </div>
+      {showThumbnails && (
+        <div className="hidden lg:block">
+          <Swiper
+            onSwiper={setThumbsSwiper}
+            loop={true}
+            spaceBetween={12}
+            slidesPerView={7}
+            freeMode={true}
+            watchSlidesProgress={true}
+            modules={[FreeMode, Navigation, Thumbs]}
+            className="thumbs mt-3 h-16 w-full rounded-lg"
+          >
+            {images.map((image, index) => (
+              <SwiperSlide key={index}>
+                <button className="flex h-full w-full items-center justify-center hover:opacity-80 transition-opacity">
+                  <Image
+                    src={image}
+                    alt={image.toString()}
+                    height={1080}
+                    width={720}
+                    className="block h-full w-full object-cover rounded-lg"
+                  />
+                </button>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
+      )}
       {/* Fullscreen Modal */}
       <FullScreenModal
         isOpen={isOpen}

@@ -25,7 +25,7 @@
       {
         "icon": "User",
         "title": "Betreiber",
-        "description": "Claus Wiesinger\nclaus.w@gmx.net",
+        "description": "Claus Wiesinger\nclaus.w@gmx.net\nBetriebsnr.: 2363399",
         "iconHover": "/icons/copy-icon.png",
         "titleHover": "Email Kopieren",
         "action": "claus.w@gmx.net",

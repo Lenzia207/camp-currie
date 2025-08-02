@@ -12,7 +12,7 @@ interface FarmScreenProps {
 export default async function FarmScreen({ data }: FarmScreenProps) {
   return (
     <div>
-      <HeaderBanner {...data}/>
+      <HeaderBanner {...data} />
       <div className="flex flex-col gap-6 lg:gap-20">
         <DescriptionOverview description={data.description} />
         <ImageGalleryList items={data.imageGallerySection.farmArea ?? []} />
@@ -23,7 +23,10 @@ export default async function FarmScreen({ data }: FarmScreenProps) {
       />
 
       {/* Still in Process */}
-      <HofArealSection pageTitle={data.hofArealSection?.header ?? ""} />
+      <HofArealSection
+        pageTitle={data.hofArealSection?.header ?? ""}
+        imageMap={data.hofArealSection?.imageMap ?? ""}
+      />
     </div>
   );
 }

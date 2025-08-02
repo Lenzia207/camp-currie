@@ -4,6 +4,7 @@ import ImageDiashow from "./SwiperTypes/ImageDiashow";
 
 type GallerySliderProps = {
   variant: "gallery";
+  showThumbnails?: boolean;
   images: string[];
 };
 

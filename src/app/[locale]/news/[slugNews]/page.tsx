@@ -19,7 +19,16 @@ const BlogPost = async (props: LocaleNewsParams) => {
   return (
     <PageWrapper
       locale={locale}
-      pageContent={<BlogPostScreen blog={blogPost} locale={locale} />}
+      pageContent={
+        <BlogPostScreen
+          mainText={blogPost.mainText}
+          header={blogPost.header}
+          title={blogPost.title}
+          date={blogPost.date}
+          newImages={blogPost.images}
+          locale={locale}
+        />
+      }
     />
   );
 };

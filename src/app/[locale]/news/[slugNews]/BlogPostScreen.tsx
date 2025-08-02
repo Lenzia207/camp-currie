@@ -7,30 +7,40 @@ import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { formatDate } from "../utils/date-formatter";
 import { calculateReadingTime, formatReadingTime } from "../utils/read-time";
 import { findLinksAndMakeHref } from "@/app/utils/utils";
+import ImageSwiper from "@/components/ImageSwiper/AppSwiper";
 
 interface BlogPostScreenProps {
-  blog: NewsBlogs;
+  // blog: NewsBlogs;
   locale: string;
+  mainText: string;
+  title: string;
+  date: string;
+  newImages: string[];
+  header: string | undefined;
 }
 
-export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
-  const readingTime = calculateReadingTime(blog.mainText ?? "");
+export default function BlogPostScreen({
+  locale,
+  mainText,
+  title,
+  newImages,
+  date,
+  header,
+}: BlogPostScreenProps) {
+  const readingTime = calculateReadingTime(mainText ?? "");
 
   return (
     <article>
       <div className="max-w-7xl mx-auto px-6 lg:px-10 pt-8 bg-background">
         <div className="pb-8 lg:px-10">
-          <TitleHeader title={blog.title} />
+          <TitleHeader title={title} />
         </div>
 
         <div className="relative lg:w-11/12 aspect-video mx-auto">
-          <Image
-            src={blog.image}
-            alt={blog.title}
-            fill
-            className="object-cover rounded-t-lg"
-            sizes="(max-width: 1024px) 100vw, 1024px"
-            priority
+          <ImageSwiper
+            variant={"gallery"}
+            images={newImages}
+            showThumbnails={false}
           />
         </div>
       </div>
@@ -42,21 +52,21 @@ export default function BlogPostScreen({ blog, locale }: BlogPostScreenProps) {
                 {formatReadingTime(readingTime, locale)}
               </span>
               <span className="text-black" style={theme.font.paragraphLight}>
-                {formatDate(blog.date, locale)}
+                {formatDate(date, locale)}
               </span>
             </div>
           </header>
 
           {/* Main Article Section */}
           <div className="flex flex-1 flex-col gap-10">
-            {blog.header && (
+            {header && (
               <div className="paragraph-sm lg:paragraph text-black lg:text-justify">
-                {blog.header}
+                {header}
               </div>
             )}
             <div className="paragraph-sm lg:paragraph text-black text-justify whitespace-pre-line">
               {findLinksAndMakeHref({
-                text: blog.mainText,
+                text: mainText,
               })}
             </div>
           </div>

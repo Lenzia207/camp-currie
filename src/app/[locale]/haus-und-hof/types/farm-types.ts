@@ -8,6 +8,7 @@ export interface FarmPageData {
   quickInfoBanner: QuickInfoBanner;
   hofArealSection?: {
     header: string;
+    imageMap: string;
   };
 }
 

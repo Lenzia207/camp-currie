@@ -10,7 +10,8 @@ export interface NewsBlogs {
   title: string;
   header?: string;
   mainText: string;
-  image: string;
+  images: string[];
   date: string; // ISO date string format (YYYY-MM-DD)
   slug: string;
 }
+

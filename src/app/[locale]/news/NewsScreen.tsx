@@ -15,30 +15,31 @@ export default function NewsScreen({ data, locale }: NewsScreenProps) {
     data.blogs
   );
 
-  return (
-    <SectionWrapper title={data.title + " " + data.subTitle}>
+return (
+  <SectionWrapper title={data.title + " " + data.subTitle}>
+    <CategoryFilter
+      items={data.blogs}
+      getCategory={(cat) => cat.category ?? ""}
+      onFilterChange={setFilteredCategories}
+      defaultCategory="Alle"
+    />
 
-      <CategoryFilter
-        items={data.blogs}
-        getCategory={(cat) => cat.category ?? ""}
-        onFilterChange={setFilteredCategories}
-        defaultCategory="Alle"
-      />
-
-      <div className="flex flex-col gap-10 px-2 lg:px-20 pb-4 lg:pb-10">
-        {filteredCategories.map((item, idx) => (
+    <div className="flex flex-col gap-10 px-2 lg:px-20 pb-4 lg:pb-10">
+      {filteredCategories.map((item, idx) => {
+        return (
           <BlogItem
             key={idx}
             category={item.category ?? ""}
             title={item.title}
             description={(item.header || item.mainText) ?? ""}
-            imagePath={item.image}
+            imagePath={item.images[0]}
             slug={item.slug}
             buttonText={data.buttonText}
             locale={locale}
           />
-        ))}
-      </div>
-    </SectionWrapper>
-  );
+        );
+      })}
+    </div>
+  </SectionWrapper>
+);
 }

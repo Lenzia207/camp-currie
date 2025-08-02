@@ -60,6 +60,8 @@ export default function InteractiveMap({
         alt="Grundstück"
         className="block w-full h-auto"
         onLoad={onImgLoad}
+        width={1280}
+        height={720}
       />
 
       {/* Render SVG overlay only when we know width/height */}

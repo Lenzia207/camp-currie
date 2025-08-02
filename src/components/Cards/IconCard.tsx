@@ -12,6 +12,7 @@ interface IconCardProps {
   iconColor?: string;
   withIconBackground?: boolean; // Give a colored background. Can be used for white icons.
   action?: string | null;
+  newTab?: boolean; // If true, opens the link in a new tab
 }
 
 export function IconCard({
@@ -24,6 +25,7 @@ export function IconCard({
   titleHover,
   iconHover,
   action,
+  newTab = false,
 }: IconCardProps) {
   const Icon = getIconByName(iconName);
 
@@ -76,7 +78,11 @@ export function IconCard({
 
   if (href != null) {
     return (
-      <a href={href} target="_blank" rel="noopener noreferrer">
+      <a
+        href={href}
+        target={newTab ? "_blank" : undefined}
+        rel="noopener noreferrer"
+      >
         {CardContent}
       </a>
     );

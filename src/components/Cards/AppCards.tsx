@@ -15,6 +15,7 @@ type IconProps = {
   withIconBackground?: boolean;
   titleHover?: string;
   iconHover?: string;
+  newTab?: boolean;
 };
 
 type ImageProps = {

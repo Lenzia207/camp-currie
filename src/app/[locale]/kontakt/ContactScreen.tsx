@@ -59,6 +59,7 @@ export default function ContactScreen({
             action={card.action}
             titleHover={card.titleHover}
             iconHover={card.iconHover}
+            newTab={true}
           />
         ))}
       </div>

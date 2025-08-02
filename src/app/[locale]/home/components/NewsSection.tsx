@@ -65,7 +65,7 @@ export default function NewsSection({
             spaceBetween={isMobile ? 0 : 20}
             loop
             autoplay={{
-              delay: isMobile ? 4000 :3000,
+              delay: isMobile ? 4000 : 3000,
               disableOnInteraction: false,
             }}
             pagination={{
@@ -83,7 +83,7 @@ export default function NewsSection({
               <SwiperSlide key={idx}>
                 <div className="mb-14">
                   <NewsItem
-                    image={blog.image}
+                    image={blog.images[0] || ""}
                     date={formatDate(blog.date, locale)}
                     title={blog.title}
                     href={pageRoutes.newsDetail(locale, blog.slug)}

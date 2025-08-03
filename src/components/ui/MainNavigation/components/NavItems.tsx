@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import { Link, routing } from "@/i18n/routing";
 
 interface NavItemsProps {
@@ -10,6 +10,16 @@ interface NavItemsProps {
 }
 
 const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {
+  const [activeIndex, setActiveIndex] = useState<number | null>(null);
+
+  // Load activeIndex from localStorage on first render
+  useEffect(() => {
+    const storedIndex = localStorage.getItem("activeNavIndex");
+    if (storedIndex !== null) {
+      setActiveIndex(parseInt(storedIndex));
+    }
+  }, []);
+
   return (
     <ul
       className={`
@@ -24,16 +34,22 @@ const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {
         lg:h-auto lg:shadow-none lg:border-t-0 lg:flex lg:bg-transparent
       `}
     >
-      {navItems.map((item) => (
+      {navItems.map((item, index) => (
         <li
           key={item.href.toString()}
           className={"lg:mx-2 lg:bg-white lg:rounded"}
         >
           <Link
             href={item.href}
-            className={
-              "block px-6 py-4 text-black hover:text-primary hover:bg-gray-50 lg:hover:bg-white transition-colors duration-200"
-            }
+            onClick={() => {
+              setActiveIndex(index);
+              localStorage.setItem("activeNavIndex", index.toString());
+            }}
+            className={`block px-6 py-4 transition-colors duration-200 ${
+              activeIndex === index
+                ? "text-primary"
+                : "text-black hover:text-primary hover:bg-gray-50"
+            }`}
           >
             {item.label}
           </Link>

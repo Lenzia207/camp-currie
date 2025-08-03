@@ -22,6 +22,8 @@ export default getRequestConfig(async ({requestLocale}) => {
       ...(await import(`../../messages/${locale}/news.json`)).default,
       ...(await import(`../../messages/${locale}/contact.json`)).default,
       ...(await import(`../../messages/${locale}/footer.json`)).default,
-    }
+      ...(await import(`../../messages/${locale}/imprint.json`)).default,
+      ...(await import(`../../messages/${locale}/data-privacy.json`)).default,
+    },
   };
 });

@@ -9,11 +9,11 @@ interface ClientContactFormProps extends ContactFormData {
 }
 
 export default function ClientContactForm({
+  locale, // Destructure the locale
   title,
   description,
   successMessage,
   errorMessage,
-  locale, // Destructure the locale
   ...props
 }: ClientContactFormProps) {
   const [formStatus, setFormStatus] = useState<{

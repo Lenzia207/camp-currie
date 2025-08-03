@@ -9,4 +9,6 @@ export const pageRoutes = {
   newsDetail: (locale: string, slug: string) => `/${locale}/news/${slug}`,
   join: (locale: string) => `/${locale}/mitmachen`,
   farm: (locale: string) => `/${locale}/haus-und-hof`,
+  impressum: (locale: string) => `/${locale}/impressum`,
+  dataPrivacy: (locale: string) => `/${locale}/datenschutz`,
 } as const;

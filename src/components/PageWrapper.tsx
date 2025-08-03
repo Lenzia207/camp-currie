@@ -20,12 +20,12 @@ export default async function PageWrapper({
       <div className="bg-background">
         {landingSection}
         <MainNavigation locale={locale} />
-        
+
         <CookieBanner />
 
         <div>{pageContent}</div>
 
-        <Footer />
+        <Footer locale={locale} />
       </div>
     </CookieConsentProvider>
   );

@@ -1,6 +1,9 @@
+import { pageRoutes } from "@/config/page-routes";
 import { theme } from "@/config/theme";
+import Link from "next/link";
 
 interface FooterSectionProps {
+  locale: string;
   titleAddress: string;
   addressStreet: string;
   addressPlace: string;
@@ -9,13 +12,12 @@ interface FooterSectionProps {
   contactEmail: string;
   titleRights: string;
   dataPrivacy: string;
-  dataPrivacyLink: string;
   imprint: string;
-  imprintLink: string;
   copyRights: string;
 }
 
 export default function FooterUI({
+  locale,
   titleAddress,
   addressStreet,
   addressPlace,
@@ -77,8 +79,12 @@ export default function FooterUI({
             className="space-y-1 text-center justify-center"
             style={theme.font.paragraphLight}
           >
-            <li>{dataPrivacy}</li>
-            <li>{imprint}</li>
+            <li>
+              <Link href={pageRoutes.dataPrivacy(locale)}>{dataPrivacy}</Link>
+            </li>
+            <li>
+              <Link href={pageRoutes.impressum(locale)}>{imprint}</Link>
+            </li>
           </ul>
         </div>
       </div>

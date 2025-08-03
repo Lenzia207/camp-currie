@@ -26,7 +26,7 @@
               "description": "Wohnzimmer"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/house-dirty-aisle.jpg",
               "description": "Vorzimmer / Schmutzschleuse"
             },
             {
@@ -42,7 +42,7 @@
               "description": "Heizraum (Stückgut, Heizkörper und Fußbodenheizung)"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/house-bigger-room.jpg",
               "description": "Großes Zimmer, frisch Saniert, mit Holz Verkleidet und abgeteilt in eigenen Wohnbereich, Schlafzimmer, Wohnzimmer, Büro"
             },
             {
@@ -50,12 +50,20 @@
               "description": "Gästezimmer"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/house-smaller-room.jpg",
               "description": "Kleines Zimmer, Boden frisch geschliffen"
             },
             {
-              "image": "https://picsum.photos/1080/720?grayscale",
+              "image": "/images/house/house-balcony.jpg",
               "description": "Balkon"
+            },
+            {
+              "image": "/images/house/house-map-ground-floor.jpg",
+              "description": "Plan Erdgeschoss"
+            },
+            {
+              "image": "/images/house/house-map-upper-floor.jpg",
+              "description": "Plan Obergeschoss"
             }
           ]
         },
@@ -64,15 +72,15 @@
           "description": "Das ältere Wohnhaus (7,9 × 20,5 m) verfügt laut Plan über zwei Vollgeschosse und ein ausbaufähiges Dachgeschoss. Im Erdgeschoss finden sich eine 43 m²-Stube, ein 8 m²-Vorraum mit Treppe, eine 20 m²-Küche, ein 10 m²-Bad/WC, ein 7,8 m²-Heizraum und ein 33 m²-Hackschnitzellager; im Obergeschoss drei Zimmer (28, 20, 40 m²), Vorraum, Abstellraum und weiteres Bad/WC. Abgerundet wird das Angebot durch einen Erdkeller.",
           "areaImages": [
             {
-              "image": "/images/house/old-house.jpg",
+              "image": "/images/house/old-house-2.jpg",
               "description": "7,9m * 20,5m Außenlänge, 2 Stockwerke, plus Dachgeschoss, siehe Pläne"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/old-house-map-upper-floor.jpg",
               "description": "Im Ausbau laut Plan"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/old-house-map-ground-floor.jpg",
               "description": "EG: Stube 43m², Vorraum / Stiege 8m², Küche 20m², Badezimmer 10m² + WC, Heizraum 7,8m², Hackschnitzellager 33m²"
             },
             {
@@ -80,7 +88,7 @@
               "description": "OG: Zimmer 28m², Zimmer 20m², Vorraum / Stiege, Abstellraum, Badezimmer / WC, Zimmer 40m²"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "/images/house/old-house-celler.jpg",
               "description": "Erdkeller"
             }
           ]
@@ -110,7 +118,7 @@
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "description": "Pferdeunterstand"
             },
-                {
+            {
               "image": "https://picsum.photos/seed/picsum/1080/720",
               "description": "Geräteschuppen"
             },

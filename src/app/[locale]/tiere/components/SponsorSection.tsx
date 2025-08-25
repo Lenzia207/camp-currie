@@ -27,8 +27,7 @@ export default function SponsorSection({
   const navContactForm = pageRoutes.contactForm(locale);
 
   return (
-    <div className="bg-white py-6 lg:py-0 overflow-hidden">
-  
+    <div className="bg-white py-6 lg:py-10 overflow-hidden">
       {/* Main Content Section */}
       <div className="relative px-6 lg:px-20 flex flex-col lg:flex-row lg:items-start lg:gap-12 xl:gap-20 space-y-8 lg:space-y-0">
         <div className="flex-1 lg:max-w-[45%] z-10">

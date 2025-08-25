@@ -8,7 +8,7 @@
         {
           "name": "Hühner",
           "description": "Unsere Hühner legen täglich frische Eier und sind ein wichtiger Teil unseres Hofes.",
-          "image":         "/images/animals/chickens/chicken-family.jpg",
+          "image": "/images/animals/chickens/chicken-family.jpg",
           "breeds": [
             {
               "image": "/images/animals/chickens/Ayam-Cemani/ayam-cemani-1.png",
@@ -231,8 +231,7 @@
         {
           "name": "Pute",
           "description": "Unsere Puten sind nicht nur für ihr Fleisch bekannt, sondern auch für ihre freundliche Art. Sie leben in einer großen Herde und genießen viel Platz zum Herumlaufen.",
-          "image":         "/images/animals/pute/pute-2.jpg"
-,
+          "image": "/images/animals/pute/pute-2.jpg",
           "breeds": [
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
@@ -457,6 +456,30 @@
               }
             }
           ]
+        }
+      ]
+    },
+    "foodProductsSection": {
+      "title": "Unsere Produkte",
+      "description": "Bestellungen können individuell auf Anfrage gemacht werden. Folgende Produkte sind erhältlich:",
+      "products": [
+        {
+          "icon": "🐣",
+          "name": "Bruteier",
+          "description": "Frische Eier von unseren Hühnern.",
+          "price": "Auf Anfrage"
+        },
+        {
+          "icon": "🥩",
+          "name": "BIO Fleisch",
+          "description": "Kühe, Schafe, Hühner, Pute",
+          "price": "Auf Anfrage am Ende einer Saison"
+        },
+        {
+          "icon": "🥔",
+          "name": "Erdäpfel",
+          "description": "Heurigen Kartoffeln aus eigenem Anbau.",
+          "price": "Auf Anfrage"
         }
       ]
     },

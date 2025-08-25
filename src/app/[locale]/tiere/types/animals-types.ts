@@ -5,6 +5,7 @@ export interface AnimalsPageData {
   animalsSection: {
     animals: Animal[];
   };
+  foodProductsSection: FoodProductsSection;
   gallerySection: GallerySection;
   sponsorSection: SponsorSection;
 }
@@ -41,6 +42,19 @@ export interface Products {
   price: number;
   image: string;
   orderType: string;
+}
+
+export interface FoodProductsSection {
+  title: string;
+  description: string;
+  products: FoodProduct[];
+}
+
+export interface FoodProduct {
+  icon: string;
+  name: string;
+  description: string;
+  price: string;
 }
 
 // Gallery section for the animals page

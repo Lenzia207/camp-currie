@@ -1,7 +1,7 @@
 "use client";
 import AppButton from "../ui/Buttons/AppButton";
 import { submitContactForm } from "@/app/[locale]/kontakt-formular/action/contact-action";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { SubjectOptions } from "@/app/[locale]/kontakt-formular/types/contact-form-types";
 import AppLabel from "./components/AppLabel";
 import AppInput from "./components/AppInput";
@@ -39,15 +39,46 @@ export default function ContactForm({
   subjectOptions,
   onSubmit,
 }: ContactFormProps) {
+  // Get URL query parameters
+  const [searchParams, setSearchParams] = useState<URLSearchParams | null>(
+    null
+  );
+
   // Local state for form submission status
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
   const [formValues, setFormValues] = useState<FormState>({
     email: "",
     name: "",
-    subjectId: subjectOptions.length > 0 ? subjectOptions[0].id : "general", // Set default based on available options
+    subjectId: subjectOptions[0]?.id || "general",
     message: "",
   });
+
+  // Initialize search params and update form values accordingly
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+      const params = new URLSearchParams(window.location.search);
+      setSearchParams(params);
+
+      // Get query parameters
+      const subject = params.get("subject");
+
+      // Find the appropriate subject option
+      if (subject === "farm-products" || subject === "farm") {
+        // Find the farm products option (typically with id "farm")
+        const farmOption = subjectOptions.find(
+          (option) => option.id === "farm"
+        );
+
+        if (farmOption) {
+          setFormValues((prev) => ({
+            ...prev,
+            subjectId: farmOption.id,
+          }));
+        }
+      }
+    }
+  }, [subjectOptions]);
 
   // Get the actual email subject based on selected subject ID
   const getEmailSubject = (subjectId: string): string => {

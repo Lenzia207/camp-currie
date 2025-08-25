@@ -1,10 +1,15 @@
 import { LocaleParams } from "@/i18n/local-params";
+import ImprintDe from "./screens/ImprintDe";
+import ImprintEn from "./screens/ImprintEn";
 
-const ImpressumPage = (props: LocaleParams) => {
+const ImpressumPage = async (props: LocaleParams) => {
+  const params = await props.params;
+  const locale = params.locale;
+
   return (
     <div>
-      <h1>Impressum</h1>
-      <p>Hier finden Sie die rechtlichen Informationen zu unserer Webseite.</p>
+      {locale === "de" && <ImprintDe />}
+      {locale === "en" && <ImprintEn />}
     </div>
   );
 };

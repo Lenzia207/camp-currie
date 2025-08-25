@@ -21,7 +21,7 @@ export default async function PageWrapper({
         {landingSection}
         <MainNavigation locale={locale} />
 
-        <CookieBanner />
+        {/* <CookieBanner /> */}
 
         <div>{pageContent}</div>
 

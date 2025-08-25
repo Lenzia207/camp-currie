@@ -1,4 +1,5 @@
 import ImageSwiper from "@/components/ImageSwiper/AppSwiper";
+import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 
 interface GallerySectionProps {
@@ -11,17 +12,10 @@ export default function GallerySection({
   imageAnimals = [],
 }: GallerySectionProps) {
   return (
-    <div>
-      <div className="flex justify-center">
-        <TitleHeader title={title} />
-      </div>
-
+    <SectionWrapper title={title}>
       <div className="pb-10">
-        <ImageSwiper
-          variant={"gallery"}
-          images={imageAnimals}
-        />
+        <ImageSwiper variant={"gallery"} images={imageAnimals} />
       </div>
-    </div>
+    </SectionWrapper>
   );
 }

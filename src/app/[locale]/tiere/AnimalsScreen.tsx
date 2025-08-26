@@ -4,7 +4,7 @@ import DescriptionOverview from "@/components/ui/Texts/DescriptionOverview";
 import AnimalListSection from "./components/AnimalListSection";
 import GallerySection from "./components/GallerySection";
 import SponsorSection from "./components/SponsorSection";
-import AnimalProductSection from "./components/AnimalProductSection";
+import FarmProductSection from "./components/FarmProductSection";
 
 interface AnimalsScreenProps {
   data: AnimalsPageData;
@@ -19,7 +19,7 @@ export default function AnimalsScreen({ data, locale }: AnimalsScreenProps) {
         <DescriptionOverview {...data} />
         <AnimalListSection {...data.animalsSection} locale={locale} />
       </div>
-      <AnimalProductSection {...data.foodProductsSection} locale={locale} />
+      <FarmProductSection {...data.foodProductsSection} locale={locale} />
       <GallerySection {...data.gallerySection} />
       <SponsorSection {...data.sponsorSection} locale={locale} />
     </div>

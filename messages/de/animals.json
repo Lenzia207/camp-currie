@@ -456,6 +456,17 @@
               }
             }
           ]
+        },
+        {
+          "name": "Pferede - Einsteller",
+          "description": "",
+          "image": "https://picsum.photos/seed/picsum/1080/720",
+          "breeds": [
+            {
+              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "name": "Bei einem Pferdeeinstellerhof kann man sein Pferd unterbringen und es wird dort versorgt, z. B. mit Futter, Stall und Weidegang."
+            }
+          ]
         }
       ]
     },

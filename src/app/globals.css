@@ -172,4 +172,10 @@ body {
     line-height: 1.6rem;
     font-weight: 200;
   }
+  .paragraph-semibold-xs {
+    font-family: "Roboto Flex";
+    font-size: 0.875rem;
+    line-height: 1.6rem;
+    font-weight: 600;
+  }
 }

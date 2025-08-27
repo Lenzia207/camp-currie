@@ -1,6 +1,7 @@
 import AppCard from "@/components/Cards/AppCards";
 import { Animal } from "../types/animals-types";
 import { pageRoutes } from "@/config/page-routes";
+import { ImageHoverCard } from "@/components/Cards/ImageHoverCard";
 
 interface AnimalListSectionProps {
   animals: Animal[];
@@ -12,70 +13,36 @@ export default function AnimalListSection({
   locale,
 }: AnimalListSectionProps) {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 justify-items-center lg:justify-items-stretch gap-6 px-6 lg:px-20 ">
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 justify-items-center lg:justify-items-center gap-6 px-6 lg:px-20 items-center">
       {animals.map((animal, id) => {
         const breedList = (
-          <div className="flex flex-col items-center gap-2">
+          <div
+            className="flex flex-col justify-items-center items-center paragraph-semibold-xs gap-1 p-4"
+            key={id}
+          >
             {animal.breeds.map((breed, index) => (
-              <span key={index} className="text-black">
+              <span key={index} className="text-white justify-items-center">
                 {breed.name}
               </span>
             ))}
           </div>
         );
 
-        const slugBreedDetailPage = pageRoutes.animal(
-          locale,
-          animal.animalNameSlug
-        );
+        // const slugBreedDetailPage = pageRoutes.animal(
+        //   locale,
+        //   animal.animalNameSlug
+        // );
 
         return (
           <AppCard
-            variant="image"
-            href={slugBreedDetailPage}
             key={id}
-            image={animal.image}
+            variant="imageHover"
+            imageUrl={animal.image}
             title={animal.name}
-            description={breedList}
+            children={breedList}
           />
         );
       })}
     </div>
   );
 }
-// export default function AnimalListSection({
-//   animals,
-//   locale,
-// }: AnimalListSectionProps) {
-//   return (
-//     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 justify-items-center lg:justify-items-stretch gap-6 px-6 lg:px-20 ">
-//       {animals.map((animal, id) => {
-//         const breedList = (
-//           <div className="flex flex-col items-center gap-2">
-//             {animal.breeds.map((breed, index) => (
-//               <span key={index} className="text-black">
-//                 {breed.name}
-//               </span>
-//             ))}
-//           </div>
-//         );
-
-//         const slugBreedDetailPage = pageRoutes.animal(
-//           locale,
-//           animal.animalNameSlug
-//         );
-
-//         return (
-//           <AppCard
-//             variant="image"
-//             href={slugBreedDetailPage}
-//             key={id}
-//             image={animal.image}
-//             title={animal.name}
-//             description={breedList}
-//           />
-//         );
-//       })}
-//     </div>
-//   );
-// }

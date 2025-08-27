@@ -3,6 +3,7 @@ import { InfoCard } from "./InfoCard";
 import { ImageCard } from "./ImageCard";
 import { ShopCard } from "./ShopCard";
 import { OptionCard } from "./OptionCard";
+import { ImageHoverCard } from "./ImageHoverCard";
 
 type IconProps = {
   variant: "icon";
@@ -26,6 +27,14 @@ type ImageProps = {
   titleSize?: "medium" | "small";
   description?: string | React.ReactNode;
 };
+type ImageHoverProps = {
+  href?: string | null;
+  variant: "imageHover";
+  imageUrl: string;
+  title: string;
+  children: React.ReactNode | string;
+  childrenClassName?: string;
+};
 
 type InfoProps = {
   variant: "info";
@@ -48,9 +57,15 @@ type ShopProps = {
   product: string;
   badgeText: string;
   price: string;
-}
+};
 
-type AppCardProps = IconProps | ImageProps | InfoProps | OptionProps |ShopProps;
+type AppCardProps =
+  | IconProps
+  | ImageProps
+  | ImageHoverProps
+  | InfoProps
+  | OptionProps
+  | ShopProps;
 
 export default function AppCard(props: AppCardProps) {
   switch (props.variant) {
@@ -58,6 +73,8 @@ export default function AppCard(props: AppCardProps) {
       return <IconCard {...props} />;
     case "image":
       return <ImageCard {...props} />;
+    case "imageHover":
+      return <ImageHoverCard {...props} />;
     case "info":
       return <InfoCard {...props} />;
     case "optionInfo":

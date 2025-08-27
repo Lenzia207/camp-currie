@@ -27,7 +27,7 @@ export default function AnimalProductSection({
       <div className="flex justify-center flex-col items-center text-white">
         <p className="paragraph">{description}</p>
 
-        <div className="flex lg:flex-row gap-6 lg:gap-10">
+        <div className="grid lg:grid-cols-3 md:grid-cols-2 lg:gap-10 gap-0">
           {products.map((product, index) => (
             <Link
               href={`${pageRoutes.contactForm(

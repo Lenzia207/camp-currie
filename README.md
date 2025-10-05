@@ -67,3 +67,7 @@ messages: {
 ## Contact Form
 
 Contact form is used by [Formspree](https://formspree.io/)
+
+## Using Contents
+
+<a href="https://iconscout.com/lottie-animations/home-movement-worker" class="text-underline font-size-sm" target="_blank">Home Movement Worker</a> by <a href="https://iconscout.com/de/contributors/tanjilmah/:assets" class="text-underline font-size-sm">Animaio Studio</a> on <a href="https://iconscout.com" class="text-underline font-size-sm">IconScout</a>

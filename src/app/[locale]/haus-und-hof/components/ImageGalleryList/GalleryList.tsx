@@ -31,11 +31,8 @@ export default function GalleryList({
             selectedArea === idx ? "bg-primary text-white" : "hover:bg-gray-100"
           }`}
         >
-          <h4 style={theme.font.titleMedium}>{item.title}</h4>
-          <p
-            className="opacity-80 line-clamp-2"
-            style={theme.font.paragraphLight}
-          >
+          <h4 className="title-sm ">{item.title}</h4>
+          <p className="opacity-80 line-clamp-2 paragraph-light-xs">
             {item.description}
           </p>
         </button>

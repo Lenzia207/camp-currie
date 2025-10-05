@@ -166,16 +166,24 @@ body {
     font-weight: 600;
   }
   
+  .paragraph-semibold-xs {
+    font-family: "Roboto Flex";
+    font-size: 0.875rem;
+    line-height: 1.6rem;
+    font-weight: 600;
+  }
+
   .paragraph-light {
     font-family: "Roboto Flex";
     font-size: 1.1rem;
     line-height: 1.6rem;
     font-weight: 200;
   }
-  .paragraph-semibold-xs {
+
+  .paragraph-light-xs {
     font-family: "Roboto Flex";
     font-size: 0.875rem;
-    line-height: 1.6rem;
-    font-weight: 600;
+    line-height: 1.2rem;
+    font-weight: 100;
   }
 }

@@ -76,9 +76,9 @@ export default function ContactScreen({
           })}
         </div>
       </SectionWrapper>
-      <CookieGate>
+      {/* <CookieGate>
         <StreetMapNoSSR />
-      </CookieGate>
+      </CookieGate> */}
       <VisitUsSection {...visitUsSection} />
       <FAQSection {...faqSection} />
     </>

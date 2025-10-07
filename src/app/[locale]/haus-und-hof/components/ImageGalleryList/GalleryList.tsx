@@ -1,6 +1,4 @@
-import { theme } from "@/config/theme";
-
-interface GalleryItem {
+export interface GalleryItem {
   title: string;
   description: string;
 }

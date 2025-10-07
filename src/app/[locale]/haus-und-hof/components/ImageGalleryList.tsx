@@ -3,9 +3,7 @@ import React, { useState } from "react";
 import { ImageGalleryFarmArea } from "../types/farm-types";
 import GalleryList from "./ImageGalleryList/GalleryList";
 import ImageGallery from "./ImageGallery";
-import Image from "next/image";
-import ArrowButton from "./ImageGalleryList/ArrowButton";
-import { theme } from "@/config/theme";
+import ImageGalleryListMobile from "./ImageGalleryListMobile";
 
 interface ImageGalleryListProps {
   items: ImageGalleryFarmArea[];
@@ -68,49 +66,17 @@ export default function ImageGalleryList({ items }: ImageGalleryListProps) {
       </div>
 
       {/* Mobile view */}
-      <div className="lg:hidden flex flex-col gap-6 mb-8">
-        {items.map((item, idx) => (
-          <div
-            key={idx}
-            className={`flex flex-col bg-white rounded-xl shadow-sm overflow-hidden mx-2
-            `}
-          >
-            {/* Image */}
-            <div className="w-full p-4">
-              <h2 className="mb-2 title-md-sm">{item.title}</h2>
-              <p className="text-black mb-4 paragraph-light-xs">
-                {item.description}
-              </p>
-              <div className="relative">
-                <div className="aspect-[16/9] w-full relative">
-                  <Image
-                    fill
-                    src={currentImage.image}
-                    alt={currentImage.description}
-                    className="w-full h-full object-cover rounded-lg shadow-md"
-                  />
-                  {hasMultipleImages && (
-                    <>
-                      <ArrowButton direction="left" onClick={prevImage} />
-                      <ArrowButton direction="right" onClick={nextImage} />
-                    </>
-                  )}
-                </div>
-                <div className="flex justify-between items-center mt-4">
-                  <p style={theme.font.paragraphLight}>
-                    {currentImage.description}
-                  </p>
-                  {hasMultipleImages && (
-                    <span className="text-sm text-gray-500">
-                      {currentImageIndex + 1} / {selectedItem.areaImages.length}
-                    </span>
-                  )}
-                </div>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
+      <ImageGalleryListMobile
+        items={items}
+        currentImageIndex={currentImageIndex}
+        currentImage={currentImage}
+        hasMultipleImages={hasMultipleImages}
+        selectedArea={selectedArea}
+        setCurrentImageIndex={setCurrentImageIndex}
+        setSelectedArea={setSelectedArea}
+        prevImage={prevImage}
+        nextImage={nextImage}
+      />
     </div>
   );
 }

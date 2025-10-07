@@ -1,6 +1,5 @@
 "use client";
 
-import CookieGate from "@/components/Cookies/CookieGate";
 import AppCard from "@/components/Cards/AppCards";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import dynamic from "next/dynamic";
@@ -14,12 +13,13 @@ import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/google-maps" title="google maps Icons">Google maps Icons erstellt von Freepik - Flaticon</a>
 // TODO Add to impressum: <a href="https://www.flaticon.com/de/kostenlose-icons/kopieren" title="kopieren Icons">Kopieren Icons erstellt von Pixel perfect - Flaticon</a>
+// TODO Add to impressum: <a href="https://iconscout.com/lottie-animations/home-movement-worker" class="text-underline font-size-sm" target="_blank">Home Movement Worker</a> by <a href="https://iconscout.com/de/contributors/tanjilmah/:assets" class="text-underline font-size-sm">Animaio Studio</a> on <a href="https://iconscout.com" class="text-underline font-size-sm">IconScout</a>
 
 // Avoid hydration error by using dynamic import
-const StreetMapNoSSR = dynamic(
-  () => import("./components/StreetMap/StreetMap"),
-  { ssr: false }
-);
+// const StreetMapNoSSR = dynamic(
+//   () => import("./components/StreetMap/StreetMap"),
+//   { ssr: false }
+// );
 
 interface KontaktScreenProps {
   title: string;

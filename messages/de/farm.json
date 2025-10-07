@@ -84,7 +84,7 @@
               "description": "EG: Stube 43m², Vorraum / Stiege 8m², Küche 20m², Badezimmer 10m² + WC, Heizraum 7,8m², Hackschnitzellager 33m²"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
               "description": "OG: Zimmer 28m², Zimmer 20m², Vorraum / Stiege, Abstellraum, Badezimmer / WC, Zimmer 40m²"
             },
             {
@@ -98,32 +98,32 @@
           "description": "Der Wirtschaftstrakt oder auch Bergeraum besteht aus 120m² Fläche, mit einer Seilwinde, Autostellplätzen, direkter Sicht auf die Ställe, sowie den den Pferdeställen inkl. Paddocks (2x1er + 1x 2-3er), mit direktem Zugang zum Reitplatz sowie den Winterweiden und der Nordquelle (inkl. Lehmhütte)",
           "areaImages": [
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
               "description": "Bergeraum mit 118m² inkl. Seilwinde"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
               "description": "Senkgrupe beim Wirtschaftstrakt"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
               "description": "Umzäunte Koppeln"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
               "description": "Reitplatz"
             },
 
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
               "description": "Pferdeunterstand"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
               "description": "Geräteschuppen"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
               "description": "Autostellplätzen"
             }
           ]
@@ -133,11 +133,11 @@
           "description": "Bei dem Mitteltrakt, oder auch Wirtschaftsbereich wurde 2023 das Dach saniert, er besteht aus dem unteren Bereich, den Ställen, sowie dem Heulager mit einer gesammtfläche von ca 210m² (EG) + 230m² im OG",
           "areaImages": [
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
               "description": "Heulager (230 m²)"
             },
             {
-              "image": "https://picsum.photos/seed/picsum/1080/720",
+              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
               "description": "Ställe (65 m², 68 m², 181 m²)"
             }
           ]
@@ -158,28 +158,28 @@
       "header": "Details in Übersicht",
       "bulletList": [
         {
-          "bulletPoint": "Lorem ipsum dolor sit amet"
+          "bulletPoint": "26 Hektar arrondierte Landwirtschaftsfläche mit 6ha Wald, 6ha Acker und 14ha Wiese"
         },
         {
-          "bulletPoint": "Lorem ipsum dolor sit amet"
+          "bulletPoint": "3 natürliche Quellen und eine Sumpffläche auf dem Grundstück"
         },
         {
-          "bulletPoint": "Lorem ipsum dolor sit amet"
+          "bulletPoint": "Auszugshaus 2023/24 komplett saniert mit neuem Heizsystem"
         },
         {
-          "bulletPoint": "Lorem ipsum dolor sit amet"
+          "bulletPoint": "Wirtschaftsgebäude: 118m² Bergeraum, 230m² Heulager, 314m² Ställe"
         },
         {
-          "bulletPoint": "Lorem ipsum dolor sit amet"
+          "bulletPoint": "Vielfältige Tierhaltung: Kühe, Schafe, Hühner, Puten, Gänse, Perlhühner"
         },
         {
-          "bulletPoint": "Lorem ipsum dolor sit amet"
+          "bulletPoint": "Seltene Hühnerrassen: Ayam Cemani, Gà H'Mông, Bayrische Landzwerge"
         },
         {
-          "bulletPoint": "Lorem ipsum dolor sit amet"
+          "bulletPoint": "10 Minuten von Königswiesen, 1 Stunde von Linz entfernt"
         },
         {
-          "bulletPoint": "Lorem ipsum dolor sit amet"
+          "bulletPoint": "Gemeinschaftsprojekt mit 4-6 Bewohnern seit Dezember 2022"
         }
       ]
     },

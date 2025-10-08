@@ -14,8 +14,8 @@ interface InfoChipProps {
 export default function InfoChip({ x, y, title }: InfoChipProps) {
   return (
     // Tooltip via foreignObject
-    <foreignObject x={x} y={y} width={150} height={50}>
-      <div className="bg-white text-black title-md-sm p-2 rounded border">
+    <foreignObject x={x} y={y} width={150} height={100}>
+      <div className="bg-white text-center text-black title-md-sm p-2 rounded-lg border">
         {title}
       </div>
     </foreignObject>

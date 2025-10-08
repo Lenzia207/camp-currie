@@ -19,10 +19,24 @@ export default function InteractiveMap({
     null
   );
   const [hovered, setHovered] = useState<Area | null>(null);
+  const [clicked, setClicked] = useState<Area | null>(null);
   const [tooltipPos, setTooltipPos] = useState<{ x: number; y: number }>({
     x: 0,
     y: 0,
   });
+  const [isMobile, setIsMobile] = useState(false);
+
+  // Detect if device is mobile
+  useEffect(() => {
+    const checkIfMobile = () => {
+      setIsMobile(window.innerWidth <= 768 || "ontouchstart" in window);
+    };
+
+    checkIfMobile();
+    window.addEventListener("resize", checkIfMobile);
+
+    return () => window.removeEventListener("resize", checkIfMobile);
+  }, []);
 
   // when Image is loaded,  write its natural dimensions to state
   const onImgLoad = () => {
@@ -41,13 +55,47 @@ export default function InteractiveMap({
 
   function onHover(area: Area) {
     return (e: MouseEvent<SVGPolygonElement>) => {
-      setHovered(area);
-      // tooltip position relative to the SVG
-      const rect = e.currentTarget.ownerSVGElement!.getBoundingClientRect();
-      setTooltipPos({
-        x: e.clientX - rect.left + 5,
-        y: e.clientY - rect.top + 5,
-      });
+      if (!isMobile) {
+        setHovered(area);
+        // tooltip position relative to the SVG - positioned above the cursor
+        const rect = e.currentTarget.ownerSVGElement!.getBoundingClientRect();
+        setTooltipPos({
+          x: e.clientX - rect.left,
+          y: e.clientY - rect.top - 10, // Position 10px above the cursor
+        });
+      }
+    };
+  }
+
+  function onMouseMove(area: Area) {
+    return (e: MouseEvent<SVGPolygonElement>) => {
+      if (!isMobile && hovered?.id === area.id) {
+        // Update tooltip position as mouse moves
+        const rect = e.currentTarget.ownerSVGElement!.getBoundingClientRect();
+        setTooltipPos({
+          x: e.clientX - rect.left,
+          y: e.clientY - rect.top - 10,
+        });
+      }
+    };
+  }
+
+  function onClick(area: Area) {
+    return (e: MouseEvent<SVGPolygonElement>) => {
+      if (isMobile) {
+        if (clicked?.id === area.id) {
+          // If same area clicked again, hide tooltip
+          setClicked(null);
+        } else {
+          // Show tooltip for new area
+          setClicked(area);
+          const rect = e.currentTarget.ownerSVGElement!.getBoundingClientRect();
+          setTooltipPos({
+            x: e.clientX - rect.left,
+            y: e.clientY - rect.top - 10,
+          });
+        }
+      }
     };
   }
 
@@ -74,18 +122,35 @@ export default function InteractiveMap({
             <polygon
               key={area.id}
               points={coordsToPoints(area.coords)}
-              fill="rgba(255,255,255,0.5)"
+              fill={area.color}
+              opacity={
+                (isMobile ? clicked?.id === area.id : hovered?.id === area.id)
+                  ? 0.8
+                  : 0.4
+              }
               // Pointer events enabled for hover and click
-              style={{ pointerEvents: "all", cursor: "pointer" }}
+              style={{
+                pointerEvents: "all",
+                cursor: "pointer",
+              }}
+              stroke={area.color}
+              strokeWidth="12"
+              strokeLinejoin="round"
+              strokeLinecap="round"
               onMouseEnter={onHover(area)}
-              onMouseLeave={() => setHovered(null)}
-              onClick={() => {}}
+              onMouseMove={onMouseMove(area)}
+              onMouseLeave={() => !isMobile && setHovered(null)}
+              onClick={onClick(area)}
             />
           ))}
 
-          {/* Render Info when hovered */}
-          {hovered && (
-            <InfoChip x={tooltipPos.x} y={tooltipPos.y} title={hovered.title} />
+          {/* Render Info when hovered (desktop) or clicked (mobile) */}
+          {((!isMobile && hovered) || (isMobile && clicked)) && (
+            <InfoChip
+              x={tooltipPos.x}
+              y={tooltipPos.y}
+              title={isMobile ? clicked?.title || "" : hovered?.title || ""}
+            />
           )}
         </svg>
       )}

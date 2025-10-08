@@ -81,7 +81,7 @@ export default function NewsSection({
           >
             {blogs?.map((blog: NewsBlogs, idx) => (
               <SwiperSlide key={idx}>
-                <div className="mb-14">
+                <div className="mb-14 h-[400px] flex flex-col">
                   <NewsItem
                     image={blog.images[0] || ""}
                     date={formatDate(blog.date, locale)}

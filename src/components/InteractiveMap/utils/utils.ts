@@ -10,4 +10,13 @@ const coordsToPoints = (coords: string) =>
     }, [])
     .join(" ");
 
+import {
+  sanitizeInput,
+  isValidContent,
+  isValidEmail,
+  validateContactForm,
+} from "./validation";
+
 export default coordsToPoints;
+
+export { sanitizeInput, isValidContent, isValidEmail, validateContactForm };

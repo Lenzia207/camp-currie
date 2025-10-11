@@ -1,15 +1,21 @@
 "use client";
 import AppButton from "../ui/Buttons/AppButton";
-import { submitContactForm } from "@/app/[locale]/kontakt-formular/action/contact-action";
-import { useState, useEffect } from "react";
+import { useState, useRef } from "react";
 import { SubjectOptions } from "@/app/[locale]/kontakt-formular/types/contact-form-types";
 import AppLabel from "./components/AppLabel";
 import AppInput from "./components/AppInput";
 import AppSelection from "./components/AppSelection";
 import AppTextarea from "./components/AppTextarea";
+import { toast } from "react-toastify";
+import ReCAPTCHA from "react-google-recaptcha";
+import {
+  sanitizeInput,
+  validateContactForm,
+} from "../InteractiveMap/utils/utils";
+import { sendEmailJS } from "@/app/utils/utils";
 
 // Define FormState type for better maintainability
-type FormState = {
+export type FormState = {
   email: string;
   name: string;
   subjectId: string;
@@ -26,7 +32,6 @@ export interface ContactFormProps {
   loadingButtonLabel: string;
   locale?: string;
   subjectOptions: SubjectOptions[];
-  onSubmit?: (data: FormData) => Promise<void>;
 }
 
 export default function ContactForm({
@@ -37,109 +42,81 @@ export default function ContactForm({
   submitButtonLabel,
   loadingButtonLabel,
   subjectOptions,
-  onSubmit,
 }: ContactFormProps) {
-  // Get URL query parameters
-  const [searchParams, setSearchParams] = useState<URLSearchParams | null>(
-    null
-  );
-
-  // Local state for form submission status
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [formError, setFormError] = useState<string | null>(null);
-  const [formValues, setFormValues] = useState<FormState>({
-    email: "",
+  const [userInput, setUserInput] = useState<FormState>({
     name: "",
-    subjectId: subjectOptions[0]?.id || "general",
+    email: "",
+    subjectId: subjectOptions.length > 0 ? subjectOptions[0].id : "",
     message: "",
   });
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [recaptchaToken, setRecaptchaToken] = useState<string | null>(null);
+  const [formError, setFormError] = useState<string | null>(null);
 
-  // Initialize search params and update form values accordingly
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-      const params = new URLSearchParams(window.location.search);
-      setSearchParams(params);
+  const recaptchaRef = useRef<ReCAPTCHA>(null);
 
-      // Get query parameters
-      const subject = params.get("subject");
+  const handleChange: React.ChangeEventHandler<
+    HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+  > = (e) => {
+    const { name, value } = e.target;
 
-      // Find the appropriate subject option
-      if (subject === "farm-products" || subject === "farm") {
-        // Find the farm products option (typically with id "farm")
-        const farmOption = subjectOptions.find(
-          (option) => option.id === "farm"
-        );
-
-        if (farmOption) {
-          setFormValues((prev) => ({
-            ...prev,
-            subjectId: farmOption.id,
-          }));
-        }
-      }
+    if (!Object.prototype.hasOwnProperty.call(userInput, name)) {
+      return;
     }
-  }, [subjectOptions]);
 
-  // Get the actual email subject based on selected subject ID
-  const getEmailSubject = (subjectId: string): string => {
-    const selectedOption = subjectOptions.find(
-      (option) => option.id === subjectId
-    );
-    return selectedOption?.emailSubject || "Contact Form Submission";
+    const sanitizedValue = sanitizeInput(value);
+
+    setUserInput((prev) => ({
+      ...prev,
+      [name]: sanitizedValue,
+    }));
   };
 
-  // Handle form submission
-  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
+  const handleRecaptchaChange = (token: string | null) => {
+    setRecaptchaToken(token);
+  };
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+
+    if (!validateContactForm(userInput, recaptchaToken)) {
+      console.log("Validation failed", userInput); // Add this
+      return;
+    }
+
     setIsSubmitting(true);
-    setFormError(null);
 
     try {
-      const formData = new FormData(event.currentTarget);
+      const templateParams = {
+        name: userInput.name,
+        email: userInput.email,
+        message: userInput.message,
+        reply_to: userInput.email,
+        to_email: process.env.NEXT_PUBLIC_CONTACT_TO,
+        recaptcha_token: recaptchaToken,
+        timestamp: new Date().toISOString(),
+      };
+      console.log("Template params:", templateParams); // Add this
 
-      // Replace subject ID with actual email subject
-      const subjectId = formValues.subjectId;
-      formData.set("subject", getEmailSubject(subjectId));
-      // Save original subject ID for reference
-      formData.set("subjectId", subjectId);
+      const res = await sendEmailJS(templateParams);
 
-      if (onSubmit) {
-        // Use the prop if provided
-        await onSubmit(formData);
-      } else {
-        // Otherwise use the server action directly
-        const result = await submitContactForm("", formData);
-        if (typeof result === "string" && result.includes("Error")) {
-          setFormError(result);
-        } else {
-          // Clear form on success
-          setFormValues({
-            email: "",
-            name: "",
-            subjectId: "general",
-            message: "",
-          });
-        }
+      if (res.status === 200) {
+        toast.success("Message sent successfully!");
+        setUserInput({
+          name: "",
+          email: "",
+          subjectId: subjectOptions.length > 0 ? subjectOptions[0].id : "",
+          message: "",
+        });
+        setRecaptchaToken(null);
+        recaptchaRef.current?.reset();
       }
     } catch (error) {
-      console.error("Error submitting form:", error);
-      setFormError("An unexpected error occurred. Please try again.");
+      console.error("EmailJS error:", error);
+      toast.error("Failed to send message. Please try again later.");
     } finally {
       setIsSubmitting(false);
     }
-  };
-
-  // Handle form input changes
-  const handleChange = (
-    e: React.ChangeEvent<
-      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
-    >
-  ) => {
-    const { name, value } = e.target;
-    setFormValues((prev) => ({
-      ...prev,
-      [name]: value,
-    }));
   };
 
   return (
@@ -158,7 +135,7 @@ export default function ContactForm({
         <AppInput
           required
           inputName="email"
-          value={formValues.email}
+          value={userInput.email}
           onChange={handleChange}
         />
       </div>
@@ -168,7 +145,7 @@ export default function ContactForm({
         <AppInput
           required
           inputName="name"
-          value={formValues.name}
+          value={userInput.name}
           onChange={handleChange}
         />
       </div>
@@ -177,7 +154,7 @@ export default function ContactForm({
         <AppLabel htmlFor="subjectId" messageLabel={subjectLabel} />
         <AppSelection
           inputName="subjectId"
-          value={formValues.subjectId}
+          value={userInput.subjectId}
           onChange={handleChange}
         >
           {subjectOptions.map((option) => (
@@ -193,8 +170,25 @@ export default function ContactForm({
         <AppTextarea
           required
           inputName={"message"}
-          value={formValues.message}
+          value={userInput.message}
           onChange={handleChange}
+        />
+      </div>
+
+      {/* reCAPTCHA v2 checkbox */}
+      <div className="flex justify-center my-4">
+        <ReCAPTCHA
+          ref={recaptchaRef}
+          sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || ""}
+          onChange={handleRecaptchaChange}
+          onExpired={() => {
+            setRecaptchaToken(null);
+            toast.warning("reCAPTCHA expired. Please verify again.");
+          }}
+          onErrored={() => {
+            console.error("reCAPTCHA error occurred");
+            toast.error("reCAPTCHA error. Please refresh the page.");
+          }}
         />
       </div>
 
@@ -202,11 +196,14 @@ export default function ContactForm({
         <AppButton
           variant="general"
           type="submit"
-          value="Submit"
+          // value="Submit"
           text={isSubmitting ? loadingButtonLabel : submitButtonLabel}
           font="titleSmall"
-          disabled={isSubmitting}
-        />
+          disabled={isSubmitting || !recaptchaToken}
+          onClick={() => console.log("Button clicked")}
+        >
+          {isSubmitting ? "Sending..." : "Send Message"}
+        </AppButton>
       </div>
     </form>
   );

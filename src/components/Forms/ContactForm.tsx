@@ -1,6 +1,6 @@
 "use client";
 import AppButton from "../ui/Buttons/AppButton";
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import { SubjectOptions } from "@/app/[locale]/kontakt-formular/types/contact-form-types";
 import AppLabel from "./components/AppLabel";
 import AppInput from "./components/AppInput";
@@ -11,8 +11,9 @@ import ReCAPTCHA from "react-google-recaptcha";
 import {
   sanitizeInput,
   validateContactForm,
-} from "../InteractiveMap/utils/utils";
+} from "../InteractiveMap/utils/validation";
 import { sendEmailJS } from "@/app/utils/utils";
+import { useSearchParams } from "next/navigation";
 
 // Define FormState type for better maintainability
 export type FormState = {
@@ -54,6 +55,26 @@ export default function ContactForm({
   const [formError, setFormError] = useState<string | null>(null);
 
   const recaptchaRef = useRef<ReCAPTCHA>(null);
+  const searchParams = useSearchParams();
+
+  // Handle URL parameters for pre-selecting form values
+  useEffect(() => {
+    const subject = searchParams.get("subject");
+
+    if (subject) {
+      // Find the corresponding subject option
+      const subjectOption = subjectOptions.find(
+        (option) => option.id.toLowerCase() === subject.toLowerCase()
+      );
+
+      if (subjectOption) {
+        setUserInput((prev) => ({
+          ...prev,
+          subjectId: subjectOption.id,
+        }));
+      }
+    }
+  }, [searchParams, subjectOptions]);
 
   const handleChange: React.ChangeEventHandler<
     HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement

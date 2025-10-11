@@ -1,5 +1,6 @@
 "use client";
 import dynamic from "next/dynamic";
+import { Suspense } from "react";
 import { ContactFormData } from "./types/contact-form-types";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 
@@ -24,7 +25,9 @@ export default function ClientContactForm({
   return (
     <div className="pt-4 pb-10">
       <SectionWrapper title={title} paragraph={description}>
-        <ContactFormNoSSR locale={locale} {...props} />
+        <Suspense fallback={<div>Loading form...</div>}>
+          <ContactFormNoSSR locale={locale} {...props} />
+        </Suspense>
       </SectionWrapper>
     </div>
   );

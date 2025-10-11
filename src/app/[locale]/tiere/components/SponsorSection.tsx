@@ -5,7 +5,7 @@ import BlobImage from "@/components/ui/BlobImage/BlobImage";
 import { theme } from "@/config/theme";
 import AppButton from "@/components/ui/Buttons/AppButton";
 import CurvedArrow from "@/components/ui/Arrows/CurvedArrow";
-import { pageRoutes } from "@/config/page-routes";
+import { pageRoutes, subjectOptions } from "@/config/page-routes";
 
 interface SponsorSectionProps {
   title: string;
@@ -24,8 +24,6 @@ export default function SponsorSection({
   buttonCallToAction,
   locale,
 }: SponsorSectionProps) {
-  const navContactForm = pageRoutes.contactForm(locale);
-
   return (
     <div className="bg-white py-6 lg:py-10 overflow-hidden">
       {/* Main Content Section */}
@@ -57,7 +55,10 @@ export default function SponsorSection({
             text={buttonCallToAction}
             font={"titleSmall"}
             onClick={() => {
-              window.open(navContactForm, "_blank", "noopener,noreferrer");
+              const contactFormUrl = `${pageRoutes.contactForm(locale)}${
+                subjectOptions.animals
+              }`;
+              window.open(contactFormUrl, "_blank", "noopener,noreferrer");
             }}
           />
         </div>

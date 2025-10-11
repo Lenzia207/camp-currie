@@ -12,3 +12,11 @@ export const pageRoutes = {
   impressum: (locale: string) => `/${locale}/impressum`,
   dataPrivacy: (locale: string) => `/${locale}/datenschutz`,
 } as const;
+
+export const subjectOptions = {
+  general: "?subject=general",
+  join: "?subject=join",
+  volunteer: "?subject=volunteer",
+  farm: "?subject=farm",
+  animals: "?subject=animals",
+};

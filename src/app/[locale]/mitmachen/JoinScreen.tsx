@@ -1,5 +1,5 @@
 "use client";
-import { pageRoutes } from "@/config/page-routes";
+import { pageRoutes, subjectOptions } from "@/config/page-routes";
 import DescriptionSection from "./components/DescriptionSection";
 import JoinOptionsSection from "./components/JoinOptionsSection";
 import JoinProcessSection from "./components/JoinProcessSection";
@@ -15,8 +15,6 @@ export default function JoinScreen({ data, locale }: JoinScreenProps) {
   const dataDescriptionSection = data.descriptionSection;
   const dataJoinOptionsSection = data.joinOptionsSection;
   const dataJoinProcessSection = data.joinProcessSection;
-
-  const navigateContactForm = pageRoutes.contactForm(locale);
 
   return (
     <div className="bg-white">
@@ -47,7 +45,10 @@ export default function JoinScreen({ data, locale }: JoinScreenProps) {
           text={data.callToActionButton}
           font={"titleSmall"}
           onClick={() => {
-            window.open(navigateContactForm, "_blank", "noopener,noreferrer");
+            const contactFormUrl = `${pageRoutes.contactForm(locale)}${
+              subjectOptions.join
+            }`;
+            window.open(contactFormUrl, "_blank", "noopener,noreferrer");
           }}
         />
       </div>

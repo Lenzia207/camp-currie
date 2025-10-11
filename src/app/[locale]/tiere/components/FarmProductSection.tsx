@@ -1,7 +1,7 @@
 import SpotlightCard from "@/components/Cards/SpotlightCard";
 import CardContent from "./CardContent";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
-import { pageRoutes } from "@/config/page-routes";
+import { pageRoutes, subjectOptions } from "@/config/page-routes";
 import Link from "next/link";
 
 interface AnimalProductSectionProps {
@@ -30,9 +30,7 @@ export default function AnimalProductSection({
         <div className="grid lg:grid-cols-3 md:grid-cols-2 lg:gap-10 gap-0">
           {products.map((product, index) => (
             <Link
-              href={`${pageRoutes.contactForm(
-                locale
-              )}?subject=farm&product=${encodeURIComponent(product.name)}`}
+              href={`${pageRoutes.contactForm(locale)}${subjectOptions.farm}`}
               key={index}
             >
               <SpotlightCard key={index}>

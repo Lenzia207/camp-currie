@@ -10,13 +10,15 @@ type IconProps = {
   href?: string | null;
   action?: string | null;
   title: string;
-  description: string;
+  description?: string;
   iconName: string;
   iconColor?: string;
   withIconBackground?: boolean;
   titleHover?: string;
   iconHover?: string;
   newTab?: boolean;
+  onMobileText?: string;
+  onMobileButton?: string;
 };
 
 type ImageProps = {

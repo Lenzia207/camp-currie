@@ -124,14 +124,14 @@ body {
     font-family: "Anton";
     font-size: 3.5rem;
     line-height: 1.1;
-    letter-spacing: 0.05rem;
+    letter-spacing: 0.03rem;
   }
   
   .title-md {
     font-family: "Anton";
     font-size: 2rem;
     line-height: 1.2;
-    letter-spacing: 0.04rem;
+    letter-spacing: 0.03rem;
   }
   
   .title-md-sm {
@@ -145,7 +145,7 @@ body {
     font-family: "Anton";
     font-size: 1rem;
     line-height: 1.4;
-    letter-spacing: 0.05rem;
+    letter-spacing: 0.02rem;
   }
   
   .paragraph {
@@ -156,7 +156,7 @@ body {
   .paragraph-sm {
     font-family: "Roboto Flex";
     font-size: .8rem;
-    line-height: 1.6rem;
+    line-height: 1rem;
   }
   
   .paragraph-semibold {

@@ -1,3 +1,4 @@
+import exp from "constants";
 import { FAQSectionData } from "../../home/types/home-types";
 
 /**
@@ -8,7 +9,9 @@ export interface ContactPageData {
   description: string;
   contactCards: ContactCard[];
   locationTitle: string;
-  locationDescription: string;
+  arrivalByBus: string;
+  arrivalByCar: string;
+  locationCards: LocationCard[];
   visitUsSection: VisitUsSectionData;
   faqSection: FAQSectionData;
 }
@@ -17,6 +20,17 @@ export interface ContactPageData {
  * Type declarations for the contact cards.
  */
 export interface ContactCard {
+  id: string;
+  icon: string;
+  title: string;
+  description: string;
+  href?: string | null;
+  action?: string | null;
+  titleHover?: string;
+  iconHover?: string;
+}
+
+export interface LocationCard {
   id: string;
   icon: string;
   title: string;

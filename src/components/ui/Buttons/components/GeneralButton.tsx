@@ -31,7 +31,7 @@ export default function GeneralButton({
       value={value}
       {...props}
     >
-      {text}
+      <div className="paragraph">{text}</div>
     </button>
   );
 }

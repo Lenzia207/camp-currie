@@ -33,7 +33,38 @@
       }
     ],
     "locationTitle": "Wegbeschreibung",
-    "locationDescription": "Die Anreise mit dem Bus (https://www.oebb.at) ist problemlos möglich. Gib dafür als Ziel eine der folgenden ÖBB-Haltestellen ein:\n\n\u2022\u2001„Königswiesen Kirche“ oder „Königswiesen Linzerstraße“ (Bus 340)\n\u2022\u2001„St. Georgen am Walde Pflegkreuz“ (Bus 379)\n\nBitte vereinbare dir im Voraus einen Termin mit uns, damit wir dich pünktlich an der Haltestelle abholen können.\n\nWenn du mit dem Auto anreist, verwende bitte exakt die Adresse:\n\nOttenschlag 16, 4372 Sankt Georgen am Walde \nsonst führt dich dein Navi unter Umständen an einen falschen Ort. 😉",
+    "arrivalByBus": "Die Anreise mit dem Bus ist problemlos möglich. Gib dafür als Ziel eine der folgenden ÖBB-Haltestellen ein:",
+    "locationCards": [
+      {
+        "icon": "Bus",
+        "title": "Haltestelle",
+        "description": "Königswiesen Kirche (Bus 340)",
+        "href": "https://fahrplan.oebb.at/webapp/?S=Linz&Z=K%C3%B6nigswiesen%20Kirche#!P|TP!H|719717",
+        "titleHover": "Öffne Fahrplan der ÖBB",
+        "iconHover": "/icons/Oebb-white.png",
+        "action": null
+      },
+      {
+        "icon": "Bus",
+        "title": "Haltestelle",
+        "description": "Königswiesen Linzerstraße (Bus 340)",
+        "href": "https://fahrplan.oebb.at/webapp/?S=Linz&Z=K%C3%B6nigswiesen%20Linzerstra%C3%9Fe#!P|TP!H|719717",
+        "titleHover": "Öffne Fahrplan der ÖBB",
+        "iconHover": "/icons/Oebb-white.png",
+        "action": null
+      },
+      {
+        "icon": "Bus",
+        "title": "Haltestelle",
+        "description": "St. Georgen am Walde Pflegkreuz“ (Bus 379)",
+        "href": "https://fahrplan.oebb.at/webapp/?S=Linz&Z=St.%20Georgen%20am%20Walde%20Pflegkreuz#!P|TP!H|719717",
+        "titleHover": "Öffne Fahrplan der ÖBB",
+        "iconHover": "/icons/Oebb-white.png",
+        "action": null
+      }
+    ],
+
+    "arrivalByCar": "Wenn du mit dem Auto anreist, verwende bitte exakt die Adresse:\n\nOttenschlag 16, 4372 Sankt Georgen am Walde",
     "visitUsSection": {
       "title": "Besuche Uns",
       "socialMedia": {

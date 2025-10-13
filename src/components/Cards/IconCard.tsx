@@ -7,12 +7,14 @@ interface IconCardProps {
   title: string;
   titleHover?: string;
   iconHover?: string;
-  description: string;
+  description?: string;
   iconName: string;
   iconColor?: string;
   withIconBackground?: boolean; // Give a colored background. Can be used for white icons.
   action?: string | null;
   newTab?: boolean; // If true, opens the link in a new tab
+  onMobileText?: string; // Text to display on mobile devices
+  onMobileButton?: string; // Text to display on mobile devices
 }
 
 export function IconCard({
@@ -26,6 +28,8 @@ export function IconCard({
   iconHover,
   action,
   newTab = false,
+  onMobileText,
+  onMobileButton,
 }: IconCardProps) {
   const Icon = getIconByName(iconName);
 
@@ -47,7 +51,7 @@ export function IconCard({
   const CardContent = (
     <div className="relative group">
       <div
-        className={`max-w-[300px] lg:min-w-[350px] lg:max-w-[350px] h-full bg-white rounded-2xl shadow-2xl p-10 text-center ${
+        className={`max-w-[300px] min-w-[300px] lg:min-w-[350px] lg:max-w-[350px] h-full bg-white rounded-2xl shadow-2xl p-6 text-center ${
           href || action
             ? "duration-300 hover:-translate-y-5 inline-block cursor-pointer"
             : ""
@@ -56,12 +60,24 @@ export function IconCard({
         <div className="flex justify-center">
           {withIconBackground ? iconBackground : icon}
         </div>
-        <h2 className="pb-8 pt-7 text-black" style={theme.font.titleMedium}>
+        <h2 className="pb-4 pt-7 text-black" style={theme.font.titleMedium}>
           {title}
         </h2>
         <p className="mt-2 line-clamp-3 paragraph-sm lg:paragraph text-black text-center whitespace-pre-line">
-          {description}
+          {description || null}
         </p>
+
+        <div className="flex gap-x-4 mt-8 justify-center items-center line-clamp-3 paragraph-sm lg:paragraph text-black text-center whitespace-pre-line lg:hidden">
+          {onMobileText}
+          {titleHover &&
+            (() => {
+              const Icon = onMobileButton
+                ? getIconByName(onMobileButton)
+                : null;
+
+              return Icon ? <Icon size={24} /> : null;
+            })()}
+        </div>
 
         {/* Hover Overlay when href is given */}
         {href && iconHover && titleHover && (

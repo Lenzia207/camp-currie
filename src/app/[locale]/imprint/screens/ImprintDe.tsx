@@ -6,16 +6,20 @@ const ImprintDe = () => {
 
       <div className="space-y-2">
         <p className="paragraph-sm py-4">Claus Wiesinger</p>
-        <p className="paragraph-sm">
+        <p className="paragraph-sm pb-4">
           Ottenschlag 16, <br />
           4372 Sankt Georgen am Walde, <br />
           Österreich
         </p>
         <p className="paragraph-sm">
+          <strong>Betriebsnummer:</strong> 2363399
+          <br />
           <strong>Tel.:</strong> +43 676 621 64 86
           <br />
           <strong>E-Mail:</strong>{" "}
-          <a href="mailto:claus.w@gmx.net">claus.w@gmx.net</a>
+          <a href="mailto:claus.w@gmx.net" className="underline">
+            claus.w@gmx.net
+          </a>
         </p>
         <p className="paragraph-sm">
           <strong>Berufsbezeichnung:</strong> Landwirtschaftlicher Betrieb (z.
@@ -31,7 +35,7 @@ const ImprintDe = () => {
         <h2 id="bildernachweis" className="title-sm ">
           Bildernachweis
         </h2>
-        <p className="paragraph-sm">
+        <p className="paragraph-sm pb-4">
           Die Bilder, Fotos und Grafiken auf dieser Webseite sind
           urheberrechtlich geschützt.
         </p>
@@ -45,6 +49,7 @@ const ImprintDe = () => {
             href="https://www.flaticon.com/de/kostenlose-icons/google-maps"
             target="_blank"
             rel="noopener"
+            className="underline"
           >
             https://www.flaticon.com/de/kostenlose-icons/google-maps
           </a>
@@ -56,6 +61,7 @@ const ImprintDe = () => {
             href="https://www.flaticon.com/de/kostenlose-icons/kopieren"
             target="_blank"
             rel="noopener"
+            className="underline"
           >
             https://www.flaticon.com/de/kostenlose-icons/kopieren
           </a>
@@ -67,6 +73,7 @@ const ImprintDe = () => {
             href="https://iconscout.com/free-lottie-animation/free-home-movement-worker-animation_7922399"
             target="_blank"
             rel="noopener"
+            className="underline"
           >
             https://iconscout.com/lottie-animations/home-movement-worker
           </a>
@@ -83,6 +90,7 @@ const ImprintDe = () => {
           href="https://www.instagram.com/camp.currie/"
           target="_blank"
           rel="noopener"
+          className="underline"
         >
           https://www.instagram.com/camp.currie/
         </a>
@@ -91,6 +99,7 @@ const ImprintDe = () => {
           href="https://www.facebook.com/GemeinschaftsprojektCampCurrie"
           target="_blank"
           rel="noopener"
+          className="underline"
         >
           https://www.facebook.com/GemeinschaftsprojektCampCurrie
         </a>
@@ -99,6 +108,7 @@ const ImprintDe = () => {
           href="https://www.youtube.com/@campcurrie2670"
           target="_blank"
           rel="noopener"
+          className="underline"
         >
           https://www.youtube.com/@campcurrie2670
         </a>
@@ -114,6 +124,7 @@ const ImprintDe = () => {
           title="Impressum Generator Österreich von AdSimple"
           target="_blank"
           rel="noopener"
+          className="underline"
         >
           Impressum Generator
         </a>{" "}

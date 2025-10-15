@@ -105,7 +105,7 @@ export default function ContactScreen({
               font={"titleSmall"}
               onClick={() => {
                 window.open(
-                  "https://www.google.com/maps/place/Ottenschlag+16,+4372+Ottenschlag/@48.3924642,14.8856346,17z",
+                  "https://www.google.com/maps/place/Camp+Currie/@48.3924642,14.8856346,611m/data=!3m1!1e3!4m6!3m5!1s0x477255b63a2cc10f:0x45ff3a8310b1a2b4!8m2!3d48.3924607!4d14.8882095!16s%2Fg%2F11k9d8rmwl?entry=ttu&g_ep=EgoyMDI1MTAwOC4wIKXMDSoASAFQAw%3D%3D",
                   "_blank",
                   "noopener,noreferrer"
                 );

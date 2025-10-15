@@ -1,11 +1,21 @@
+import PageWrapper from "@/components/PageWrapper";
 import { LocaleParams } from "@/i18n/local-params";
+import PrivacyDe from "./PrivacyDe";
 
-const PrivacyPage = (props: LocaleParams) => {
+const PrivacyPage = async (props: LocaleParams) => {
+  const params = await props.params;
+  const locale = params.locale;
+
   return (
-    <div>
-      <h1>Datenschutz</h1>
-      <p>Hier finden Sie die Datenschutzinformationen zu unserer Webseite.</p>
-    </div>
+    <PageWrapper
+      locale={locale}
+      pageContent={
+        <>
+          {locale === "de" && <PrivacyDe />}
+          {locale === "en" && <PrivacyDe />}
+        </>
+      }
+    />
   );
 };
 

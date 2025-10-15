@@ -80,10 +80,10 @@ export default function FooterUI({
             style={theme.font.paragraphLight}
           >
             <li>
-              <Link href={pageRoutes.dataPrivacy(locale)}>{dataPrivacy}</Link>
+              <Link href={pageRoutes.impressum(locale)}>{imprint}</Link>
             </li>
             <li>
-              <Link href={pageRoutes.impressum(locale)}>{imprint}</Link>
+              <Link href={pageRoutes.dataPrivacy(locale)}>{dataPrivacy}</Link>
             </li>
           </ul>
         </div>

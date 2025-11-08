@@ -278,7 +278,7 @@
         {
           "name": "Gänse",
           "description": "Unsere Gänse sind nicht nur für ihre Eier bekannt, sondern auch für ihre sanfte Art. Sie grasen auf unseren Weiden und tragen zur Pflege der Landschaft bei.",
-          "image": "https://picsum.photos/seed/picsum/1080/720",
+          "image": "/images/animals/gans/gans-stock-image.jpg",
           "breeds": [
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",
@@ -460,7 +460,7 @@
         {
           "name": "Pferede - Einsteller",
           "description": "",
-          "image": "https://picsum.photos/seed/picsum/1080/720",
+          "image": "/images/animals/horses/horse-box.jpg",
           "breeds": [
             {
               "image": "https://picsum.photos/seed/picsum/1080/720",

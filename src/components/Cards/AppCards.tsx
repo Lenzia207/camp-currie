@@ -36,6 +36,8 @@ type ImageHoverProps = {
   title: string;
   children: React.ReactNode | string;
   childrenClassName?: string;
+  isInCenter?: boolean;
+  isMobile?: boolean;
 };
 
 type InfoProps = {

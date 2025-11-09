@@ -1,7 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
-
+import { useRef, useState, useEffect } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { cn } from "@/app/utils/utils";
 import Image from "next/image";
@@ -13,6 +12,8 @@ export const ImageHoverCard = ({
   childrenClassName,
   imageClassName,
   className,
+  isInCenter = false,
+  isMobile = false,
 }: {
   imageUrl: string;
   title: string;
@@ -20,6 +21,8 @@ export const ImageHoverCard = ({
   childrenClassName?: string;
   imageClassName?: string;
   className?: string;
+  isInCenter?: boolean;
+  isMobile?: boolean;
 }) => {
   const ref = useRef<HTMLDivElement>(null);
   const [isActive, setIsActive] = useState(false);
@@ -27,29 +30,32 @@ export const ImageHoverCard = ({
     "top" | "bottom" | "left" | "right" | string
   >("left");
 
+  // Auto-activate when in center on mobile
+  useEffect(() => {
+    if (isMobile) {
+      if (isInCenter) {
+        setIsActive(true);
+        setDirection("bottom");
+      } else {
+        setIsActive(false);
+      }
+    }
+  }, [isInCenter, isMobile, title]);
+
   const handleMouseEnter = (
     event: React.MouseEvent<HTMLDivElement, MouseEvent>
   ) => {
-    if (!ref.current) return;
+    if (!isMobile) {
+      if (!ref.current) return;
+      const direction = getDirection(event, ref.current);
+      setDirectionFromNumber(direction);
+      setIsActive(true);
+    }
+  };
 
-    const direction = getDirection(event, ref.current);
-    console.log("direction", direction);
-    switch (direction) {
-      case 0:
-        setDirection("top");
-        break;
-      case 1:
-        setDirection("right");
-        break;
-      case 2:
-        setDirection("bottom");
-        break;
-      case 3:
-        setDirection("left");
-        break;
-      default:
-        setDirection("left");
-        break;
+  const handleMouseLeave = () => {
+    if (!isMobile) {
+      setIsActive(false);
     }
   };
 
@@ -64,13 +70,8 @@ export const ImageHoverCard = ({
     return d;
   };
 
-  // Toggle active state on click (for mobile)
-  const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
-    setIsActive(true);
-    // Also set direction for content animation on click
-    if (!ref.current) return;
-    const direction = getDirection(e, ref.current);
-    switch (direction) {
+  const setDirectionFromNumber = (directionNumber: number) => {
+    switch (directionNumber) {
       case 0:
         setDirection("top");
         break;
@@ -84,38 +85,42 @@ export const ImageHoverCard = ({
         setDirection("left");
         break;
       default:
-        setDirection("bottom");
+        setDirection("left");
         break;
+    }
+  };
+
+  const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (isMobile) {
+      setIsActive(!isActive);
+      setDirection("bottom");
     }
   };
 
   return (
     <motion.div
-      onMouseEnter={(e) => {
-        handleMouseEnter(e);
-        setIsActive(true);
-      }}
-      onMouseLeave={() => setIsActive(false)}
+      onMouseEnter={handleMouseEnter}
+      onMouseLeave={handleMouseLeave}
       onClick={handleClick}
       ref={ref}
       className={cn(
-        "md:h-60 w-80 h-60 md:w-80 bg-transparent rounded-lg overflow-hidden group/card relative cursor-pointer",
+        "w-full max-w-[400px] md:max-w-[700px] lg:max-w-[500px] h-48 md:h-60 bg-transparent rounded-lg overflow-hidden group/card relative cursor-pointer transition-transform duration-300",
         className,
-        isActive ? "is-active" : ""
+        isActive ? "is-active" : "",
+        isInCenter && isMobile ? "scale-105" : ""
       )}
     >
       <div
         className={cn(
-          "absolute bottom-4 left-4 z-40 text-white title-md transition-opacity duration-300",
-          isActive || ref.current?.matches?.(":hover")
-            ? "opacity-0"
-            : "opacity-100",
-          "group-hover/card:opacity-0"
+          "absolute bottom-2 left-2 sm:bottom-4 sm:left-4 z-40 text-white title-md transition-opacity duration-300",
+          isActive ? "opacity-0" : "opacity-100"
         )}
       >
         {title}
       </div>
+
       <AnimatePresence mode="wait">
+        {/* Card image inside */}
         <motion.div
           className="relative h-full w-full"
           initial="initial"
@@ -125,8 +130,7 @@ export const ImageHoverCard = ({
           <motion.div
             className={cn(
               "absolute inset-0 w-full h-full bg-black/70 z-10 transition-opacity duration-500",
-              isActive ? "opacity-100" : "opacity-0",
-              "group-hover/card:opacity-100"
+              isActive ? "opacity-100" : "opacity-0"
             )}
           />
           <motion.div
@@ -148,6 +152,8 @@ export const ImageHoverCard = ({
               src={imageUrl}
             />
           </motion.div>
+
+          {/* Text overlay */}
           <motion.div
             variants={textVariants}
             initial="initial"
@@ -159,7 +165,6 @@ export const ImageHoverCard = ({
             className={cn(
               "text-white absolute inset-0 z-40 flex justify-center items-center transition-opacity duration-300",
               isActive ? "opacity-100" : "opacity-0",
-              "group-hover/card:opacity-100",
               childrenClassName
             )}
           >
@@ -171,54 +176,21 @@ export const ImageHoverCard = ({
   );
 };
 
+// existing variants...
 const variants = {
-  initial: {
-    x: 0,
-  },
-
-  exit: {
-    x: 0,
-    y: 0,
-  },
-  top: {
-    y: 20,
-  },
-  bottom: {
-    y: -20,
-  },
-  left: {
-    x: 20,
-  },
-  right: {
-    x: -20,
-  },
+  initial: { x: 0 },
+  exit: { x: 0, y: 0 },
+  top: { y: 20 },
+  bottom: { y: -20 },
+  left: { x: 20 },
+  right: { x: -20 },
 };
 
 const textVariants = {
-  initial: {
-    y: 0,
-    x: 0,
-    opacity: 0,
-  },
-  exit: {
-    y: 0,
-    x: 0,
-    opacity: 0,
-  },
-  top: {
-    y: -5,
-    opacity: 1,
-  },
-  bottom: {
-    y: 2,
-    opacity: 1,
-  },
-  left: {
-    x: -2,
-    opacity: 1,
-  },
-  right: {
-    x: 5,
-    opacity: 1,
-  },
+  initial: { y: 0, x: 0, opacity: 0 },
+  exit: { y: 0, x: 0, opacity: 0 },
+  top: { y: -5, opacity: 1 },
+  bottom: { y: 2, opacity: 1 },
+  left: { x: -2, opacity: 1 },
+  right: { x: 5, opacity: 1 },
 };

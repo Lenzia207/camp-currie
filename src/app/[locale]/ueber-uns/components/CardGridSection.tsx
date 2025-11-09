@@ -29,15 +29,12 @@ export default function CardGridSection({
           <h3 className="text-black mb-10" style={theme.font.titleMedium}>
             {title}
           </h3>
-          <p
-            className="paragraph-sm lg:paragraph-sm lg:paragraph-sm lg:paragraph text-black leading-relaxed whitespace-pre-line"
-          >
+          <p className="paragraph-sm lg:paragraph text-black leading-relaxed whitespace-pre-line">
             {processLinksInText(description, { autoDetectUrls: true })}
           </p>
         </div>
         <div
           className={`grid grid-cols-1 lg:grid-cols-2 gap-10 ${styleWithLessCards}`}
-
         >
           {cards.map((card: ValueCard, index) => (
             <AppCards

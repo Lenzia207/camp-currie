@@ -3,55 +3,55 @@ import { createNavigation } from "next-intl/navigation";
 
 export const routing = defineRouting({
   // A list of all locales that are supported
-  locales: ["en", "de"],
+  locales: ["de"],
 
   // Used when no locale matches
   defaultLocale: "de",
 
   pathnames: {
     "/": {
-      en: "/",
+      // en: "/",
       de: "/",
     },
     "/ueber-uns": {
-      en: "/about-us",
+      // en: "/about-us",
       de: "/ueber-uns",
     },
     "/haus-und-hof": {
-      en: "/house-and-farm",
+      // en: "/house-and-farm",
       de: "/haus-und-hof",
     },
     "/tiere": {
-      en: "/animals",
+      // en: "/animals",
       de: "/tiere",
     },
     "/kontakt": {
-      en: "/contact",
+      // en: "/contact",
       de: "/kontakt",
     },
     "/kontakt-formular": {
-      en: "/contact-form",
+      // en: "/contact-form",
       de: "/kontakt-formular",
     },
     "/news": {
-      en: "/news",
+      // en: "/news",
       de: "/news",
     },
     "/mitmachen": {
-      en: "/member",
+      // en: "/member",
       de: "/mitmachen",
     },
     "/shop": {
-      en: "/shop",
+      // en: "/shop",
       de: "/shop",
     },
 
     "/imprint": {
-      en: "/imprint",
+      // en: "/imprint",
       de: "/impressum",
     },
     "/privacy": {
-      en: "/privacy",
+      // en: "/privacy",
       de: "/datenschutz",
     },
   },

@@ -12,8 +12,6 @@ export default function ClientContactForm({
   locale, // Destructure the locale
   title,
   description,
-  successMessage,
-  errorMessage,
   ...props
 }: ClientContactFormProps) {
   // Use dynamic import with no SSR to avoid hydration issues

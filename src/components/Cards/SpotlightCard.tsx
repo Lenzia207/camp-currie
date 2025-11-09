@@ -6,11 +6,7 @@ interface Position {
   y: number;
 }
 
-interface SpotlightCardProps extends React.PropsWithChildren {
-  //   spotlightColor?: string;
-}
-
-const SpotlightCard: React.FC<SpotlightCardProps> = ({
+const SpotlightCard: React.FC<React.PropsWithChildren> = ({
   children,
   //   spotlightColor,
 }) => {

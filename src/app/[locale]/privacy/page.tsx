@@ -1,11 +1,10 @@
 import PageWrapper from "@/components/PageWrapper";
 import { LocaleParams } from "@/i18n/local-params";
 import PrivacyDe from "./PrivacyDe";
+import { withStaticGeneration } from "@/config/static-config";
 
 const PrivacyPage = async (props: LocaleParams) => {
-  const params = await props.params;
-  const locale = params.locale;
-
+  const { locale } = await props.params;
   return (
     <PageWrapper
       locale={locale}
@@ -19,4 +18,4 @@ const PrivacyPage = async (props: LocaleParams) => {
   );
 };
 
-export default PrivacyPage;
+export default withStaticGeneration(PrivacyPage);

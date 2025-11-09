@@ -1,6 +1,5 @@
 import { ReactNode } from "react";
 import MainNavigation from "./ui/MainNavigation/MainNavigation";
-import CookieBanner from "./Cookies/CookieBanner";
 import { CookieConsentProvider } from "./Cookies/CookieConsentContext";
 import Footer from "./ui/Footer/Footer";
 

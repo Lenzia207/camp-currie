@@ -1,8 +1,5 @@
 "use client";
-
 import { theme } from "@/config/theme";
-import { NewsBlogs } from "../types/news-types";
-import Image from "next/image";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { formatDate } from "../utils/date-formatter";
 import { calculateReadingTime, formatReadingTime } from "../utils/read-time";

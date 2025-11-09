@@ -2,7 +2,6 @@
 
 import AppCard from "@/components/Cards/AppCards";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
-import dynamic from "next/dynamic";
 import {
   ContactCard,
   LocationCard,
@@ -10,7 +9,6 @@ import {
 } from "./types/contact-types";
 import FAQSection from "../home/components/FaqSection";
 import React from "react";
-import { processLinksInText } from "@/app/utils/processText/process-links-in-text";
 import { FAQSectionData } from "../home/types/home-types";
 import VisitUsSection from "./components/VisitUsSection";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";

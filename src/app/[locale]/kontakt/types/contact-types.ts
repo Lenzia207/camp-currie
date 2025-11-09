@@ -1,4 +1,3 @@
-import exp from "constants";
 import { FAQSectionData } from "../../home/types/home-types";
 
 /**

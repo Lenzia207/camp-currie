@@ -1,6 +1,5 @@
 import ImageSwiper from "@/components/ImageSwiper/AppSwiper";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
-import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 
 interface GallerySectionProps {
   title: string;

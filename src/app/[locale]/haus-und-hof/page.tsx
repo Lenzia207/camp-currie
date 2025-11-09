@@ -2,6 +2,7 @@ import PageWrapper from "@/components/PageWrapper";
 import FarmScreen from "./FarmScreen";
 import { fetchFarmPageData } from "./data/farm-page-data";
 import { LocaleParams } from "@/i18n/local-params";
+
 import { withStaticGeneration } from "@/config/static-config";
 
 const HausUndHofPage = async (props: LocaleParams) => {

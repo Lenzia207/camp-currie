@@ -3,6 +3,7 @@ import AppButton from "@/components/ui/Buttons/AppButton";
 import Link from "next/link";
 import TitleHeader from "@/components/ui/TitleHeader/TitleHeader";
 import { pageRoutes } from "@/config/page-routes";
+import Image from "next/image";
 
 interface CommunitySectionProps {
   title: string;
@@ -31,7 +32,9 @@ export default function CommunitySection({
         </p>
 
         <div className="flex flex-1 rounded-lg max-w-[300px] max-h-[300px] lg:max-w-full lg:max-h-[470px] overflow-hidden">
-          <img
+          <Image
+            width="470"
+            height="470"
             src="/animations/teamwork.svg"
             alt="Teamwork animation"
             className="w-full h-full object-cover rounded-lg"

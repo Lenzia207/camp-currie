@@ -52,7 +52,7 @@ export default function ContactForm({
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [recaptchaToken, setRecaptchaToken] = useState<string | null>(null);
-  const [formError, setFormError] = useState<string | null>(null);
+  const [formError] = useState<string | null>(null);
 
   const recaptchaRef = useRef<ReCAPTCHA>(null);
   const searchParams = useSearchParams();

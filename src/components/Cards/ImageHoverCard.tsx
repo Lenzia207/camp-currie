@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 
 import { AnimatePresence, motion } from "motion/react";
 import { cn } from "@/app/utils/utils";
+import Image from "next/image";
 
 export const ImageHoverCard = ({
   imageUrl,
@@ -136,7 +137,7 @@ export const ImageHoverCard = ({
               ease: "easeOut",
             }}
           >
-            <img
+            <Image
               alt="image"
               className={cn(
                 "h-full w-full object-cover scale-[1.15]",

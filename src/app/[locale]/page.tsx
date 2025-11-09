@@ -4,6 +4,8 @@ import LandingSection from "./home/components/LandingSection";
 import { fetchHomePageData } from "./home/data/home-page-data";
 import { LocaleParams } from "@/i18n/local-params";
 import { withStaticGeneration } from "@/config/static-config";
+export const dynamic = "force-static";
+export const dynamicParams = false;
 
 const Home = async (props: LocaleParams) => {
   const { locale } = await props.params;

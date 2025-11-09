@@ -1,4 +1,3 @@
-import { text } from "stream/consumers";
 import TitleHeader from "../TitleHeader/TitleHeader";
 
 interface SectionWrapperProps {

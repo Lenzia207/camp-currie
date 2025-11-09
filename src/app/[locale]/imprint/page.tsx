@@ -2,6 +2,7 @@ import { LocaleParams } from "@/i18n/local-params";
 import ImprintDe from "./screens/ImprintDe";
 
 import PageWrapper from "@/components/PageWrapper";
+import { withStaticGeneration } from "@/config/static-config";
 
 const ImpressumPage = async (props: LocaleParams) => {
   const params = await props.params;
@@ -20,4 +21,4 @@ const ImpressumPage = async (props: LocaleParams) => {
   );
 };
 
-export default ImpressumPage;
+export default withStaticGeneration(ImpressumPage);

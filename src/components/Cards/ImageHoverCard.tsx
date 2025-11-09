@@ -1,5 +1,4 @@
 "use client";
-
 import { useRef, useState, useEffect } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { cn } from "@/app/utils/utils";
@@ -90,7 +89,7 @@ export const ImageHoverCard = ({
     }
   };
 
-  const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
+  const handleClick = () => {
     if (isMobile) {
       setIsActive(!isActive);
       setDirection("bottom");

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { Link, routing } from "@/i18n/routing";
+import { Link, routing, usePathname } from "@/i18n/routing";
 
 interface NavItemsProps {
   isMenuOpen: boolean;
@@ -11,14 +11,23 @@ interface NavItemsProps {
 
 const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const pathname = usePathname();
 
   // Load activeIndex from localStorage on first render
   useEffect(() => {
     const storedIndex = localStorage.getItem("activeNavIndex");
+
     if (storedIndex !== null) {
       setActiveIndex(parseInt(storedIndex));
     }
   }, []);
+
+  // Clear active index when on home page
+  useEffect(() => {
+    if (pathname === "/") {
+      setActiveIndex(null);
+    }
+  }, [pathname]);
 
   return (
     <ul

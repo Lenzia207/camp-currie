@@ -11,12 +11,7 @@ const ImpressumPage = async (props: LocaleParams) => {
   return (
     <PageWrapper
       locale={locale}
-      pageContent={
-        <div>
-          {locale === "de" && <ImprintDe />}
-          {locale === "en" && <ImprintDe />}
-        </div>
-      }
+      pageContent={<div>{locale === "de" && <ImprintDe />}</div>}
     />
   );
 };

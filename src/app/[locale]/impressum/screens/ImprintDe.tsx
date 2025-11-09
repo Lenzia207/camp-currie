@@ -78,6 +78,30 @@ const ImprintDe = () => {
             https://iconscout.com/lottie-animations/home-movement-worker
           </a>
         </p>
+        <p>
+          Stock-Foto von Magda Ehlers von Pexels:
+          <br />
+          <a
+            href="https://www.pexels.com/de-de/foto/gras-zaun-ganse-gefieder-6364797/"
+            target="_blank"
+            rel="noopener"
+            className="underline"
+          >
+            https://www.pexels.com/de-de/foto/gras-zaun-ganse-gefieder-6364797/
+          </a>
+        </p>
+        <p>
+          Stock-Foto von Barbara Olsen von Pexels:
+          <br />
+          <a
+            href="https://www.pexels.com/de-de/foto/tier-pferd-saugetier-tierfotografie-7882327/"
+            target="_blank"
+            rel="noopener"
+            className="underline"
+          >
+            https://www.pexels.com/de-de/foto/tier-pferd-saugetier-tierfotografie-7882327/
+          </a>
+        </p>
       </div>
 
       <h2 id="onlineauftritte" className="title-sm">

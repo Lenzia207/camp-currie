@@ -1,9 +1,11 @@
 const PrivacyDe = () => {
   return (
-    <div className="py-10 px-20">
-      <h1 className="title-lg py-10">Datenschutzerklärung</h1>
+    <div className="p-4 sm:p-6 lg:p-10 lg:px-20">
+      <h1 className="title-md lg:title-lg break-all py-6 sm:py-8 lg:py-10">
+        Datenschutzerklärung
+      </h1>
 
-      <div className="space-y-6">
+      <div className="space-y-4 sm:space-y-6">
         <section>
           <h2 id="einleitung-ueberblick" className="title-sm pb-4">
             Einleitung und Überblick
@@ -71,7 +73,7 @@ const PrivacyDe = () => {
             online oder offline. Der Anwendungsbereich dieser
             Datenschutzerklärung umfasst:
           </p>
-          <ul className="paragraph-sm space-y-2 ml-6 list-disc">
+          <ul className="paragraph-sm space-y-2 ml-4 sm:ml-6 list-disc">
             <li className="paragraph-sm">
               alle Onlineauftritte (Websites, Onlineshops), die wir betreiben
             </li>
@@ -159,17 +161,24 @@ const PrivacyDe = () => {
           <p className="paragraph-sm pb-4">
             Zusätzlich zu der EU-Verordnung gelten auch noch nationale Gesetze:
           </p>
-          <ul className="paragraph-sm space-y-2 ml-6 list-disc">
+          <ul className="paragraph-sm space-y-2 ml-4 sm:ml-6 list-disc">
             <li className="paragraph-sm">
-              In <strong>Österreich</strong> ist dies das Bundesgesetz zum
-              Schutz natürlicher Personen bei der Verarbeitung personenbezogener
-              Daten (<strong>Datenschutzgesetz</strong>), kurz{" "}
-              <strong>DSG</strong>.
+              In <strong className="text-sm sm:text-base">Österreich</strong>{" "}
+              ist dies das Bundesgesetz zum Schutz natürlicher Personen bei der
+              Verarbeitung personenbezogener Daten (
+              <strong className="text-sm sm:text-base">
+                Datenschutzgesetz
+              </strong>
+              ), kurz <strong className="text-sm sm:text-base">DSG</strong>.
             </li>
             <li className="paragraph-sm">
-              In <strong>Deutschland</strong> gilt das{" "}
-              <strong>Bundesdatenschutzgesetz</strong>, kurz
-              <strong> BDSG</strong>.
+              In <strong className="text-sm sm:text-base">Deutschland</strong>{" "}
+              gilt das{" "}
+              <strong className="text-sm sm:text-base">
+                Bundesdatenschutzgesetz
+              </strong>
+              , kurz
+              <strong className="text-sm sm:text-base"> BDSG</strong>.
             </li>
           </ul>
           <p className="paragraph-sm pt-4">
@@ -229,7 +238,7 @@ const PrivacyDe = () => {
               Daten von Ihnen verarbeiten. Sollte das zutreffen, haben Sie Recht
               darauf eine Kopie der Daten zu erhalten und die folgenden
               Informationen zu erfahren:
-              <ul>
+              <ul className="paragraph-sm space-y-1 ml-4 sm:ml-6 list-disc">
                 <li className="paragraph-sm">
                   zu welchem Zweck wir die Verarbeitung durchführen;
                 </li>
@@ -287,7 +296,7 @@ const PrivacyDe = () => {
             <li className="paragraph-sm">
               Sie haben laut Artikel 21 DSGVO ein Widerspruchsrecht, welches
               nach Durchsetzung eine Änderung der Verarbeitung mit sich bringt.
-              <ul>
+              <ul className="paragraph-sm space-y-1 ml-4 sm:ml-6 list-disc">
                 <li className="paragraph-sm">
                   Wenn die Verarbeitung Ihrer Daten auf Artikel 6 Abs. 1 lit. e
                   (öffentliches Interesse, Ausübung öffentlicher Gewalt) oder
@@ -469,7 +478,7 @@ const PrivacyDe = () => {
             jene Daten, die Sie als Person identifizieren können. Das sind in
             der Regel Daten wie etwa:
           </p>
-          <ul className="paragraph-sm space-y-2 ml-6 list-disc">
+          <ul className="paragraph-sm space-y-2 ml-4 sm:ml-6 list-disc">
             <li className="paragraph-sm">Name</li>
             <li className="paragraph-sm">Adresse</li>
             <li className="paragraph-sm">E-Mail-Adresse</li>
@@ -496,7 +505,7 @@ const PrivacyDe = () => {
             personenbezogenen Daten, die auch besonders schützenswert sind. Dazu
             zählen:
           </p>
-          <ul className="paragraph-sm space-y-2 ml-6 list-disc">
+          <ul className="paragraph-sm space-y-2 ml-4 sm:ml-6 list-disc">
             <li className="paragraph-sm">rassische und ethnische Herkunft</li>
             <li className="paragraph-sm">politische Meinungen</li>
             <li className="paragraph-sm">

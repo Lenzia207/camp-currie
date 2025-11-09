@@ -38,8 +38,8 @@ export async function getFooterData(
     legal: {
       title: t("titleRights"),
       items: [
-        { href: "/imprint", label: t("imprint") },
-        { href: "/privacy", label: t("privacyPolicy") },
+        { href: "/impressum", label: t("imprint") },
+        { href: "/datenschutz", label: t("privacyPolicy") },
       ],
     },
     copyright: t("copyRights"),

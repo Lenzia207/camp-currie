@@ -5,16 +5,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Anton&family=Anton+SC&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wdth,wght@0,87.5,100..900;1,87.5,100..900&display=swap');
 
 :root {
-  --background: #ffffff;
+ --background: #F8F7F3;
   --foreground: #171717;
   --primary: #5D735F;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #F8F7F3;
-    --foreground: #0a0a0a;
-  }
 }
 
 html{

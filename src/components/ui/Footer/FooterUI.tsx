@@ -1,6 +1,7 @@
 import { pageRoutes } from "@/config/page-routes";
 import { theme } from "@/config/theme";
 import Link from "next/link";
+// import "../../../app/globals.css";
 
 interface FooterSectionProps {
   locale: string;
@@ -10,10 +11,11 @@ interface FooterSectionProps {
   titleContact: string;
   contactPhone: string;
   contactEmail: string;
-  titleRights: string;
+  titleLegal: string;
   dataPrivacy: string;
   imprint: string;
   copyRights: string;
+  developedBy: string;
 }
 
 export default function FooterUI({
@@ -24,26 +26,21 @@ export default function FooterUI({
   titleContact,
   contactPhone,
   contactEmail,
-  titleRights,
+  titleLegal,
   dataPrivacy,
   imprint,
   copyRights,
+  developedBy,
 }: FooterSectionProps) {
   return (
-    <footer className="bg-primary text-white py-12">
+    <footer className="bg-primary text-white py-12 ">
       <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
         {/* Adresse */}
         <div className=" md:text-left">
-          <h3
-            className="mb-4 text-center justify-center"
-            style={theme.font.titleSmall}
-          >
+          <h3 className="title-sm mb-4 text-center justify-center">
             {titleAddress}
           </h3>
-          <address
-            className="not-italic leading-relaxed text-center justify-center"
-            style={theme.font.paragraphLight}
-          >
+          <address className="paragraph-light not-italic leading-relaxed text-center justify-center">
             {addressStreet},
             <br />
             {addressPlace}
@@ -52,16 +49,10 @@ export default function FooterUI({
 
         {/* Kontakt */}
         <div className="text-center md:text-left">
-          <h3
-            className="mb-4 text-center justify-center"
-            style={theme.font.titleSmall}
-          >
+          <h3 className="title-sm mb-4 text-center justify-center">
             {titleContact}
           </h3>
-          <p
-            className="leading-relaxed text-center justify-center"
-            style={theme.font.paragraphLight}
-          >
+          <p className="paragraph-light leading-relaxed text-center justify-center">
             {contactPhone} <br />
             {contactEmail}
           </p>
@@ -69,16 +60,10 @@ export default function FooterUI({
 
         {/* Rechtliches */}
         <div className="text-center md:text-left">
-          <h1
-            className="mb-4 text-center justify-center"
-            style={theme.font.titleSmall}
-          >
-            {titleRights}
+          <h1 className="title-sm mb-4 text-center justify-center">
+            {titleLegal}
           </h1>
-          <ul
-            className="space-y-1 text-center justify-center"
-            style={theme.font.paragraphLight}
-          >
+          <ul className="paragraph-light space-y-1 mb-4 text-center justify-center">
             <li>
               <Link href={pageRoutes.impressum(locale)}>{imprint}</Link>
             </li>
@@ -90,8 +75,9 @@ export default function FooterUI({
       </div>
 
       {/* Copyright */}
-      <div className="mt-8 text-center " style={theme.font.paragraphLight}>
-        {copyRights}
+      <div className="mt-8 pb-20 lg:pb-0">
+        <p className="text-center paragraph-light-xs">{copyRights}</p>
+        <p className="text-center paragraph-light-xs">{developedBy}</p>
       </div>
     </footer>
   );

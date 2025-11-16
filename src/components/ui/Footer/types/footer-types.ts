@@ -8,5 +8,6 @@ export interface FooterData {
   titleLegal: string;
   imprint: string;
   privacyPolicy: string;
-  copyright: string;
+  copyRights: string;
+  developedBy: string;
 }

@@ -15,10 +15,11 @@ export default async function Footer({ locale }: { locale: string }) {
         titleContact={data.titleContact}
         contactPhone={data.contactPhone}
         contactEmail={data.contactEmail}
-        titleRights={data.titleLegal}
+        titleLegal={data.titleLegal}
         imprint={data.imprint}
         dataPrivacy={data.privacyPolicy}
-        copyRights={data.copyright}
+        copyRights={data.copyRights}
+        developedBy={data.developedBy}
       />
     </div>
   );

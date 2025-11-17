@@ -99,7 +99,7 @@
           "areaImages": [
             {
               "image": "/images/farm/stellplatz.jpg",
-              "description": "Fahrzeugstellplätze"
+              "description": "Unsere Traktoren"
             },
             {
               "image": "/images/farm/bergeraum.jpg",
@@ -111,11 +111,11 @@
               "description": "Umzäunte Koppeln"
             },
             {
-              "image": "/images/cc-placeholder.jpg",
+              "image": "/images/animals/horses/horse-stall-outside.jpg",
               "description": "Reitplatz"
             },
             {
-              "image": "/images/cc-placeholder.jpg",
+              "image": "/images/animals/horses/horse-stall.jpg",
               "description": "Pferdeunterstand"
             }
           ]
@@ -139,12 +139,28 @@
           ]
         },
         {
-          "title": "Stall Kühe",
+          "title": "Weitere Ställe",
           "description": "Für unsere Kühe haben wir neben den Paddocks ein Winterquartier eingerichtet, mit Auslauf und selbst gebauter Heuraufe.",
           "areaImages": [
             {
               "image": "/images/farm/farm-stall-cow-ouside.jpg",
-              "description": "Stall Kühe draußen"
+              "description": "Stall für die Kühe, Außenbereich"
+            },
+            {
+              "image": "/images/farm/farm-stall-sheep-ouside.jpg",
+              "description": "Stall für Schafe, Außenbereich"
+            },
+            {
+              "image": "/images/farm/farm-stall.jpg",
+              "description": "Weiterer Stall"
+            },
+            {
+              "image": "/images/animals/chickens/chicken-farm-1.jpg",
+              "description": "Hühnerstall, Außenbereich"
+            },
+            {
+              "image": "/images/animals/chickens/chicken-farm-2.jpg",
+              "description": "Hühnerstall, Außenbereich"
             }
           ]
         }

@@ -54,7 +54,17 @@
         {
           "categoryName": "Hof",
           "description": "Mit unserem Traktor am Feld",
-          "image":"/images/farm/farm-tractor.jpg"
+          "image": "/images/farm/farm-tractor.jpg"
+        },
+        {
+          "categoryName": "Hof",
+          "description": "Unsere Traktoren",
+          "image": "/images/farm/stellplatz.jpg"
+        },
+        {
+          "categoryName": "Hof",
+          "description": "Hof",
+          "image": "/images/farm/farm-barn-behind.jpg"
         },
         {
           "categoryName": "Natur",
@@ -62,14 +72,49 @@
           "image": "/images/farm/farm-nature-1.jpg"
         },
         {
+          "categoryName": "Tiere",
+          "description": "Unsere Schafe",
+          "image": "/images/animals/sheeps/sheep-group-2.jpg"
+        },
+        {
+          "categoryName": "Tiere",
+          "description": "Unsere Pferde",
+          "image": "/images/animals/horses/horse-stall-outside.jpg"
+        },
+        {
           "categoryName": "Natur",
-          "description": "Die Schönheit der Natur",
+          "description": "Gemüse anbauen",
+          "image": "/images/farm/farm-gardening-4.jpg"
+        },
+        {
+          "categoryName": "Hof",
+          "description": "Hof",
+          "image": "/images/farm/farm-barn.jpg"
+        },
+        {
+          "categoryName": "Hof",
+          "description": "Stall",
+          "image": "/images/farm/farm-stall.jpg"
+        },
+        {
+          "categoryName": "Natur",
+          "description": "Gemüse anbauen",
           "image": "/images/farm/farm-gardening-2.jpg"
+        },
+        {
+          "categoryName": "Gemeinschaft",
+          "description": "Unsere Katzen helfen natürlich auch mit",
+          "image": "/images/animals/cats/cat-3.jpg"
         },
         {
           "categoryName": "Gemeinschaft",
           "description": "Gemeinsam bei den Hühnern",
           "image": "/images/community/community-animal-people-1.jpg"
+        },
+        {
+          "categoryName": "Gemeinschaft",
+          "description": "Gemütlicher Liegeplatz auf der Terrasse",
+          "image": "/images/community/terrasse.jpg"
         },
         {
           "categoryName": "Tiere",
@@ -78,8 +123,33 @@
         },
         {
           "categoryName": "Tiere",
-          "description": "Unsere Schafe",
+          "description": "Unsere süßen Katzen",
+          "image": "/images/animals/cats/cat-group-2.jpg"
+        },
+        {
+          "categoryName": "Tiere",
+          "description": "Unsere süßen Katzen",
+          "image": "/images/animals/cats/cat-1.jpg"
+        },
+        {
+          "categoryName": "Hof",
+          "description": "Heulager",
+          "image": "/images/house/main-house-front.jpg"
+        },
+        {
+          "categoryName": "Tiere",
+          "description": "Unsere Pferde",
+          "image": "/images/animals/horses/horse-outside-baby.jpg"
+        },
+        {
+          "categoryName": "Tiere",
+          "description": "Unsere Kühe",
           "image": "/images/animals/cows/cow-group.jpg"
+        },
+        {
+          "categoryName": "Tiere",
+          "description": "Unsere Kühe",
+          "image": "/images/animals/cows/cow-red.jpg"
         },
         {
           "categoryName": "Gemeinschaft",
@@ -92,13 +162,27 @@
           "image": "/images/animals/chicken-duck-pute-group.jpg"
         },
         {
+          "categoryName": "Hof",
+          "description": "Heulager",
+          "image": "/images/farm/heulager.jpg"
+        },
+        {
+          "categoryName": "Tiere",
+          "description": "Unser Stall mit Pferden",
+          "image": "/images/animals/horses/horse-stall.jpg"
+        },
+        {
+          "categoryName": "Natur",
+          "description": "Claus beim Gärtnern",
+          "image": "/images/farm/farm-nature-3.jpg"
+        },
+        {
           "categoryName": "Natur",
           "description": "Claus beim Gärtnern",
           "image": "/images/community/community-claus-gardening.jpg"
         }
       ]
     },
-
     "ccPartnerSection": {
       "title": "Unsere Partner",
       "ccPartners": [
@@ -128,6 +212,11 @@
           "href": "https://www.aia.community"
         }
       ]
+    },
+    "bioZertifikatSection": {
+      "title": "Wir sind Bio zertifiziert",
+      "imageLogo": "/images/farm-certificates/lkv-zertifizierung.png",
+      "imageCertificate": "/images/farm-certificates/bio-zertifikat.jpg"
     }
   }
 }

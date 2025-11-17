@@ -28,8 +28,8 @@ export default function LandingSection({
       {/* Subtitle */}
       <p className="absolute top-44 lg:top-52 w-[90vw] lg:w-[70vw] title-annie-sm lg:title-annie-md text-center center-x text-white drop-shadow">
         {subTitle}
-      </p>      
-      
+      </p>
+
       {/* Button Down */}
       <a href="#content" className="cursor-pointer">
         <Image
@@ -43,7 +43,7 @@ export default function LandingSection({
 
       {/* Background Image */}
       <Image
-        src="/images/Home_Landing_blur.png"
+        src="/images/Home_Landing_blur.jpg"
         alt="Logo"
         width={1920}
         height={1080}

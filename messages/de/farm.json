@@ -84,7 +84,7 @@
               "description": "EG: Stube 43m², Vorraum / Stiege 8m², Küche 20m², Badezimmer 10m² + WC, Heizraum 7,8m², Hackschnitzellager 33m²"
             },
             {
-              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
+              "image": "/images/cc-placeholder.jpg",
               "description": "OG: Zimmer 28m², Zimmer 20m², Vorraum / Stiege, Abstellraum, Badezimmer / WC, Zimmer 40m²"
             },
             {
@@ -98,33 +98,25 @@
           "description": "Der Wirtschaftstrakt oder auch Bergeraum besteht aus 120m² Fläche, mit einer Seilwinde, Autostellplätzen, direkter Sicht auf die Ställe, sowie den den Pferdeställen inkl. Paddocks (2x1er + 1x 2-3er), mit direktem Zugang zum Reitplatz sowie den Winterweiden und der Nordquelle (inkl. Lehmhütte)",
           "areaImages": [
             {
-              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
+              "image": "/images/farm/stellplatz.jpg",
+              "description": "Fahrzeugstellplätze"
+            },
+            {
+              "image": "/images/farm/bergeraum.jpg",
               "description": "Bergeraum mit 118m² inkl. Seilwinde"
-            },
-            {
-              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
-              "description": "Senkgrupe beim Wirtschaftstrakt"
-            },
-            {
-              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
-              "description": "Umzäunte Koppeln"
-            },
-            {
-              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
-              "description": "Reitplatz"
             },
 
             {
-              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
+              "image": "/images/farm/farm-nature-4.jpg",
+              "description": "Umzäunte Koppeln"
+            },
+            {
+              "image": "/images/cc-placeholder.jpg",
+              "description": "Reitplatz"
+            },
+            {
+              "image": "/images/cc-placeholder.jpg",
               "description": "Pferdeunterstand"
-            },
-            {
-              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
-              "description": "Geräteschuppen"
-            },
-            {
-              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
-              "description": "Autostellplätzen"
             }
           ]
         },
@@ -133,11 +125,15 @@
           "description": "Bei dem Mitteltrakt, oder auch Wirtschaftsbereich wurde 2023 das Dach saniert, er besteht aus dem unteren Bereich, den Ställen, sowie dem Heulager mit einer gesammtfläche von ca 210m² (EG) + 230m² im OG",
           "areaImages": [
             {
-              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
+              "image": "/images/farm/heulager.jpg",
               "description": "Heulager (230 m²)"
             },
             {
-              "image": "https://place-hold.it/1080x720/fff/000/000&text=placeholder",
+              "image": "/images/farm/stall_1.jpg",
+              "description": "Ställe (65 m², 68 m², 181 m²)"
+            },
+            {
+              "image": "/images/farm/stall_2.jpg",
               "description": "Ställe (65 m², 68 m², 181 m²)"
             }
           ]

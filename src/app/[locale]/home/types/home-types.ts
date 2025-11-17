@@ -15,6 +15,7 @@ export interface HomePageData {
   newsSection: NewsPageData;
   ccPartnerSection: CCPartnerSection;
   faqSection: FAQSectionData;
+  bioZertifikatSection: BioZertifikatSection;
 }
 
 export interface LandingSection {
@@ -71,3 +72,9 @@ export interface FAQSectionData {
   title: string;
   questions: FAQItem[];
 }
+
+export interface BioZertifikatSection {
+  title: string;
+  imageLogo: string;
+  imageCertificate: string;
+} 

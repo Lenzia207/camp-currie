@@ -126,7 +126,7 @@ export default function ImageGalleryListMobile({
                     </>
                   )}
                 </div>
-                <div className="flex justify-between items-center mt-4">
+                <div className="flex flex-col justify-between items-center mt-4">
                   <p style={theme.font.paragraphLight}>
                     {displayImage.description}
                   </p>

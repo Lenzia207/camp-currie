@@ -1,7 +1,5 @@
 import { pageRoutes } from "@/config/page-routes";
-import { theme } from "@/config/theme";
 import Link from "next/link";
-// import "../../../app/globals.css";
 
 interface FooterSectionProps {
   locale: string;

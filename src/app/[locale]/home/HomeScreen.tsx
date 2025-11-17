@@ -8,6 +8,7 @@ import FAQSection from "./components/FaqSection";
 import NewsSection from "./components/NewsSection";
 import CcPartnerSection from "./components/CcPartnerSection";
 import { pageRoutes } from "@/config/page-routes";
+import BioZertifikatSection from "./components/BioZertifikatSection";
 
 interface HomeScreenProps {
   data: HomePageData;
@@ -34,10 +35,12 @@ export default async function HomeScreen({ data, locale }: HomeScreenProps) {
         btnHref={pageRoutes.animals(locale)}
         reversed
       />
+      <BioZertifikatSection {...data.bioZertifikatSection} />
       <CommunitySection {...data.communitySection} locale={locale} />
       <GallerySection {...data.imageGallerySection} />
       <NewsSection {...data.newsSection} locale={locale} />
       <CcPartnerSection {...data.ccPartnerSection} />
       <FAQSection {...data.faqSection} />
     </>
-  );}
+  );
+}

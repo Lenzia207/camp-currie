@@ -89,10 +89,24 @@ export default function InteractiveMap({
         } else {
           // Show tooltip for new area
           setClicked(area);
-          const rect = e.currentTarget.ownerSVGElement!.getBoundingClientRect();
+
+          // Get the SVG's bounding rectangle
+          const svgRect =
+            e.currentTarget.ownerSVGElement!.getBoundingClientRect();
+
+          // Calculate position relative to the SVG's viewBox
+          const svgElement = e.currentTarget.ownerSVGElement!;
+          const viewBox = svgElement.viewBox.baseVal;
+
+          // Convert client coordinates to SVG coordinates
+          const x =
+            ((e.clientX - svgRect.left) / svgRect.width) * viewBox.width;
+          const y =
+            ((e.clientY - svgRect.top) / svgRect.height) * viewBox.height;
+
           setTooltipPos({
-            x: e.clientX - rect.left,
-            y: e.clientY - rect.top - 10,
+            x: x,
+            y: y - 50, // Position above the click point
           });
         }
       }

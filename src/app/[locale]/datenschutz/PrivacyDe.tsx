@@ -363,6 +363,133 @@ const PrivacyDe = () => {
             wenden. Für unser Unternehmen ist die folgende lokale
             Datenschutzbehörde zuständig:
           </p>
+        </section>
+
+        <section>
+          <h2 id="kontaktformular" className="title-sm pb-4">
+            Kontaktformular und E-Mail-Versand
+          </h2>
+
+          <h3 className="paragraph-semibold pb-2">
+            Kontaktformular Zusammenfassung
+          </h3>
+          <p className="paragraph-sm pb-4">
+            👥 Betroffene: Besucher der Website
+            <br />
+            🤝 Zweck: Kontaktaufnahme und Beantwortung von Anfragen
+            <br />
+            📓 Verarbeitete Daten: Name, E-Mail-Adresse, Betreff,
+            Nachrichteninhalt
+            <br />
+            📅 Speicherdauer: Daten werden nicht auf unserer Website
+            gespeichert, nur temporär zur E-Mail-Zustellung verarbeitet
+            <br />
+            ⚖️ Rechtsgrundlagen: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung)
+          </p>
+
+          <h3 className="paragraph-semibold pb-2">
+            Kontaktformular und E-Mail-Versand
+          </h3>
+          <p className="paragraph-sm pb-4">
+            Wenn Sie uns über unser Kontaktformular kontaktieren, werden die von
+            Ihnen angegebenen Daten (Name, E-Mail-Adresse, Betreff und
+            Nachricht) ausschließlich zum Zweck der Bearbeitung Ihrer Anfrage
+            verarbeitet.
+          </p>
+
+          <h3 className="paragraph-semibold pb-2">
+            EmailJS - E-Mail-Versanddienst
+          </h3>
+          <p className="paragraph-sm pb-4">
+            Für den Versand der Kontaktformular-Nachrichten nutzen wir den
+            Dienst
+            <strong> EmailJS</strong> (EmailJS Ltd., Großbritannien,{" "}
+            <a
+              href="https://www.emailjs.com"
+              target="_blank"
+              rel="noopener"
+              className="underline"
+            >
+              www.emailjs.com
+            </a>
+            ).
+          </p>
+
+          <p className="paragraph-sm pb-4">
+            <strong>Welche Daten werden verarbeitet?</strong>
+            <br />
+            Wenn Sie unser Kontaktformular absenden, werden folgende Daten über
+            EmailJS an uns weitergeleitet:
+          </p>
+          <ul className="paragraph-sm space-y-2 ml-4 sm:ml-6 list-disc pb-4">
+            <li className="paragraph-sm">Ihr Name</li>
+            <li className="paragraph-sm">Ihre E-Mail-Adresse</li>
+            <li className="paragraph-sm">Der gewählte Betreff</li>
+            <li className="paragraph-sm">Ihre Nachricht</li>
+          </ul>
+
+          <p className="paragraph-sm pb-4">
+            <strong>Zweck der Verarbeitung:</strong>
+            <br />
+            Die Daten werden ausschließlich verwendet, um Ihre Anfrage per
+            E-Mail an uns weiterzuleiten. EmailJS fungiert dabei als technischer
+            Dienstleister (Auftragsverarbeiter) zur E-Mail-Zustellung.
+          </p>
+
+          <p className="paragraph-sm pb-4">
+            <strong>Speicherdauer:</strong>
+            <br />
+            Wir speichern keine Kontaktformular-Daten auf unserer Website. Die
+            Daten werden nur temporär von EmailJS verarbeitet, um die E-Mail zu
+            versenden. Wir erhalten Ihre Nachricht per E-Mail und speichern
+            diese nur so lange, wie es zur Bearbeitung Ihrer Anfrage
+            erforderlich ist.
+          </p>
+
+          <p className="paragraph-sm pb-4">
+            <strong>Rechtsgrundlage:</strong>
+            <br />
+            Die Verarbeitung erfolgt auf Grundlage Ihrer Einwilligung (Art. 6
+            Abs. 1 lit. a DSGVO), die Sie durch das Absenden des
+            Kontaktformulars und das Akzeptieren der Datenschutzerklärung
+            erteilen. Sie können Ihre Einwilligung jederzeit widerrufen.
+          </p>
+
+          <p className="paragraph-sm pb-4">
+            <strong>Datenschutz bei EmailJS:</strong>
+            <br />
+            Weitere Informationen zum Datenschutz bei EmailJS finden Sie unter:{" "}
+            <a
+              href="https://www.emailjs.com/legal/privacy-policy/"
+              target="_blank"
+              rel="noopener"
+              className="underline break-all sm:break-normal"
+            >
+              https://www.emailjs.com/legal/privacy-policy/
+            </a>
+          </p>
+
+          <h3 className="paragraph-semibold pb-2 pt-4">Google reCAPTCHA</h3>
+          <p className="paragraph-sm pb-4">
+            Zum Schutz vor Spam und Missbrauch verwenden wir Google reCAPTCHA.
+            Dabei werden Daten an Google übermittelt, um zu überprüfen, ob die
+            Anfrage von einem Menschen stammt. Die Rechtsgrundlage ist Art. 6
+            Abs. 1 lit. f DSGVO (berechtigtes Interesse am Schutz vor Spam).
+          </p>
+          <p className="paragraph-sm pb-4">
+            Mehr Informationen:{" "}
+            <a
+              href="https://policies.google.com/privacy"
+              target="_blank"
+              rel="noopener"
+              className="underline"
+            >
+              Google Datenschutzerklärung
+            </a>
+          </p>
+        </section>
+
+        <section>
           <h2 id="erklaerung-verwendeter-begriffe" className="title-sm pb-4">
             Erklärung verwendeter Begriffe
           </h2>

@@ -4,6 +4,7 @@ import AnimalsScreen from "./AnimalsScreen";
 import { fetchAnimalsPageData } from "./data/fetch-data-animals";
 import { routing } from "@/i18n/routing";
 import { withStaticGeneration } from "@/config/static-config";
+
 export async function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }

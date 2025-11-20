@@ -40,6 +40,12 @@ export const validateContactForm = (
     return false;
   }
 
+  // Check privacy acceptance
+  if (!userInput.privacyAccepted) {
+    toast.error("Sie müssen die Datenschutzerklärung akzeptieren.");
+    return false;
+  }
+
   // Validate email
   if (!isValidEmail(userInput.email)) {
     toast.error("Please enter a valid email address.");

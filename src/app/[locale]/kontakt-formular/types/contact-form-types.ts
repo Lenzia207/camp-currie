@@ -10,6 +10,10 @@ export interface ContactFormData {
   messageLabel: string;
   submitButtonLabel: string;
   loadingButtonLabel: string;
+  privacyLabel: string;
+  privacyLinkText: string;
+  privacyText: string;
+  privacyRequired: string;
   successMessage: string;
   errorMessage: string;
   subjectOptions: SubjectOptions[];

@@ -25,10 +25,14 @@ export const isValidEmail = (email: string): boolean => {
   return emailRegex.test(email);
 };
 
-export const validateContactForm = (
-  userInput: FormState,
-  recaptchaToken: string | null
-): boolean => {
+/** Minimum time (ms) a human needs to fill in the form. */
+const MIN_FILL_TIME_MS = 3000;
+
+/** Local, privacy-friendly bot detection: honeypot + minimum fill-in time. */
+export const isLikelyBot = (honeypotValue: string, startedAt: number): boolean =>
+  honeypotValue.trim() !== "" || Date.now() - startedAt < MIN_FILL_TIME_MS;
+
+export const validateContactForm = (userInput: FormState): boolean => {
   // Check required fields
   if (
     !userInput.name ||
@@ -37,12 +41,6 @@ export const validateContactForm = (
     !userInput.subjectId
   ) {
     toast.error("Please fill in all required fields.");
-    return false;
-  }
-
-  // Check privacy acceptance
-  if (!userInput.privacyAccepted) {
-    toast.error("Sie müssen die Datenschutzerklärung akzeptieren.");
     return false;
   }
 
@@ -67,12 +65,6 @@ export const validateContactForm = (
   // Check for spam content
   if (!isValidContent(userInput.message) || !isValidContent(userInput.name)) {
     toast.error("Message contains invalid content.");
-    return false;
-  }
-
-  // Check reCAPTCHA
-  if (!recaptchaToken) {
-    toast.error("Please complete the reCAPTCHA verification.");
     return false;
   }
 

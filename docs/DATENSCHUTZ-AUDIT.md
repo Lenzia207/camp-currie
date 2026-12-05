@@ -151,3 +151,17 @@ npm run build                      # mit gesetzten NEXT_PUBLIC_*-Variablen
 npx serve out -l 4173              # oder: cd out && python3 -m http.server 4173
 ```
 Dann im Browser (privates Fenster) die Entwicklertools öffnen, Tab „Netzwerk“ mit „Cache deaktivieren“, und jede Seite aufrufen. Vor einem Klick auf „Karte laden“ bzw. „Spamschutz laden“ dürfen nur Anfragen an die eigene Domain erscheinen. Unter „Anwendung“ dürfen weder Cookies noch Storage-Einträge vorhanden sein.
+
+---
+
+## 8. Nachtrag: reCAPTCHA entfernt, Kontaktformular ohne Einwilligungs-Checkbox
+
+- **Google reCAPTCHA vollständig entfernt** (inkl. `react-google-recaptcha`, `@types/react-google-recaptcha`, Consent-Eintrag `google-recaptcha`). Hintergrund: BVwG 13.09.2024, W298 2274626-1/8E (reCAPTCHA ohne vorherige Einwilligung unzulässig) und Ziel „ohne Consent-Banner“. Ersatz: lokaler Spamschutz in `ContactForm.tsx` / `validation.ts` (`isLikelyBot`) – Honeypot-Feld `website` + Mindestausfüllzeit 3 s; Bots erhalten eine Schein-Erfolgsmeldung, es wird nichts gesendet. Einschränkung: Schützt nicht vor direkten Aufrufen der EmailJS-API; dafür greifen die IP-Rate-Limits von EmailJS.
+- **Einwilligungs-Checkbox ersetzt** durch reinen Datenschutzhinweis (`PrivacyNotice.tsx`, Texte in `messages/de/contact-form.json`). Rechtsgrundlage jetzt Art. 6 Abs. 1 lit. f (allgemeine Anfragen) bzw. lit. b (vertragsbezogene Anfragen).
+- **Betreff wird jetzt an EmailJS übermittelt** (`subject`, aus `emailSubject` der Auswahl). In der EmailJS-Vorlage `{{subject}}` einbauen, sonst wird er nicht angezeigt.
+- **Datenschutzerklärung:** EmailJS Pte. Ltd. (Singapur), Server in den USA (AWS), SCCs, Unterauftragsverarbeiter, DPA als Teil der Nutzungsbedingungen; Löschfrist Anfragen 6 Monate nach Abschluss; neuer Abschnitt 7 „Spamschutz“.
+- `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` wird nicht mehr benötigt (Punkt 6.2.1 entfällt für reCAPTCHA).
+
+**Pflicht im EmailJS-Dashboard:** Falls in der Vorlage unter *Settings* die reCAPTCHA-Prüfung aktiviert ist, **deaktivieren** – sonst lehnt EmailJS alle Nachrichten ab. Empfohlen: dort auch „Email History“/Speicherung deaktivieren.
+
+**Noch offen:** E-Mail-Anbieter des Postfachs, verbundener Versanddienst („Email Services“), Status Versandverlauf, Abgleich der EmailJS-Anschrift.

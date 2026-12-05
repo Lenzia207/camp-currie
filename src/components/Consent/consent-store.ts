@@ -11,7 +11,7 @@
  *   privacy policy page).
  */
 
-export type ConsentService = "google-maps" | "google-recaptcha";
+export type ConsentService = "google-maps";
 
 const STORAGE_KEY = "cc-consent";
 const CHANGE_EVENT = "cc-consent-change";

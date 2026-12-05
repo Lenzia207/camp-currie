@@ -4,7 +4,6 @@ import { ConsentService } from "./consent-store";
 
 const SERVICES: { id: ConsentService; label: string }[] = [
   { id: "google-maps", label: "Google Maps (Karte auf der Kontaktseite)" },
-  { id: "google-recaptcha", label: "Google reCAPTCHA (Spamschutz im Kontaktformular)" },
 ];
 
 function ServiceRow({ id, label }: { id: ConsentService; label: string }) {

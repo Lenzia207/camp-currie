@@ -8,10 +8,9 @@
     "messageLabel": "Ihre Nachricht",
     "submitButtonLabel": "Absenden",
     "loadingButtonLabel": "Wird gesendet...",
-    "privacyLabel": "Ich habe die",
+    "privacyNoticeBefore": "Ihre Angaben werden zur Bearbeitung Ihrer Anfrage verarbeitet. Weitere Informationen finden Sie in unserer",
     "privacyLinkText": "Datenschutzerklärung",
-    "privacyText": "gelesen und akzeptiere die Verarbeitung meiner Daten zum Zweck der Kontaktaufnahme.",
-    "privacyRequired": "Sie müssen die Datenschutzerklärung akzeptieren.",
+    "privacyNoticeAfter": ".",
     "successMessage": "Vielen Dank für Ihre Nachricht! Wir werden uns so schnell wie möglich bei Ihnen melden.",
     "errorMessage": "Es gab ein Problem beim Senden Ihrer Nachricht. Bitte versuchen Sie es später erneut.",
     "subjectOptions": [

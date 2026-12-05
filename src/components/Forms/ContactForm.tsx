@@ -7,16 +7,14 @@ import AppInput from "./components/AppInput";
 import AppSelection from "./components/AppSelection";
 import AppTextarea from "./components/AppTextarea";
 import { toast } from "react-toastify";
-import ReCAPTCHA from "react-google-recaptcha";
 import {
+  isLikelyBot,
   sanitizeInput,
   validateContactForm,
 } from "../InteractiveMap/utils/validation";
 import { sendEmailJS } from "@/app/utils/utils";
 import { useSearchParams } from "next/navigation";
-import PrivacyPolicyCheckbox from "./components/PrivacyPolicyCheckbox";
-import ConsentPlaceholder from "../Consent/ConsentPlaceholder";
-import { useConsent } from "../Consent/useConsent";
+import PrivacyNotice from "./components/PrivacyNotice";
 
 // Define FormState type for better maintainability
 export type FormState = {
@@ -24,7 +22,6 @@ export type FormState = {
   name: string;
   subjectId: string;
   message: string;
-  privacyAccepted: boolean;
 };
 
 // Define error state type
@@ -32,8 +29,6 @@ export type FormErrors = {
   email?: string;
   name?: string;
   message?: string;
-  recaptcha?: string;
-  privacy?: string;
 };
 
 // Define props interface for the component
@@ -44,10 +39,9 @@ export interface ContactFormProps {
   messageLabel: string;
   submitButtonLabel: string;
   loadingButtonLabel: string;
-  privacyLabel: string;
+  privacyNoticeBefore: string;
   privacyLinkText: string;
-  privacyText: string;
-  privacyRequired: string;
+  privacyNoticeAfter: string;
   locale?: string;
   subjectOptions: SubjectOptions[];
 }
@@ -59,10 +53,10 @@ export default function ContactForm({
   messageLabel,
   submitButtonLabel,
   loadingButtonLabel,
-  privacyLabel,
+  privacyNoticeBefore,
   privacyLinkText,
-  privacyText,
-  privacyRequired,
+  privacyNoticeAfter,
+  locale = "de",
   subjectOptions,
 }: ContactFormProps) {
   const [userInput, setUserInput] = useState<FormState>({
@@ -70,18 +64,21 @@ export default function ContactForm({
     email: "",
     subjectId: subjectOptions.length > 0 ? subjectOptions[0].id : "",
     message: "",
-    privacyAccepted: false,
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [recaptchaToken, setRecaptchaToken] = useState<string | null>(null);
   const [formError] = useState<string | null>(null);
-  const [showPrivacyError, setShowPrivacyError] = useState(false);
   const [fieldErrors, setFieldErrors] = useState<FormErrors>({});
 
-  const recaptchaRef = useRef<ReCAPTCHA>(null);
-  // reCAPTCHA (Google) is only loaded after explicit consent (two-click).
-  const recaptchaConsent = useConsent("google-recaptcha");
+  // Local spam protection without third parties: honeypot field + minimum
+  // fill-in time. (Does not stop direct calls to the EmailJS API – EmailJS
+  // applies its own rate limits.)
+  const honeypotRef = useRef<HTMLInputElement>(null);
+  const formStartedAt = useRef<number>(Date.now());
   const searchParams = useSearchParams();
+
+  useEffect(() => {
+    formStartedAt.current = Date.now();
+  }, []);
 
   // Handle URL parameters for pre-selecting form values
   useEffect(() => {
@@ -127,32 +124,6 @@ export default function ContactForm({
     }
   };
 
-  const handleCheckboxChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setUserInput((prev) => ({
-      ...prev,
-      privacyAccepted: e.target.checked,
-    }));
-    // Clear error when user checks the box
-    if (e.target.checked) {
-      setShowPrivacyError(false);
-      setFieldErrors((prev) => ({
-        ...prev,
-        privacy: undefined,
-      }));
-    }
-  };
-
-  const handleRecaptchaChange = (token: string | null) => {
-    setRecaptchaToken(token);
-    // Clear recaptcha error when user completes it
-    if (token && fieldErrors.recaptcha) {
-      setFieldErrors((prev) => ({
-        ...prev,
-        recaptcha: undefined,
-      }));
-    }
-  };
-
   const validateForm = (): boolean => {
     const errors: FormErrors = {};
     let isValid = true;
@@ -191,26 +162,6 @@ export default function ContactForm({
       isValid = false;
     }
 
-    // Validate privacy policy
-    if (!userInput.privacyAccepted) {
-      errors.privacy = privacyRequired;
-      errorMessages.push(errors.privacy);
-      setShowPrivacyError(true);
-      isValid = false;
-    }
-
-    // Validate reCAPTCHA
-    if (!recaptchaConsent.granted) {
-      errors.recaptcha =
-        "Bitte laden Sie zuerst den Spamschutz (Google reCAPTCHA) oder kontaktieren Sie uns per E-Mail oder Telefon";
-      errorMessages.push(errors.recaptcha);
-      isValid = false;
-    } else if (!recaptchaToken) {
-      errors.recaptcha = "Bitte bestätigen Sie, dass Sie kein Roboter sind";
-      errorMessages.push(errors.recaptcha);
-      isValid = false;
-    }
-
     setFieldErrors(errors);
 
     // Show toast with all errors or just the first one
@@ -235,10 +186,24 @@ export default function ContactForm({
       return;
     }
 
-    // Additional spam check
-    if (!validateContactForm(userInput, recaptchaToken)) {
+    // Bots: pretend success, but send nothing
+    if (
+      isLikelyBot(honeypotRef.current?.value ?? "", formStartedAt.current)
+    ) {
+      toast.success(
+        "Vielen Dank für Ihre Nachricht! Wir werden uns so schnell wie möglich bei Ihnen melden."
+      );
       return;
     }
+
+    // Additional content checks
+    if (!validateContactForm(userInput)) {
+      return;
+    }
+
+    const selectedSubject = subjectOptions.find(
+      (option) => option.id === userInput.subjectId
+    );
 
     setIsSubmitting(true);
 
@@ -246,10 +211,10 @@ export default function ContactForm({
       const templateParams = {
         name: userInput.name,
         email: userInput.email,
+        subject: selectedSubject?.emailSubject ?? selectedSubject?.display ?? "",
         message: userInput.message,
         reply_to: userInput.email,
         to_email: process.env.NEXT_PUBLIC_CONTACT_TO,
-        recaptcha_token: recaptchaToken,
         timestamp: new Date().toISOString(),
       };
 
@@ -264,12 +229,9 @@ export default function ContactForm({
           email: "",
           subjectId: subjectOptions.length > 0 ? subjectOptions[0].id : "",
           message: "",
-          privacyAccepted: false,
         });
-        setRecaptchaToken(null);
-        setShowPrivacyError(false);
         setFieldErrors({});
-        recaptchaRef.current?.reset();
+        formStartedAt.current = Date.now();
       }
     } catch (error) {
       console.error("EmailJS error:", error);
@@ -358,85 +320,29 @@ export default function ContactForm({
           />
         </div>
 
-        {/* Privacy Policy Checkbox */}
-        <PrivacyPolicyCheckbox
-          privacyLabel={privacyLabel}
-          privacyLinkText={privacyLinkText}
-          privacyText={privacyText}
-          privacyAccepted={userInput.privacyAccepted}
-          handleCheckboxChange={handleCheckboxChange}
-          showError={showPrivacyError}
-        />
-
-        {/* reCAPTCHA v2 checkbox – only mounted after consent (two-click) */}
-        <div className="flex flex-col items-center my-4">
-          {!recaptchaConsent.granted ? (
-            <ConsentPlaceholder
-              className="w-full"
-              title="Spamschutz (Google reCAPTCHA) laden?"
-              description={
-                <>
-                  <p>
-                    Zum Schutz vor Spam verwendet dieses Formular Google
-                    reCAPTCHA. Beim Laden wird eine Verbindung zu Servern von
-                    Google (Google Ireland Limited bzw. Google LLC, USA)
-                    hergestellt; dabei werden u. a. Ihre IP-Adresse,
-                    Browser- und Interaktionsdaten an Google übermittelt und
-                    Google kann Cookies setzen.
-                  </p>
-                  <p>
-                    Ohne Einwilligung können Sie uns jederzeit per E-Mail
-                    oder Telefon erreichen (siehe Kontaktseite).
-                  </p>
-                </>
-              }
-              buttonLabel="Spamschutz laden"
-              onAccept={recaptchaConsent.grant}
-            />
-          ) : (
-          <div
-            className={`${
-              fieldErrors.recaptcha ? "ring-2 ring-red-500 rounded p-2" : ""
-            }`}
-          >
-            <ReCAPTCHA
-              ref={recaptchaRef}
-              sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || ""}
-              onChange={handleRecaptchaChange}
-              onExpired={() => {
-                setRecaptchaToken(null);
-                toast.warning(
-                  "reCAPTCHA ist abgelaufen. Bitte bestätigen Sie erneut."
-                );
-              }}
-              onErrored={() => {
-                console.error("reCAPTCHA error occurred");
-                toast.error(
-                  "reCAPTCHA-Fehler. Bitte aktualisieren Sie die Seite."
-                );
-              }}
-            />
-          </div>
-          )}
-          {recaptchaConsent.granted && (
-            <button
-              type="button"
-              onClick={() => {
-                setRecaptchaToken(null);
-                recaptchaConsent.revoke();
-                // The Google script injects global iframes/handlers that a
-                // React unmount cannot remove – reload to fully unload it.
-                window.location.reload();
-              }}
-              className="paragraph-light-xs underline text-gray-700 mt-2"
-            >
-              Spamschutz entfernen und Einwilligung widerrufen
-            </button>
-          )}
-          {fieldErrors.recaptcha && (
-            <p className="text-red-600 text-sm mt-2">{fieldErrors.recaptcha}</p>
-          )}
+        {/* Honeypot: invisible for humans, bots tend to fill it in */}
+        <div
+          aria-hidden="true"
+          className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden"
+        >
+          <label htmlFor="website">Website (bitte leer lassen)</label>
+          <input
+            ref={honeypotRef}
+            id="website"
+            name="website"
+            type="text"
+            tabIndex={-1}
+            autoComplete="off"
+            defaultValue=""
+          />
         </div>
+
+        <PrivacyNotice
+          before={privacyNoticeBefore}
+          linkText={privacyLinkText}
+          after={privacyNoticeAfter}
+          locale={locale}
+        />
 
         <div className="pt-10">
           <AppButton

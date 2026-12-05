@@ -67,7 +67,7 @@ Kein Analytics, kein Tag Manager, kein Pixel, keine Social-Media-Plugins und kei
 | `src/components/Consent/consent-store.ts` | **neu:** eigenständiger Consent-Speicher pro Dienst. Standardmäßig gilt die Einwilligung nur für den aktuellen Seitenaufruf. Nur bei „Auswahl merken“ wird `localStorage["cc-consent"]` angelegt. |
 | `src/components/Consent/useConsent.ts` | **neu:** React-Hook; startet immer mit „keine Einwilligung“, damit das statische HTML nie ein Embed enthält |
 | `src/components/Consent/ConsentPlaceholder.tsx` | **neu:** Zwei-Klick-Platzhalter mit Hinweistext, Link zur Datenschutzerklärung, Checkbox „Auswahl merken“ und optionalem lokalem Hintergrundbild |
-| `src/components/Consent/GoogleMapsEmbed.tsx` | **neu:** Google-Maps-Embed (ohne API-Key) nach Einwilligung, Platzhalter `/images/map/cc-google-map.jpg` (lokal), Button „Karte ausblenden und Einwilligung widerrufen“ |
+| `src/components/Consent/GoogleMapsEmbed.tsx` | **neu:** Google-Maps-Embed (ohne API-Key) nach Einwilligung, Platzhalter `/images/map/cc-osm-map.jpg` (lokal, aus OpenStreetMap-Daten, siehe Abschnitt 9), Button „Karte ausblenden und Einwilligung widerrufen“ |
 | `src/components/Consent/ConsentSettings.tsx` | **neu:** Übersicht und Widerruf aller Einwilligungen auf der Datenschutzseite |
 | `src/components/Legal/LegalParts.tsx` | **neu:** Bausteine für die Rechtstexte inkl. sichtbarer Markierungen `ZU ERGÄNZEN` / `ZU PRÜFEN` (`data-legal-todo`) |
 | `src/app/[locale]/kontakt/ContactScreen.tsx` | Karte eingebunden; auskommentierten `CookieGate`/StreetMap-Code entfernt |
@@ -126,7 +126,7 @@ Hinweis: Das Hosting selbst (Server-Header, CDN, eventuelle Hoster-Statistiken) 
 8. **E-Mail-Postfach:** Anbieter des Empfangspostfachs (GMX?) und Speicherdauer eingehender Anfragen festlegen.
 9. **Google:** Den aktuellen DPF-Zertifizierungsstatus von Google LLC und die Speicherdauern laut Google ergänzen.
 10. **Facebook-/Instagram-Seiten:** Information zur gemeinsamen Verantwortlichkeit mit Meta (EuGH C-210/16, Seiten-Insights) prüfen.
-11. **Platzhalterbild der Karte** (`public/images/map/cc-google-map.jpg`) ist ein Google-Maps-Screenshot. Wird lokal ausgeliefert (keine Verbindung), aber die Google-Nutzungsbedingungen für Screenshots prüfen. Alternativ durch ein eigenes Foto oder eine neutrale Grafik ersetzen.
+11. ~~Platzhalterbild der Karte~~ – **erledigt** (siehe Abschnitt 9): ersetzt durch eine eigene OSM-Vorschau. Das Google-Luftbild der Hofkarte wurde ebenfalls ersetzt (siehe Abschnitt 10).
 12. **OS-Plattform-Link:** Die EU-Plattform zur Online-Streitbeilegung wurde 2025 eingestellt. Daher wurde kein Link aufgenommen. Bitte bestätigen.
 13. **Stand-Datum** der Datenschutzerklärung eintragen.
 
@@ -165,3 +165,21 @@ Dann im Browser (privates Fenster) die Entwicklertools öffnen, Tab „Netzwerk�
 **Pflicht im EmailJS-Dashboard:** Falls in der Vorlage unter *Settings* die reCAPTCHA-Prüfung aktiviert ist, **deaktivieren** – sonst lehnt EmailJS alle Nachrichten ab. Empfohlen: dort auch „Email History“/Speicherung deaktivieren.
 
 **Noch offen:** E-Mail-Anbieter des Postfachs, verbundener Versanddienst („Email Services“), Status Versandverlauf, Abgleich der EmailJS-Anschrift.
+
+## 9. Nachtrag: OpenStreetMap-Kartenvorschau (05.12.2026)
+
+- **Vorher:** Platzhalter der Kontaktseite war ein Google-Satelliten-Screenshot (`cc-google-map.jpg`, gelöscht).
+- **Jetzt:** `public/images/map/cc-osm-map.jpg` (1280×720, 94 KB), einmalig erzeugt aus 32 Kacheln des OSM-Standardstils (tile.openstreetmap.org, eigener User-Agent, kein Bulk-Download), auf Zoom ≈ 16,6 skaliert, damit Ausschnitt und Markerposition dem alten Bild entsprechen. Standort laut OSM: Gebäude „Ottensschlag 16“ (48.39256, 14.88803). Der Marker ist selbst gezeichnet (kein Google-Pin).
+- **Lizenz:** OSM-Daten unter ODbL; Pflicht ist der Vermerk „© OpenStreetMap-Mitwirkende“ mit Hinweis auf die ODbL (https://www.openstreetmap.org/copyright). Angebracht direkt unten rechts auf der Vorschau (`backgroundCredit` in `ConsentPlaceholder`) sowie in den Bildnachweisen des Impressums.
+- **Datenschutzerklärung Abschnitt 8:** Text zum Vorschaubild ergänzt (lokal, aus OSM-Daten, keine Verbindung zu Google oder OSM). Abschnitt 9: OSM-Lizenzlink als externer Link genannt.
+- **Netzwerktest:** siehe unten bzw. Abschnitt 4 – vor Einwilligung keine Anfragen an Google- oder OSM-Server.
+
+## 10. Nachtrag: Hofkarte mit basemap.at-Orthofoto (05.12.2026)
+
+- **Grund:** Die interaktive Hofkarte auf „Haus und Hof“ nutzte einen Google-Satelliten-Screenshot (`cc-google-map.png`) ohne vollständigen Quellenvermerk. Laut Google-Geo-Richtlinien fällt die Satellitenansicht unter die Einschränkungen von Google Earth (keine kommerzielle/werbliche Nutzung, Firmenprofile ausdrücklich ausgeschlossen); zudem wäre die vollständige Attribution inkl. Bildlieferanten direkt am Bild nötig.
+- **Jetzt:** `public/images/map/cc-basemap-orthofoto.jpg` (1666×959, 376 KB) aus dem Orthofoto-Layer `bmaporthofoto30cm` von basemap.at (WMTS laut GetCapabilities, Web Mercator). Einmalig aus 112 Kacheln (Zoom 18) erzeugt und verkleinert.
+- **Lizenz:** basemap.at, Open Government Data Österreich, CC BY 4.0, kommerzielle Nutzung erlaubt. Pflichtvermerk „Datenquelle: basemap.at“ mit Link auf https://basemap.at/ – angebracht unten rechts direkt auf der Karte (`attribution`-Prop in `InteractiveMap`) sowie in den Bildnachweisen des Impressums inkl. Hinweis auf die Änderungen (Ausschnitt, Marker, Flächen).
+- **Ausrichtung:** Ausschnitt per Bildkorrelation exakt am alten Google-Bild ausgerichtet (Maßstab 0,9975 bezogen auf Zoom 17, pixelgenauer Versatz). Dadurch bleiben die Flächenkoordinaten in `haus-und-hof/data/mapType.ts` unverändert gültig; Sichtkontrolle mit allen Flächen durchgeführt.
+- **Marker:** selbst gezeichnet, Position Gebäude „Ottensschlag 16“ laut OSM (48.39256, 14.88803).
+- `cc-google-map.png` gelöscht; keine Google-Bildinhalte mehr im Projekt.
+

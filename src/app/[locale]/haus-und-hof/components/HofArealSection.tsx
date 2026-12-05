@@ -13,7 +13,24 @@ export default function HofArealSection({
 }: HofArealSectionProps) {
   return (
     <SectionWrapper title={pageTitle}>
-      <InteractiveMap mapImage={imageMap} polygonAreas={polygonAreas} />
+      <InteractiveMap
+        mapImage={imageMap}
+        polygonAreas={polygonAreas}
+        attribution={
+          <>
+            Datenquelle:{" "}
+            <a
+              href="https://basemap.at/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+            >
+              basemap.at
+            </a>{" "}
+            (CC BY 4.0)
+          </>
+        }
+      />
     </SectionWrapper>
   );
 }

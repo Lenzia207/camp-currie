@@ -265,9 +265,12 @@ const PrivacyDe = () => {
           </p>
           <p>
             Bis zu Ihrer ausdrücklichen Einwilligung zeigen wir ausschließlich
-            ein lokal gespeichertes Vorschaubild an. Es wird dabei keine
-            Verbindung zu Google hergestellt und es werden keine Daten an
-            Google übermittelt.
+            ein lokal auf unserem Webserver gespeichertes Vorschaubild an. Es
+            wurde einmalig aus Kartendaten von OpenStreetMap (© OpenStreetMap-
+            Mitwirkende, Open Database License) erstellt. Beim Anzeigen des
+            Vorschaubilds wird weder eine Verbindung zu Google noch zu Servern
+            von OpenStreetMap hergestellt, und es werden keine Daten an diese
+            Anbieter übermittelt.
           </p>
           <p>
             Erst nachdem Sie der Datenverarbeitung durch Betätigung der
@@ -378,7 +381,9 @@ const PrivacyDe = () => {
         <LegalSection id="externe-links" title="9. Links zu anderen Websites">
           <p>
             Unsere Website enthält Links zu externen Angeboten (z. B. Google
-            Maps-Routenplaner, ÖBB-Fahrplan, Facebook, Instagram, YouTube,
+            Maps-Routenplaner, ÖBB-Fahrplan, OpenStreetMap- und basemap.at-Lizenzhinweise,
+            Facebook,
+            Instagram, YouTube,
             Partnerbetriebe). Daten werden an diese Anbieter erst übertragen,
             wenn Sie den jeweiligen Link anklicken. Für die Verarbeitung auf
             diesen Websites ist der jeweilige Anbieter verantwortlich.

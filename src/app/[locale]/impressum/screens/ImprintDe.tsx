@@ -2,7 +2,6 @@ import {
   Check,
   ExternalLink,
   LegalSection,
-  Todo,
 } from "@/components/Legal/LegalParts";
 import { pageRoutes } from "@/config/page-routes";
 
@@ -46,6 +45,10 @@ const ImprintDe = () => {
             <br />
             Betriebsnummer (LFBIS): 2363399
           </p>
+          {/*
+            Vorbereitet, wird später ergänzt – zum Aktivieren den Kommentar
+            entfernen und die Platzhalter ausfüllen.
+
           <ul className="list-disc pl-6 space-y-1">
             <li>
               Rechtsform / Betreiber der Website:{" "}
@@ -54,16 +57,6 @@ const ImprintDe = () => {
                 „Camp Currie“? Bei einem Verein: Vereinsname, ZVR-Zahl und
                 vertretungsbefugte Organe angeben
               </Check>
-            </li>
-            <li>
-              UID-Nummer: <Todo>falls vorhanden, sonst Zeile entfernen</Todo>
-            </li>
-            <li>
-              Firmenbuchnummer und Firmenbuchgericht:{" "}
-              <Todo>
-                nur falls im Firmenbuch eingetragen (dann auch § 14 UGB
-                beachten), sonst Zeile entfernen
-              </Todo>
             </li>
             <li>
               Kammerzugehörigkeit:{" "}
@@ -85,32 +78,44 @@ const ImprintDe = () => {
               </Check>
             </li>
             <li>
-              Bio-Kontrollstelle:{" "}
-              <Todo>
-                Name und Code der Kontrollstelle (z. B. „AT-BIO-…“), sofern
-                auf der Website mit „Bio“ geworben wird
-              </Todo>
+              Bio-Kontrollstelle: AT-BIO-903, LKV Austria Gemeinnützige GmbH,
+              Dresdner Straße 89/B1/18, 1200 Wien (laut Bio-Zertifikat 2024,
+              gültig bis 28.02.2026 – aktuelles Zertifikat prüfen)
             </li>
           </ul>
+          */}
         </LegalSection>
 
         <LegalSection
           id="offenlegung"
-          title="Offenlegung gemäß § 25 Mediengesetz"
+          title="Offenlegung gemäß § 25 Mediengesetz (MedienG)"
         >
           <p>
-            Medieninhaber: Claus Wiesinger, Ottenschlag 16, 4372 Sankt Georgen
-            am Walde, Österreich
+            <strong>Medieninhaber:</strong>
+            <br />
+            Claus Wiesinger
+            <br />
+            Ottenschlag 16
+            <br />
+            4372 Sankt Georgen am Walde
+            <br />
+            Österreich
           </p>
           <p>
-            Grundlegende Richtung: Information über den Gemeinschaftshof Camp
-            Currie, seine Tiere, Produkte, Veranstaltungen und
-            Mitmach-Möglichkeiten.{" "}
-            <Check>
-              Formulierung bestätigen; bei einer „kleinen Website“ ohne
-              meinungsbildende Inhalte genügen Name, Unternehmensgegenstand und
-              Wohnort/Sitz
-            </Check>
+            <strong>Unternehmensgegenstand:</strong>
+            <br />
+            Landwirtschaftliche Bewirtschaftung des Gemeinschaftshofs Camp
+            Currie, biologische Landwirtschaft, Tierhaltung, Erzeugung und
+            Vertrieb landwirtschaftlicher Produkte sowie gemeinschaftsbezogene
+            Angebote und Veranstaltungen.
+          </p>
+          <p>
+            <strong>Grundlegende Richtung der Website (Blattlinie):</strong>
+            <br />
+            Information über den Gemeinschaftshof Camp Currie, seine
+            Tätigkeiten, Werte, Tiere, landwirtschaftlichen Produkte, Projekte,
+            Veranstaltungen und Möglichkeiten der gemeinschaftlichen
+            Mitgestaltung.
           </p>
         </LegalSection>
 
@@ -187,8 +192,21 @@ const ImprintDe = () => {
               </ExternalLink>
             </li>
             <li>
-              Kartenvorschau auf der Kontaktseite: © Google{" "}
-              <Check>Nutzungsbedingungen von Google für Screenshots prüfen</Check>
+              Kartenvorschau auf der Kontaktseite: Kartendaten und
+              -darstellung ©{" "}
+              <ExternalLink href="https://www.openstreetmap.org/copyright">
+                OpenStreetMap-Mitwirkende
+              </ExternalLink>
+              , verfügbar unter der Open Database License (ODbL)
+            </li>
+            <li>
+              Luftbild der Hofkarte (Seite „Haus und Hof“): Datenquelle:{" "}
+              <ExternalLink href="https://basemap.at/">basemap.at</ExternalLink>,
+              lizenziert unter{" "}
+              <ExternalLink href="https://creativecommons.org/licenses/by/4.0/deed.de">
+                CC BY 4.0
+              </ExternalLink>{" "}
+              (Ausschnitt verkleinert, Standortmarkierung und Flächen ergänzt)
             </li>
           </ul>
         </LegalSection>

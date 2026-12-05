@@ -1,5 +1,11 @@
 "use client";
-import React, { useRef, useState, useEffect, MouseEvent } from "react";
+import React, {
+  useRef,
+  useState,
+  useEffect,
+  MouseEvent,
+  ReactNode,
+} from "react";
 import { Area } from "@/app/[locale]/haus-und-hof/data/mapType";
 import InfoChip from "./InfoChip";
 import coordsToPoints from "./utils/utils";
@@ -8,11 +14,14 @@ import Image from "next/image";
 interface InteractiveMapProps {
   mapImage: string;
   polygonAreas: Area[];
+  /** Source attribution shown directly on the map image (licence requirement). */
+  attribution?: ReactNode;
 }
 
 export default function InteractiveMap({
   mapImage,
   polygonAreas,
+  attribution,
 }: InteractiveMapProps) {
   const imgRef = useRef<HTMLImageElement>(null);
   const [dims, setDims] = useState<{ width: number; height: number } | null>(
@@ -119,7 +128,7 @@ export default function InteractiveMap({
       <Image
         ref={imgRef}
         src={mapImage}
-        alt="Grundstück"
+        alt="Luftbild des Hofgeländes von Camp Currie"
         className="block w-full h-auto"
         onLoad={onImgLoad}
         width={1280}
@@ -167,6 +176,12 @@ export default function InteractiveMap({
             />
           )}
         </svg>
+      )}
+
+      {attribution && (
+        <span className="absolute bottom-1 right-2 z-10 rounded bg-white/80 px-1 text-[11px] text-gray-800">
+          {attribution}
+        </span>
       )}
     </div>
   );

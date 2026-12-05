@@ -197,7 +197,7 @@
     },
     "hofArealSection": {
       "header": "Hof Areal",
-      "imageMap": "/images/map/cc-google-map.png"
+      "imageMap": "/images/map/cc-basemap-orthofoto.jpg"
     }
   }
 }

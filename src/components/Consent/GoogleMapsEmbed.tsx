@@ -49,8 +49,21 @@ export default function GoogleMapsEmbed({ locale = "de" }: GoogleMapsEmbedProps)
           }
           buttonLabel="Karte laden"
           onAccept={grant}
-          backgroundImage="/images/map/cc-google-map.jpg"
-          backgroundCredit="Kartenbild: © Google"
+          backgroundImage="/images/map/cc-osm-map.jpg"
+          backgroundCredit={
+            <>
+              Vorschau: ©{" "}
+              <a
+                href="https://www.openstreetmap.org/copyright"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline"
+              >
+                OpenStreetMap-Mitwirkende
+              </a>{" "}
+              (ODbL)
+            </>
+          }
         />
       )}
     </div>

@@ -11,7 +11,8 @@ interface ConsentPlaceholderProps {
   locale?: string;
   /** Optional locally hosted background image (no external request). */
   backgroundImage?: string;
-  backgroundCredit?: string;
+  /** Attribution shown directly on the preview (required by the image licence). */
+  backgroundCredit?: ReactNode;
   className?: string;
 }
 
@@ -84,7 +85,7 @@ export default function ConsentPlaceholder({
         </div>
       </div>
       {backgroundCredit && (
-        <span className="absolute bottom-1 right-2 text-[10px] text-gray-700 bg-white/70 px-1 rounded">
+        <span className="absolute bottom-1 right-2 text-[11px] text-gray-800 bg-white/80 px-1 rounded">
           {backgroundCredit}
         </span>
       )}

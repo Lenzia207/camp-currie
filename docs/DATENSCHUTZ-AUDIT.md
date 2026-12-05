@@ -36,7 +36,7 @@ Stand: 05.12.2026 · Umfang: gesamtes Repository (Next.js 15, statischer Export 
 | Google reCAPTCHA v2 | `src/components/Forms/ContactForm.tsx` (`react-google-recaptcha`) | **vorher: sofort beim Seitenaufruf** | jetzt Zwei-Klick |
 | EmailJS (`api.emailjs.com`) | `src/app/utils/sendEmailjs.ts` | erst beim Absenden des Formulars (aktive Handlung des Nutzers) | unverändert, in der Datenschutzerklärung beschrieben |
 | Google Maps (Embed) | neu: `src/components/Consent/GoogleMapsEmbed.tsx` | erst nach Klick auf „Karte laden“ | neu |
-| Geoapify / MapTiler | `src/app/[locale]/kontakt/components/StreetMap/*` | **nicht eingebunden** (toter Code, wird nicht ausgeliefert) | siehe offene Punkte |
+| Geoapify / MapTiler | ehem. `src/app/[locale]/kontakt/components/StreetMap/*` | nicht eingebunden (toter Code mit API-Keys) | **gelöscht**, inkl. Pakete `maplibre-gl` und `@vis.gl/react-maplibre` |
 | picsum.photos | `messages/de/animals.json` (Platzhalterbilder) | derzeit nicht ausgeliefert (Rassen-Detailseiten sind als `page_.tsx` deaktiviert) | siehe offene Punkte |
 | Google Fonts | `src/app/[locale]/layout.tsx` (`next/font/google`) | **nie zur Laufzeit**: Fonts werden beim Build heruntergeladen und lokal ausgeliefert | ok |
 | Links (Google Maps, ÖBB, Facebook, Instagram, YouTube, Partnerseiten) | `messages/de/*.json`, `ContactScreen.tsx` | nur beim Klick | ok, in der Datenschutzerklärung erwähnt |
@@ -120,7 +120,7 @@ Hinweis: Das Hosting selbst (Server-Header, CDN, eventuelle Hoster-Statistiken) 
 2. **Impressum § 5 ECG:** UID-Nummer, Firmenbuch (nur falls eingetragen, dann auch § 14 UGB), Kammerzugehörigkeit (Landwirtschaftskammer OÖ?), gewerbliche Tätigkeiten neben der Landwirtschaft (z. B. „Pferderast“, Beherbergung) inkl. Gewerbebehörde und Verweis auf die GewO.
 3. **Bio-Kennzeichnung:** Die Startseite wirbt mit „Wir sind Bio zertifiziert“. Name und Code der Bio-Kontrollstelle angeben (Pflichtangabe nach EU-Öko-VO prüfen).
 4. **§ 25 MedienG:** vorgeschlagene „grundlegende Richtung“ bestätigen oder auf die Angaben einer „kleinen Website“ reduzieren.
-5. **Hosting:** Anbieter, Serverstandort, Auftragsverarbeitungsvertrag, Server-Logfiles (ja/nein, Speicherdauer), Rechtsgrundlage.
+5. **Hosting (world4you):** Anbieter, Log-Speicherdauer (2 Wochen laut world4you-FAQ) und Rechtsgrundlage (Art. 6 Abs. 1 lit. f) sind eingetragen. Offen: die AV-Vereinbarung im Kundenbereich my.world4you.com unter „Dein Benutzer > Kundendaten“ digital abschließen.
 6. **EmailJS:** Vertragspartner und Sitz, Auftragsverarbeitungsvertrag, Drittlandübermittlung und Garantien, Speicherdauer im EmailJS-Verlauf (im Konto prüfen bzw. deaktivieren).
 7. **Rechtsgrundlage Kontaktformular:** Die bisherige Erklärung und die Checkbox stützen sich auf eine Einwilligung (Art. 6 Abs. 1 lit. a). Für Anfragen zu Mitgliedschaft, Kauf oder Patenschaft kommt lit. b in Betracht. Rechtsgrundlage und Checkbox-Text aufeinander abstimmen.
 8. **E-Mail-Postfach:** Anbieter des Empfangspostfachs (GMX?) und Speicherdauer eingehender Anfragen festlegen.
@@ -134,7 +134,7 @@ Hinweis: Das Hosting selbst (Server-Header, CDN, eventuelle Hoster-Statistiken) 
 1. **Umgebungsvariablen beim Build:** Fehlt `NEXT_PUBLIC_RECAPTCHA_SITE_KEY`, stürzt das Formular nach dem Klick auf „Spamschutz laden“ ab (react-google-recaptcha ohne Site-Key). Im Deployment sicherstellen, dass alle `NEXT_PUBLIC_EMAILJS_*`- und reCAPTCHA-Variablen gesetzt sind.
 2. **Betreff wird nicht übertragen:** `subjectId` fehlt in den `templateParams` an EmailJS (`ContactForm.tsx`). Das ist nicht datenschutzrelevant, aber ein funktionaler Fehler.
 3. **reCAPTCHA-Alternative:** Für maximale Datensparsamkeit könnte reCAPTCHA durch einen lokalen Spamschutz ersetzt werden (Honeypot-Feld + Zeitprüfung). Vorher prüfen, ob die EmailJS-Vorlage serverseitig eine reCAPTCHA-Prüfung verlangt.
-4. **Toter Kartencode mit API-Keys:** `src/app/[locale]/kontakt/components/StreetMap/StreetMapStyle.ts` enthält fest eingetragene Schlüssel für Geoapify und MapTiler. Der Code wird nicht ausgeliefert, liegt aber in Git. Empfehlung: Code und die Pakete `maplibre-gl` / `@vis.gl/react-maplibre` entfernen und die Schlüssel beim Anbieter widerrufen.
+4. **Kartencode mit API-Keys gelöscht** (StreetMap + Pakete). Die Schlüssel für Geoapify und MapTiler stehen aber weiterhin in der Git-Historie: Beim jeweiligen Anbieter widerrufen bzw. die Konten löschen, falls nicht mehr genutzt.
 5. **picsum.photos-Platzhalter** in `messages/de/animals.json`: Vor einer Aktivierung der Rassen-Detailseiten durch lokale Bilder ersetzen, sonst entstehen Verbindungen zu einem Drittanbieter.
 6. **Sprachversionen:** Bei Aktivierung von Englisch die Rechtstexte und Consent-Texte übersetzen. Die Texte liegen derzeit in den Komponenten, nicht in `messages/`.
 7. **Hosting-Konfiguration:** Es gibt keine Root-Seite `/` (Weiterleitung auf `/de/` muss der Hoster übernehmen). Empfohlene Header: `Referrer-Policy: strict-origin-when-cross-origin`, optional eine Content-Security-Policy, die `google.com`/`gstatic.com` nur in `frame-src`/`script-src` erlaubt.

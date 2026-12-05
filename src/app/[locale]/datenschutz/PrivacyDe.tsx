@@ -40,12 +40,12 @@ const PrivacyDe = () => {
             </a>
           </p>
           <p>
-            <Check>
+           {/*  <Check>
               Ist der Verantwortliche Claus Wiesinger als Einzelperson
               (landwirtschaftlicher Betrieb) oder ein Verein/eine Gemeinschaft
               „Camp Currie“? Gegebenenfalls Name, Rechtsform und ZVR-Zahl
               anpassen.
-            </Check>
+            </Check> */}
           </p>
         </LegalSection>
 
@@ -73,23 +73,27 @@ const PrivacyDe = () => {
             und Betriebssystem. Diese Daten sind erforderlich, um die Website
             auszuliefern und den sicheren Betrieb zu gewährleisten.
           </p>
-          <ul className="list-disc pl-6 space-y-1">
-            <li>
-              Hosting-Anbieter: <Todo>Name, Anschrift, Serverstandort</Todo>
-            </li>
-            <li>
-              Auftragsverarbeitungsvertrag (Art. 28 DSGVO):{" "}
-              <Todo>abgeschlossen ja/nein</Todo>
-            </li>
-            <li>
-              Werden Server-Logfiles gespeichert und wie lange?{" "}
-              <Todo>Speicherdauer laut Hosting-Anbieter</Todo>
-            </li>
-            <li>
-              Rechtsgrundlage: <Todo>z. B. Art. 6 Abs. 1 lit. f DSGVO – vom
-              Verantwortlichen festzulegen</Todo>
-            </li>
-          </ul>
+          <p>
+            Diese Website wird bei der world4you Internet Services GmbH,
+            Wolfgang-Pauli-Straße 2, 4020 Linz, Österreich, gehostet (
+            <ExternalLink href="https://www.world4you.com">
+              www.world4you.com
+            </ExternalLink>
+            ). world4you verarbeitet diese Daten in unserem Auftrag als
+            Auftragsverarbeiter auf Grundlage einer Vereinbarung zur
+            Auftragsverarbeitung gemäß Art. 28 DSGVO.{" "}
+            <Todo>AV-Vereinbarung im world4you-Kundenbereich abschließen</Todo>
+          </p>
+          <p>
+            Die Webserver-Logfiles werden von world4you zwei Wochen lang
+            gespeichert und danach automatisch gelöscht. world4you setzt
+            dabei keine Cookies und keine Analysewerkzeuge ein.
+          </p>
+          <p>
+            Rechtsgrundlage ist unser berechtigtes Interesse an einer
+            sicheren und stabilen Bereitstellung der Website sowie an der
+            Erkennung und Abwehr von Angriffen (Art. 6 Abs. 1 lit. f DSGVO).
+          </p>
         </LegalSection>
 
         <LegalSection id="schriftarten" title="4. Schriftarten">
@@ -117,10 +121,10 @@ const PrivacyDe = () => {
             widerrufen (siehe Punkt 11) oder Ihre Browserdaten löschen.
           </p>
           <p>
-            Rechtsgrundlage ist § 165 Abs. 3 TKG 2021 (Speicherung, die zur
-            Bereitstellung des ausdrücklich gewünschten Dienstes – Merken
-            Ihrer Auswahl – unbedingt erforderlich ist).{" "}
-            <Check>rechtliche Einordnung bestätigen</Check>
+            Die Speicherung erfolgt nur, weil Sie sie durch das Ankreuzen von
+            „Auswahl in diesem Browser merken“ ausdrücklich anfordern
+            (§ 165 Abs. 3 TKG 2021). Ohne dieses Häkchen wird nichts
+            gespeichert.
           </p>
           <p>
             Nach Ihrer Einwilligung können die jeweiligen Google-Dienste eigene

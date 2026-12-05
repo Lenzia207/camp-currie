@@ -13,12 +13,7 @@ import { FAQSectionData } from "../home/types/home-types";
 import VisitUsSection from "./components/VisitUsSection";
 import SectionWrapper from "@/components/ui/Texts/SectionWrapper";
 import AppButton from "@/components/ui/Buttons/AppButton";
-
-// Avoid hydration error by using dynamic import
-// const StreetMapNoSSR = dynamic(
-//   () => import("./components/StreetMap/StreetMap"),
-//   { ssr: false }
-// );
+import GoogleMapsEmbed from "@/components/Consent/GoogleMapsEmbed";
 
 // https://fahrplan.oebb.at/webapp/?S=Linz&Z=K%C3%B6nigswiesen%20Kirche#!P|TP!H|719717
 interface KontaktScreenProps {
@@ -112,9 +107,8 @@ export default function ContactScreen({
           </div>
         </div>
       </SectionWrapper>
-      {/* <CookieGate>
-        <StreetMapNoSSR />
-      </CookieGate> */}
+      {/* Two-click: no connection to Google before explicit consent */}
+      <GoogleMapsEmbed />
       <VisitUsSection {...visitUsSection} />
       <FAQSection {...faqSection} />
     </>

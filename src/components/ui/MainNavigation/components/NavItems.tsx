@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React from "react";
 import { Link, routing, usePathname } from "@/i18n/routing";
 
 interface NavItemsProps {
@@ -10,24 +10,14 @@ interface NavItemsProps {
 }
 
 const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {
-  const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const pathname = usePathname();
 
-  // Load activeIndex from localStorage on first render
-  useEffect(() => {
-    const storedIndex = localStorage.getItem("activeNavIndex");
-
-    if (storedIndex !== null) {
-      setActiveIndex(parseInt(storedIndex));
-    }
-  }, []);
-
-  // Clear active index when on home page
-  useEffect(() => {
-    if (pathname === "/") {
-      setActiveIndex(null);
-    }
-  }, [pathname]);
+  // Derive the active item from the current route (no client-side storage).
+  const activeIndex = navItems.findIndex(
+    (item) =>
+      item.href !== "/" &&
+      (pathname === item.href || pathname.startsWith(`${item.href}/`))
+  );
 
   return (
     <ul
@@ -50,10 +40,6 @@ const NavItems: React.FC<NavItemsProps> = ({ isMenuOpen, navItems }) => {
         >
           <Link
             href={item.href}
-            onClick={() => {
-              setActiveIndex(index);
-              localStorage.setItem("activeNavIndex", index.toString());
-            }}
             className={`block px-6 py-4 transition-colors duration-200 ${
               activeIndex === index
                 ? "text-primary"

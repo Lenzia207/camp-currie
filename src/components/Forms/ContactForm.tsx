@@ -15,6 +15,8 @@ import {
 import { sendEmailJS } from "@/app/utils/utils";
 import { useSearchParams } from "next/navigation";
 import PrivacyPolicyCheckbox from "./components/PrivacyPolicyCheckbox";
+import ConsentPlaceholder from "../Consent/ConsentPlaceholder";
+import { useConsent } from "../Consent/useConsent";
 
 // Define FormState type for better maintainability
 export type FormState = {
@@ -77,6 +79,8 @@ export default function ContactForm({
   const [fieldErrors, setFieldErrors] = useState<FormErrors>({});
 
   const recaptchaRef = useRef<ReCAPTCHA>(null);
+  // reCAPTCHA (Google) is only loaded after explicit consent (two-click).
+  const recaptchaConsent = useConsent("google-recaptcha");
   const searchParams = useSearchParams();
 
   // Handle URL parameters for pre-selecting form values
@@ -196,7 +200,12 @@ export default function ContactForm({
     }
 
     // Validate reCAPTCHA
-    if (!recaptchaToken) {
+    if (!recaptchaConsent.granted) {
+      errors.recaptcha =
+        "Bitte laden Sie zuerst den Spamschutz (Google reCAPTCHA) oder kontaktieren Sie uns per E-Mail oder Telefon";
+      errorMessages.push(errors.recaptcha);
+      isValid = false;
+    } else if (!recaptchaToken) {
       errors.recaptcha = "Bitte bestätigen Sie, dass Sie kein Roboter sind";
       errorMessages.push(errors.recaptcha);
       isValid = false;
@@ -228,7 +237,6 @@ export default function ContactForm({
 
     // Additional spam check
     if (!validateContactForm(userInput, recaptchaToken)) {
-      console.log("Validation failed", userInput);
       return;
     }
 
@@ -244,7 +252,6 @@ export default function ContactForm({
         recaptcha_token: recaptchaToken,
         timestamp: new Date().toISOString(),
       };
-      console.log("Template params:", templateParams); // Add this
 
       const res = await sendEmailJS(templateParams);
 
@@ -361,8 +368,32 @@ export default function ContactForm({
           showError={showPrivacyError}
         />
 
-        {/* reCAPTCHA v2 checkbox */}
+        {/* reCAPTCHA v2 checkbox – only mounted after consent (two-click) */}
         <div className="flex flex-col items-center my-4">
+          {!recaptchaConsent.granted ? (
+            <ConsentPlaceholder
+              className="w-full"
+              title="Spamschutz (Google reCAPTCHA) laden?"
+              description={
+                <>
+                  <p>
+                    Zum Schutz vor Spam verwendet dieses Formular Google
+                    reCAPTCHA. Beim Laden wird eine Verbindung zu Servern von
+                    Google (Google Ireland Limited bzw. Google LLC, USA)
+                    hergestellt; dabei werden u. a. Ihre IP-Adresse,
+                    Browser- und Interaktionsdaten an Google übermittelt und
+                    Google kann Cookies setzen.
+                  </p>
+                  <p>
+                    Ohne Einwilligung können Sie uns jederzeit per E-Mail
+                    oder Telefon erreichen (siehe Kontaktseite).
+                  </p>
+                </>
+              }
+              buttonLabel="Spamschutz laden"
+              onAccept={recaptchaConsent.grant}
+            />
+          ) : (
           <div
             className={`${
               fieldErrors.recaptcha ? "ring-2 ring-red-500 rounded p-2" : ""
@@ -386,6 +417,22 @@ export default function ContactForm({
               }}
             />
           </div>
+          )}
+          {recaptchaConsent.granted && (
+            <button
+              type="button"
+              onClick={() => {
+                setRecaptchaToken(null);
+                recaptchaConsent.revoke();
+                // The Google script injects global iframes/handlers that a
+                // React unmount cannot remove – reload to fully unload it.
+                window.location.reload();
+              }}
+              className="paragraph-light-xs underline text-gray-700 mt-2"
+            >
+              Spamschutz entfernen und Einwilligung widerrufen
+            </button>
+          )}
           {fieldErrors.recaptcha && (
             <p className="text-red-600 text-sm mt-2">{fieldErrors.recaptcha}</p>
           )}
@@ -398,7 +445,6 @@ export default function ContactForm({
             text={isSubmitting ? loadingButtonLabel : submitButtonLabel}
             font="titleSmall"
             disabled={isSubmitting}
-            onClick={() => console.log("Button clicked")}
           >
             {isSubmitting ? loadingButtonLabel : submitButtonLabel}
           </AppButton>

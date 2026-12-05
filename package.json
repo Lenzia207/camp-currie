@@ -22,7 +22,6 @@
     "next-intl": "^3.26.3",
     "postcss": "^8.0.0",
     "react": "latest",
-    "react-cookie-consent": "^9.0.0",
     "react-dom": "latest",
     "react-google-recaptcha": "^3.1.0",
     "react-toastify": "^11.0.5",
@@ -33,7 +32,6 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
-    "@types/js-cookie": "^3.0.6",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",

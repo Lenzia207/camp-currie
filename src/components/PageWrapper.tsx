@@ -1,6 +1,5 @@
 import { ReactNode } from "react";
 import MainNavigation from "./ui/MainNavigation/MainNavigation";
-import { CookieConsentProvider } from "./Cookies/CookieConsentContext";
 import Footer from "./ui/Footer/Footer";
 
 interface PageWrapperProps {
@@ -15,17 +14,13 @@ export default async function PageWrapper({
   pageContent,
 }: PageWrapperProps) {
   return (
-    <CookieConsentProvider>
-      <div className="bg-background">
+    <div className="bg-background">
         {landingSection}
         <MainNavigation locale={locale} />
-
-        {/* <CookieBanner /> */}
 
         <div>{pageContent}</div>
 
         <Footer locale={locale} />
-      </div>
-    </CookieConsentProvider>
+    </div>
   );
 }
